@@ -72,13 +72,13 @@ export async function generateMetadata({ params }) {
 }
 
 const CATEGORIAS = [
-  { nombre: 'Tecnología', slug: 'tecnologia' },
-  { nombre: 'Mugs y Termos', slug: 'mugs' },
-  { nombre: 'Oficina', slug: 'oficina' },
-  { nombre: 'Escritura', slug: 'escritura' },
+  { nombre: 'Tecnología', slug: 'tecnologia-promocional' },
+  { nombre: 'Mugs y Termos', slug: 'mugs-y-termos-personalizados' },
+  { nombre: 'Oficina', slug: 'articulos-de-oficina-personalizados' },
+  { nombre: 'Escritura', slug: 'boligrafos-publicitarios' },
   { nombre: 'Deportes', slug: 'deportes' },
   { nombre: 'Ecología', slug: 'ecologia' },
-  { nombre: 'Llaveros', slug: 'llaveros' },
+  { nombre: 'Llaveros', slug: 'llaveros-personalizados' },
   { nombre: 'Novedades', slug: 'novedades' },
 ];
 

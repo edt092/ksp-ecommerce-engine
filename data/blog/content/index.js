@@ -243,7 +243,7 @@ export const blogContent = {
 <p>Grabado láser en plástico barato se ve peor que serigrafía en aluminio de calidad. El material del artículo comunica más que la técnica de personalización. Antes de decidir el método, elige un artículo con materiales que te representen.</p>
 
 <h3>Regla 3: Certifica la funcionalidad</h3>
-<p>Un power bank que explota, unos auriculares que distorsionan o un hub que no reconoce dispositivos dañan tu imagen de marca más que no regalar nada. Pide siempre especificaciones técnicas verificables: capacidad real (mAh), certificación CE/FCC, velocidad de carga (W), rango Bluetooth (m). Un proveedor serio las tiene disponibles. <a href="/categorias/tecnologia-promocional">Ver especificaciones de nuestra línea tecnológica</a>. Para almacenamiento portátil de calidad garantizada, revisa nuestra selección de <a href="/categorias/memorias-usb-personalizadas" class="text-primary hover:underline font-medium">memorias USB personalizadas</a>.</p>
+<p>Un power bank que explota, unos auriculares que distorsionan o un hub que no reconoce dispositivos dañan tu imagen de marca más que no regalar nada. Pide siempre especificaciones técnicas verificables: capacidad real (mAh), certificación CE/FCC, velocidad de carga (W), rango Bluetooth (m). Un proveedor serio las tiene disponibles. <a href="/categorias/tecnologia-promocional/">Ver especificaciones de nuestra línea tecnológica</a>. Para almacenamiento portátil de calidad garantizada, revisa nuestra selección de <a href="/categorias/memorias-usb-personalizadas/" class="text-primary hover:underline font-medium">memorias USB personalizadas</a>.</p>
 
 <h2>¿Cuándo pedir para tener a tiempo?</h2>
 
@@ -262,7 +262,7 @@ export const blogContent = {
   <h3 style="color: white; font-size: 22px; margin: 0 0 10px 0; font-weight: bold;">¿Tienes un evento o campaña en mente?</h3>
   <p style="color: rgba(255,255,255,0.75); margin: 0 0 24px 0;">Cuéntanos qué necesitas y en 48h tienes opciones con precios reales. Sin rodeos.</p>
   <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
-    <a href="/categorias/tecnologia-promocional" style="display: inline-block; background: rgba(255,255,255,0.12); color: white; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.25);">Ver catálogo tecnología</a>
+    <a href="/categorias/tecnologia-promocional/" style="display: inline-block; background: rgba(255,255,255,0.12); color: white; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.25);">Ver catálogo tecnología</a>
     <a href="https://wa.me/593999814838?text=Hola%20Claudia%2C%20me%20interesan%20los%20regalos%20corporativos%20tecnol%C3%B3gicos%20para%202026" style="display: inline-block; background: #25D366; color: white; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">💬 Cotizar por WhatsApp</a>
   </div>
 </div>
@@ -313,7 +313,7 @@ export const blogContent = {
 
 <ul>
   <li><strong>Reconocimiento masivo:</strong> distribuir 500 artículos en una feria. Prioridad: costo, utilidad cotidiana, superficie de branding. Productos ideales: bolígrafos, libretas, bolsas no tejidas.</li>
-  <li><strong>Fidelización de clientes VIP:</strong> regalar a 20 clientes estratégicos. Prioridad: calidad percibida, personalización premium. Productos ideales: <a href="/categorias/mugs-y-termos-personalizados" class="text-primary hover:underline font-medium">termos de acero</a>, sets de escritura, mochilas ejecutivas.</li>
+  <li><strong>Fidelización de clientes VIP:</strong> regalar a 20 clientes estratégicos. Prioridad: calidad percibida, personalización premium. Productos ideales: <a href="/categorias/mugs-y-termos-personalizados/" class="text-primary hover:underline font-medium">termos de acero</a>, sets de escritura, mochilas ejecutivas.</li>
   <li><strong>Onboarding de empleados:</strong> dar bienvenida a nuevos colaboradores. Prioridad: utilidad diaria en el trabajo, refuerzo de cultura. Productos ideales: kit con mug, libreta, bolígrafo y cargador USB.</li>
   <li><strong>Evento de lanzamiento:</strong> crear recordación post-evento. Prioridad: diferenciación, conexión con el tema del evento. Productos ideales: artículos temáticos, ediciones especiales.</li>
 </ul>
@@ -407,19 +407,19 @@ export const blogContent = {
 <p>Esto no es teoría: es lo que hemos visto funcionar en cientos de proyectos.</p>
 
 <h3>Banca y seguros</h3>
-<p>Sets ejecutivos de escritura, termos premium, artículos de cuero. Los clientes VIP de este sector esperan calidad perceptible. Un bolígrafo metálico grabado con láser deja mejor impresión que diez plásticos con logo impreso. Explora nuestros <a href="/categorias/articulos-de-oficina-personalizados">artículos de oficina premium</a>.</p>
+<p>Sets ejecutivos de escritura, termos premium, artículos de cuero. Los clientes VIP de este sector esperan calidad perceptible. Un bolígrafo metálico grabado con láser deja mejor impresión que diez plásticos con logo impreso. Explora nuestros <a href="/categorias/articulos-de-oficina-personalizados/">artículos de oficina premium</a>.</p>
 
 <h3>Salud y farmacéutica</h3>
-<p>Artículos de uso cotidiano en consultorios: bolígrafos (muchos, siempre se pierden), libretas clínicas, porta-instrumentos personalizados, termos para médicos de guardia. Considera también artículos con propiedades antimicrobianas. Ver <a href="/categorias/boligrafos-publicitarios">artículos de escritura</a>.</p>
+<p>Artículos de uso cotidiano en consultorios: bolígrafos (muchos, siempre se pierden), libretas clínicas, porta-instrumentos personalizados, termos para médicos de guardia. Considera también artículos con propiedades antimicrobianas. Ver <a href="/categorias/boligrafos-publicitarios/">artículos de escritura</a>.</p>
 
 <h3>Tecnología y startups</h3>
-<p>Power banks, cables USB multiconector, mouse pads, auriculares Bluetooth de gama media. Este sector valora la funcionalidad y el diseño más que la tradición. El swag debe verse "cool" para que el equipo lo use con orgullo. Ver <a href="/categorias/tecnologia-promocional">artículos tecnológicos</a>.</p>
+<p>Power banks, cables USB multiconector, mouse pads, auriculares Bluetooth de gama media. Este sector valora la funcionalidad y el diseño más que la tradición. El swag debe verse "cool" para que el equipo lo use con orgullo. Ver <a href="/categorias/tecnologia-promocional/">artículos tecnológicos</a>.</p>
 
 <h3>Hotelería y turismo</h3>
-<p>Amenities personalizados, toallas y textiles de habitación, bolsas de lavandería, libretas de bienvenida. La clave aquí es coherencia visual: todo debe verse como parte del mismo sistema de diseño. Los productos sostenibles (<a href="/categorias/ecologia">línea ecológica</a>) tienen gran acogida en hoteles con certificaciones ambientales.</p>
+<p>Amenities personalizados, toallas y textiles de habitación, bolsas de lavandería, libretas de bienvenida. La clave aquí es coherencia visual: todo debe verse como parte del mismo sistema de diseño. Los productos sostenibles (<a href="/categorias/ecologia/">línea ecológica</a>) tienen gran acogida en hoteles con certificaciones ambientales.</p>
 
 <h3>Educación (colegios, universidades)</h3>
-<p>Mochilas y maletines con logo institucional, libretas, cartucheras, camisetas polo. Los artículos para estudiantes deben ser durables y funcionales primero; estéticos segundo. Ver <a href="/categorias/novedades">novedades</a>.</p>
+<p>Mochilas y maletines con logo institucional, libretas, cartucheras, camisetas polo. Los artículos para estudiantes deben ser durables y funcionales primero; estéticos segundo. Ver <a href="/categorias/novedades/">novedades</a>.</p>
 
 <h3>Retail y consumo masivo</h3>
 <p>Bolsas no tejidas reutilizables (alternativa ecológica a las plásticas), canguros, artículos POP. Para retail, el artículo es también publicidad en movimiento: la bolsa con tu logo que el cliente lleva por la calle es una valla publicitaria que se mueve.</p>
@@ -470,8 +470,8 @@ export const blogContent = {
   <h3 style="color: white; font-size: 24px; margin: 0 0 12px 0; font-weight: bold;">¿Listo para elegir el artículo correcto?</h3>
   <p style="color: rgba(255,255,255,0.8); margin: 0 0 24px 0; font-size: 16px;">Cotización personalizada en 48h. Sin mínimos absurdos. Sin formularios.</p>
   <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-    <a href="/categorias/tecnologia-promocional" style="display: inline-block; background: rgba(255,255,255,0.15); color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.3);">Ver Tecnología</a>
-    <a href="/categorias/mugs-y-termos-personalizados" style="display: inline-block; background: rgba(255,255,255,0.15); color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.3);">Ver Mugs & Termos</a>
+    <a href="/categorias/tecnologia-promocional/" style="display: inline-block; background: rgba(255,255,255,0.15); color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.3);">Ver Tecnología</a>
+    <a href="/categorias/mugs-y-termos-personalizados/" style="display: inline-block; background: rgba(255,255,255,0.15); color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.3);">Ver Mugs & Termos</a>
     <a href="https://wa.me/593999814838?text=Hola%20Claudia%2C%20le%C3%AD%20la%20gu%C3%ADa%20y%20quiero%20cotizar%20productos%20para%20mi%20empresa" style="display: inline-block; background: #25D366; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">💬 Cotizar por WhatsApp</a>
   </div>
 </div>
@@ -534,7 +534,7 @@ export const blogContent = {
 
     <p>Desde textiles premium hasta tecnología de última generación, desde artículos económicos para distribución masiva hasta regalos corporativos elegantes para clientes VIP, tenemos la solución perfecta para tu estrategia de marketing. Contáctanos por WhatsApp para una cotización personalizada y descubre cómo los productos promocionales pueden transformar la presencia de tu marca en Ecuador.</p>
 
-    <p>Explora las últimas tendencias en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o descubre nuestra línea de <a href="/categorias/tecnologia-promocional" class="text-primary hover:underline font-medium">tecnología promocional personalizable</a> para cautivar a tu audiencia.</p>
+    <p>Explora las últimas tendencias en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o descubre nuestra línea de <a href="/categorias/tecnologia-promocional/" class="text-primary hover:underline font-medium">tecnología promocional personalizable</a> para cautivar a tu audiencia.</p>
   `,
 
   'mejores-productos-promocionales-2025': `
@@ -594,7 +594,7 @@ export const blogContent = {
     <h3>4. Evalúa la Capacidad de Personalización y la Visibilidad del Logo</h3>
     <p>No todos los productos ofrecen las mismas posibilidades de personalización. Antes de decidir, verifica el área de impresión disponible, las técnicas aplicables (serigrafía, bordado, grabado láser, sublimación) y cómo lucirá tu logo en el producto terminado. Un logo bien posicionado en un producto de alta calidad comunica profesionalismo; uno mal ejecutado puede dañar la percepción de tu marca en lugar de fortalecerla. En KS Promocionales te asesoramos sin costo en este proceso para que cada artículo sea un reflejo fiel de tu identidad corporativa.</p>
 
-    <p>Descubre las novedades de temporada en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o impresiona a tus clientes VIP con nuestra <a href="/categorias/tecnologia-promocional" class="text-primary hover:underline font-medium">línea de tecnología promocional</a> y nuestra selección de <a href="/categorias/mugs-y-termos-personalizados" class="text-primary hover:underline font-medium">mugs y termos personalizados</a>.</p>
+    <p>Descubre las novedades de temporada en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o impresiona a tus clientes VIP con nuestra <a href="/categorias/tecnologia-promocional/" class="text-primary hover:underline font-medium">línea de tecnología promocional</a> y nuestra selección de <a href="/categorias/mugs-y-termos-personalizados/" class="text-primary hover:underline font-medium">mugs y termos personalizados</a>.</p>
   `,
 
   'estrategias-marketing-merchandising-empresarial': `
@@ -649,7 +649,7 @@ export const blogContent = {
     <h2>Conclusión Estratégica</h2>
     <p>El merchandising efectivo requiere pensamiento estratégico, no solo presupuesto. Segmenta audiencias, elige momentos de entrega estratégicos, integra digital-físico, invierte en packaging, mide resultados y alinea productos con narrativa de marca. En KS Promocionales no solo vendemos productos, co-creamos estrategias que multiplican tu ROI.</p>
 
-    <p>Explora nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> para encontrar artículos que conecten con tu audiencia, o completa tu estrategia con nuestra línea de <a href="/categorias/articulos-de-oficina-personalizados" class="text-primary hover:underline font-medium">artículos promocionales para oficina</a>.</p>
+    <p>Explora nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> para encontrar artículos que conecten con tu audiencia, o completa tu estrategia con nuestra línea de <a href="/categorias/articulos-de-oficina-personalizados/" class="text-primary hover:underline font-medium">artículos promocionales para oficina</a>.</p>
   `,
 
   'diseno-logos-productos-promocionales': `
@@ -712,7 +712,7 @@ export const blogContent = {
 
     <p>Seguir estas recomendaciones convierte la producción de merchandising en un proceso predecible y controlado, donde el resultado final refleja con fidelidad la identidad visual que tu empresa ha construido con tanto esfuerzo.</p>
 
-    <p>Ve cómo tu logo cobra vida en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o explora nuestra colección de <a href="/categorias/boligrafos-publicitarios" class="text-primary hover:underline font-medium">artículos de escritura personalizados</a> donde el diseño y la funcionalidad se unen.</p>
+    <p>Ve cómo tu logo cobra vida en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o explora nuestra colección de <a href="/categorias/boligrafos-publicitarios/" class="text-primary hover:underline font-medium">artículos de escritura personalizados</a> donde el diseño y la funcionalidad se unen.</p>
   `,
 
   'merchandising-eventos-corporativos-ecuador': `
@@ -765,7 +765,7 @@ export const blogContent = {
     <h2>Conclusión: Merchandising que Convierte</h2>
     <p>En el competitivo ecosistema de eventos corporativos en Ecuador, el merchandising estratégico es tu ventaja diferencial. No se trata de gastar más, sino de invertir inteligentemente en productos que generan impacto memorable, uso continuo y conversión medible. En KS Promocionales diseñamos estrategias completas de merchandising para eventos, adaptadas a tu audiencia, presupuesto y objetivos de conversión.</p>
 
-    <p>Encuentra el artículo perfecto para tu próximo evento en nuestra sección de <a href="/categorias/variedades" class="text-primary hover:underline font-medium">artículos promocionales variados</a>, o descubre las últimas tendencias en nuestra línea de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>.</p>
+    <p>Encuentra el artículo perfecto para tu próximo evento en nuestra sección de <a href="/categorias/variedades/" class="text-primary hover:underline font-medium">artículos promocionales variados</a>, o descubre las últimas tendencias en nuestra línea de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>.</p>
   `,
 
   'productos-tecnologicos-promocionales-tendencias': `
@@ -821,7 +821,7 @@ export const blogContent = {
     <h2>Conclusión: Tecnología que Conecta</h2>
     <p>El merchandising tecnológico efectivo no es gastar más, es elegir inteligentemente productos que tus audiencias usan diariamente. Cada uso refuerza tu marca. Cada carga de batería salvada, cada playlist escuchada, cada archivo transferido es una micro-interacción con tu marca. En KS Promocionales te ayudamos a seleccionar exactamente los gadgets que tu audiencia valorará, usará y recordará.</p>
 
-    <p>Explora nuestra <a href="/categorias/tecnologia-promocional" class="text-primary hover:underline font-medium">categoría de tecnología promocional</a> con gadgets como power banks, cables y cargadores. Para artículos de almacenamiento portátil, visita nuestra selección de <a href="/categorias/memorias-usb-personalizadas" class="text-primary hover:underline font-medium">memorias USB personalizadas</a>.</p>
+    <p>Explora nuestra <a href="/categorias/tecnologia-promocional/" class="text-primary hover:underline font-medium">categoría de tecnología promocional</a> con gadgets como power banks, cables y cargadores. Para artículos de almacenamiento portátil, visita nuestra selección de <a href="/categorias/memorias-usb-personalizadas/" class="text-primary hover:underline font-medium">memorias USB personalizadas</a>.</p>
   `,
 
   'branding-textiles-personalizados-empresas': `
@@ -885,7 +885,7 @@ export const blogContent = {
     <h2>Conclusión: Textiles que Unifican y Venden</h2>
     <p>Los textiles corporativos bien ejecutados fortalecen cultura organizacional, generan orgullo de pertenencia y convierten empleados en embajadores voluntarios de marca. Cada persona que viste tu marca en la calle es publicidad móvil gratuita. En KS Promocionales diseñamos programas textiles completos: desde selección de prendas hasta estrategia de distribución y medición de impacto. Tu equipo merece textiles de los que se sientan orgullosos.</p>
 
-    <p>Explora nuestra colección de <a href="/categorias/camisetas-y-confeccion-corporativa" class="text-primary hover:underline font-medium">textiles y confección personalizados</a> (camisetas, polos, chompas) y nuestra línea de <a href="/categorias/gorras-personalizadas" class="text-primary hover:underline font-medium">gorras corporativas bordadas</a> para completar el uniforme de tu equipo.</p>
+    <p>Explora nuestra colección de <a href="/categorias/camisetas-y-confeccion-corporativa/" class="text-primary hover:underline font-medium">textiles y confección personalizados</a> (camisetas, polos, chompas) y nuestra línea de <a href="/categorias/gorras-personalizadas/" class="text-primary hover:underline font-medium">gorras corporativas bordadas</a> para completar el uniforme de tu equipo.</p>
   `,
 
   'colores-psicologia-merchandising-corporativo': `
@@ -958,7 +958,7 @@ export const blogContent = {
     <h2>Conclusión: Colores que Convierten</h2>
     <p>La psicología del color en merchandising no es arte abstracto, es ciencia aplicada. Cada decisión cromática influye en percepción de marca, conexión emocional y, ultimadamente, conversión. En KS Promocionales asesoramos sobre selección cromática estratégica alineada con objetivos de marca, audiencia target y contexto de entrega. Tus colores hablan antes que tu logo.</p>
 
-    <p>Descubre cómo los colores cobran vida en nuestros <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> y elige la paleta perfecta para tu próxima campaña.</p>
+    <p>Descubre cómo los colores cobran vida en nuestros <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> y elige la paleta perfecta para tu próxima campaña.</p>
   `,
 
   'regalos-corporativos-fin-ano-ecuador': `
@@ -1045,7 +1045,7 @@ export const blogContent = {
     <h2>Conclusión: Regalos que Fortalecen Relaciones</h2>
     <p>Los regalos corporativos de fin de año no son gasto, son inversión en capital relacional. Un regalo thoughtful y de calidad fortalece vínculos que se traducen en negocios del año siguiente. La diferencia entre un cliente que renueva y uno que no, a menudo radica en estos gestos de aprecio consistentes. En KS Promocionales diseñamos programas completos de <a href="/regalos-corporativos/" class="text-primary hover:underline font-medium">regalos corporativos</a>: desde selección estratégica hasta logística de entrega y medición de impacto. Porque tu gratitud merece ser memorable.</p>
 
-    <p>Visita nuestros <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> para encontrar ideas frescas para esta temporada, o sorprende a tus clientes VIP con una selección de <a href="/categorias/mugs-y-termos-personalizados" class="text-primary hover:underline font-medium">mugs y termos personalizados</a> de alta calidad.</p>
+    <p>Visita nuestros <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> para encontrar ideas frescas para esta temporada, o sorprende a tus clientes VIP con una selección de <a href="/categorias/mugs-y-termos-personalizados/" class="text-primary hover:underline font-medium">mugs y termos personalizados</a> de alta calidad.</p>
 
     <p style="text-align:center; margin-top: 24px;">
       <a href="https://wa.me/593999814838?text=Hola,%20quiero%20cotizar%20un%20programa%20de%20regalos%20corporativos%20de%20fin%20de%20a%C3%B1o" style="display: inline-block; background: #25D366; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 15px;">💬 Cotizar mi programa de regalos corporativos</a>
@@ -1178,7 +1178,7 @@ export const blogContent = {
     <h2>Conclusión: Técnica Correcta, Resultado Perfecto</h2>
     <p>La personalización efectiva requiere alinear técnica con producto, presupuesto y objetivos de marca. No existe técnica universalmente superior, solo la más adecuada para cada contexto específico. En KS Promocionales asesoramos sobre la técnica óptima para cada proyecto, balanceando calidad, durabilidad y costo. Tu logo merece la técnica que lo haga brillar.</p>
 
-    <p>Descubre las posibilidades de personalización en nuestros <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> listos para personalizarse con tu logo.</p>
+    <p>Descubre las posibilidades de personalización en nuestros <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> listos para personalizarse con tu logo.</p>
   `,
 
   'regalos-corporativos-elegantes': `
@@ -1273,7 +1273,7 @@ export const blogContent = {
     <h2>Conclusión: Elegancia que Construye Imperios Comerciales</h2>
     <p>Los regalos corporativos elegantes son puentes que conectan empresas con clientes VIP en nivel emocional profundo. No son gastos, son inversiones estratégicas en capital relacional. La diferencia entre un cliente leal de por vida y uno que migra a la competencia frecuentemente radica en estos gestos thoughtful de aprecio. En KS Promocionales diseñamos programas completos de regalos corporativos elegantes: desde investigación de preferencias de clientes hasta logística de entrega personalizada y medición de impacto en renovaciones. Porque tus clientes VIP merecen regalos tan excepcionales como la relación que compartes con ellos.</p>
 
-    <p>Para impresionar a tus clientes más importantes, explora nuestra colección de <a href="/categorias/mochilas-y-maletines-personalizados" class="text-primary hover:underline font-medium">maletines y portafolios ejecutivos personalizados</a> y nuestros <a href="/categorias/novedades" class="text-primary hover:underline font-medium">artículos promocionales de alta gama</a>.</p>
+    <p>Para impresionar a tus clientes más importantes, explora nuestra colección de <a href="/categorias/mochilas-y-maletines-personalizados/" class="text-primary hover:underline font-medium">maletines y portafolios ejecutivos personalizados</a> y nuestros <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">artículos promocionales de alta gama</a>.</p>
   `,
 
   'marketing-sostenible-productos-ecologicos-promocionales': `
@@ -1380,7 +1380,7 @@ export const blogContent = {
     <h2>Conclusión: Sostenibilidad como Ventaja Competitiva</h2>
     <p>El merchandising sostenible no es sacrificio, es inversión estratégica. Fortalece marca, genera lealtad, atrae talento y, fundamentalmente, alinea operaciones con valores del futuro. Las empresas que adoptan sostenibilidad auténtica hoy liderarán mañana. En KS Promocionales asesoramos en transición completa a merchandising sostenible: selección de productos, certificaciones, narrativa de comunicación y medición de impacto. Tu marca puede generar impacto positivo mientras crece. El planeta y tu negocio te lo agradecerán.</p>
 
-    <p>Explora nuestra colección de <a href="/categorias/ecologia" class="text-primary hover:underline font-medium">productos promocionales ecológicos</a> y da el primer paso hacia un merchandising responsable con el planeta.</p>
+    <p>Explora nuestra colección de <a href="/categorias/ecologia/" class="text-primary hover:underline font-medium">productos promocionales ecológicos</a> y da el primer paso hacia un merchandising responsable con el planeta.</p>
   `,
 
   '10-mejores-productos-promocionales-ecuador-imprescindibles': `
@@ -1503,7 +1503,7 @@ export const blogContent = {
 
     <p>Ahora, te invitamos a dar el siguiente paso: analiza tu público objetivo, define tu mensaje clave y contacta a proveedores confiables para solicitar muestras y cotizaciones. ¡No subestimes el poder de un producto promocional bien elegido para impulsar el reconocimiento de tu marca y fidelizar a tus clientes en el dinámico mercado ecuatoriano! Elige sabiamente, ¡y observa cómo tu inversión se traduce en resultados tangibles!</p>
 
-    <p>Explora nuestros <a href="/categorias/novedades" class="text-primary hover:underline font-medium">artículos promocionales novedosos</a> o descubre la más reciente <a href="/categorias/tecnologia-promocional" class="text-primary hover:underline font-medium">tecnología promocional personalizable</a> para tu empresa.</p>
+    <p>Explora nuestros <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">artículos promocionales novedosos</a> o descubre la más reciente <a href="/categorias/tecnologia-promocional/" class="text-primary hover:underline font-medium">tecnología promocional personalizable</a> para tu empresa.</p>
   `,
 
   'beneficios-productos-promocionales-ecuador-guia-completa': `
@@ -1593,7 +1593,7 @@ export const blogContent = {
 
     <p>En última instancia, el éxito de una campaña de marketing con <strong>merchandising promocional</strong> radica en la planificación estratégica, la creatividad y la consistencia. Al combinar estos elementos, podrás aprovechar al máximo el potencial de estos productos y lograr resultados significativos para tu negocio en el mercado ecuatoriano.</p>
 
-    <p>Descubre los artículos más populares del momento en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">novedades y productos destacados</a>, o explora los últimos gadgets en nuestra <a href="/categorias/tecnologia-promocional" class="text-primary hover:underline font-medium">categoría de tecnología promocional</a>.</p>
+    <p>Descubre los artículos más populares del momento en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">novedades y productos destacados</a>, o explora los últimos gadgets en nuestra <a href="/categorias/tecnologia-promocional/" class="text-primary hover:underline font-medium">categoría de tecnología promocional</a>.</p>
   `,
 
   'productos-promocionales-baratos-guia-completa': `
@@ -1605,7 +1605,7 @@ export const blogContent = {
 
     <p>Comencemos por comprender el poder real de los <strong>productos promocionales económicos</strong>. No los subestimes por su bajo costo; bien elegidos, pueden ser una herramienta de marketing sorprendentemente efectiva. Piensa en ellos como pequeños embajadores de tu marca, trabajando silenciosamente para generar reconocimiento y lealtad.</p>
 
-    <p>Pero, ¿por qué deberías considerar invertir en <strong>merchandising promocional barato</strong>? La respuesta es simple: accesibilidad y alcance. Permiten llegar a un público mucho más amplio que las estrategias de marketing tradicionales, sin incurrir en gastos exorbitantes. Una campaña de correo electrónico, por ejemplo, puede terminar en la carpeta de spam, mientras que un <a href="/productos/boligrafo-metalico-shell-oferta-7326">bolígrafo con tu logo</a> estará en el escritorio de tu cliente potencial durante meses.</p>
+    <p>Pero, ¿por qué deberías considerar invertir en <strong>merchandising promocional barato</strong>? La respuesta es simple: accesibilidad y alcance. Permiten llegar a un público mucho más amplio que las estrategias de marketing tradicionales, sin incurrir en gastos exorbitantes. Una campaña de correo electrónico, por ejemplo, puede terminar en la carpeta de spam, mientras que un <a href="/productos/boligrafo-metalico-shell-oferta-7326/">bolígrafo con tu logo</a> estará en el escritorio de tu cliente potencial durante meses.</p>
 
     <p>¿Cómo encajan estos <strong>artículos promocionales económicos</strong> en una estrategia de marketing global? Funcionan como un complemento poderoso para otras iniciativas. Por ejemplo, si estás lanzando un nuevo producto, incluir un pequeño regalo con cada compra online puede aumentar la satisfacción del cliente y fomentar la repetición de compra.</p>
 
@@ -1616,19 +1616,19 @@ export const blogContent = {
     <p>Aquí te presento algunas ideas creativas para <strong>productos promocionales baratos</strong> que pueden impulsar tu negocio:</p>
 
     <h3>Bolsas de Tela Reutilizables</h3>
-    <p>Son prácticas, ecológicas y ofrecen una gran superficie para tu logo. En nuestra tienda encontrarás opciones como la <a href="/productos/bolsa-en-algodon-botanik-100gr-10690">Bolsa en Algodón Botanik</a> o la <a href="/productos/bolsa-en-algodon-con-fuelle-100gr-10691">Bolsa en Algodón Con Fuelle</a>, perfectas para personalizar con tu marca.</p>
+    <p>Son prácticas, ecológicas y ofrecen una gran superficie para tu logo. En nuestra tienda encontrarás opciones como la <a href="/productos/bolsa-en-algodon-botanik-100gr-10690/">Bolsa en Algodón Botanik</a> o la <a href="/productos/bolsa-en-algodon-con-fuelle-100gr-10691/">Bolsa en Algodón Con Fuelle</a>, perfectas para personalizar con tu marca.</p>
 
     <h3>Semillas Personalizadas</h3>
-    <p>Pequeños sobres de semillas con el logo de tu empresa son una opción original y sostenible. Es un regalo que simboliza crecimiento y cuidado. Explora nuestra sección de <a href="/categorias/ecologia">productos ecológicos</a> para más opciones sostenibles.</p>
+    <p>Pequeños sobres de semillas con el logo de tu empresa son una opción original y sostenible. Es un regalo que simboliza crecimiento y cuidado. Explora nuestra sección de <a href="/categorias/ecologia/">productos ecológicos</a> para más opciones sostenibles.</p>
 
     <h3>Protectores de Webcam</h3>
-    <p>En la era digital, la privacidad es un tema importante. Un protector de webcam personalizado es un regalo útil y relevante. Descubre más opciones en nuestra categoría de <a href="/categorias/tecnologia-promocional">tecnología promocional</a>.</p>
+    <p>En la era digital, la privacidad es un tema importante. Un protector de webcam personalizado es un regalo útil y relevante. Descubre más opciones en nuestra categoría de <a href="/categorias/tecnologia-promocional/">tecnología promocional</a>.</p>
 
     <h3>Artículos de Escritura</h3>
-    <p>Los <a href="/categorias/boligrafos-publicitarios">bolígrafos promocionales</a> siguen siendo una de las opciones más efectivas y económicas. El <a href="/productos/boligrafo-dormin-bamboo-10839">Bolígrafo Dormin Bamboo</a> combina sostenibilidad y elegancia, mientras que el <a href="/productos/boligrafo-metalico-shell-oferta-7326">Bolígrafo Metálico Shell</a> ofrece una excelente relación calidad-precio.</p>
+    <p>Los <a href="/categorias/boligrafos-publicitarios/">bolígrafos promocionales</a> siguen siendo una de las opciones más efectivas y económicas. El <a href="/productos/boligrafo-dormin-bamboo-10839/">Bolígrafo Dormin Bamboo</a> combina sostenibilidad y elegancia, mientras que el <a href="/productos/boligrafo-metalico-shell-oferta-7326/">Bolígrafo Metálico Shell</a> ofrece una excelente relación calidad-precio.</p>
 
     <h3>Artículos de Oficina Útiles</h3>
-    <p>Los <a href="/categorias/articulos-de-oficina-personalizados">artículos de oficina</a> como el <a href="/productos/sticky-set-truck-nuevo-13280">Sticky Set Truck</a> son excelentes opciones económicas que permanecen en el escritorio de tus clientes.</p>
+    <p>Los <a href="/categorias/articulos-de-oficina-personalizados/">artículos de oficina</a> como el <a href="/productos/sticky-set-truck-nuevo-13280/">Sticky Set Truck</a> son excelentes opciones económicas que permanecen en el escritorio de tus clientes.</p>
 
     <h2>Dónde Encontrar Productos Promocionales Baratos</h2>
 
@@ -1638,32 +1638,32 @@ export const blogContent = {
     <p>Sitios web como Alibaba, AliExpress o DHgate ofrecen una amplia variedad de productos a precios muy competitivos. Sin embargo, es crucial verificar la reputación del proveedor y leer las reseñas de otros compradores.</p>
 
     <h3>Proveedores Locales en Ecuador</h3>
-    <p>Si estás en Ecuador, <strong>KS Promocionales</strong> es tu mejor opción. Ofrecemos una amplia gama de <a href="/">productos promocionales</a> con precios competitivos y personalización de calidad. Desde <a href="/categorias/mugs-y-termos-personalizados">mugs y termos</a> hasta <a href="/categorias/tecnologia-promocional">tecnología promocional</a>, tenemos opciones para todos los presupuestos.</p>
+    <p>Si estás en Ecuador, <strong>KS Promocionales</strong> es tu mejor opción. Ofrecemos una amplia gama de <a href="/">productos promocionales</a> con precios competitivos y personalización de calidad. Desde <a href="/categorias/mugs-y-termos-personalizados/">mugs y termos</a> hasta <a href="/categorias/tecnologia-promocional/">tecnología promocional</a>, tenemos opciones para todos los presupuestos.</p>
 
     <h2>Cómo Elegir el Producto Promocional Barato Perfecto</h2>
 
     <h3>Segmenta tu Audiencia</h3>
-    <p>Si tu público es joven y preocupado por el medio ambiente, los <a href="/categorias/ecologia">productos ecológicos</a> serán los artículos promocionales más adecuados. Para ejecutivos, considera <a href="/categorias/articulos-de-oficina-personalizados">artículos de oficina premium</a>.</p>
+    <p>Si tu público es joven y preocupado por el medio ambiente, los <a href="/categorias/ecologia/">productos ecológicos</a> serán los artículos promocionales más adecuados. Para ejecutivos, considera <a href="/categorias/articulos-de-oficina-personalizados/">artículos de oficina premium</a>.</p>
 
     <h3>Compra al Por Mayor</h3>
     <p>Generalmente, los proveedores ofrecen descuentos significativos en grandes cantidades, lo que reduce el costo unitario de cada producto. Sin embargo, es crucial evitar la sobrecompra.</p>
 
     <h3>Flexibilidad con los Materiales</h3>
-    <p>Explora alternativas más económicas que sigan transmitiendo la calidad de tu marca. Por ejemplo, en lugar de bolígrafos de metal, opta por <a href="/productos/boligrafo-dormin-bamboo-10839">bolígrafos de plástico reciclado</a> con un diseño atractivo.</p>
+    <p>Explora alternativas más económicas que sigan transmitiendo la calidad de tu marca. Por ejemplo, en lugar de bolígrafos de metal, opta por <a href="/productos/boligrafo-dormin-bamboo-10839/">bolígrafos de plástico reciclado</a> con un diseño atractivo.</p>
 
     <h2>Casos de Éxito: Ejemplos Inspiradores</h2>
 
     <h3>La Cafetería y sus Llaveros</h3>
-    <p>Una pequeña cafetería que regalaba <a href="/categorias/llaveros-personalizados">llaveros personalizados</a> con forma de taza de café a sus primeros 100 clientes cada mes. El costo por llavero era mínimo, pero el impacto en la <strong>visibilidad local</strong> fue significativo.</p>
+    <p>Una pequeña cafetería que regalaba <a href="/categorias/llaveros-personalizados/">llaveros personalizados</a> con forma de taza de café a sus primeros 100 clientes cada mes. El costo por llavero era mínimo, pero el impacto en la <strong>visibilidad local</strong> fue significativo.</p>
 
     <h3>Estrategia Viral con Pegatinas</h3>
     <p>Una empresa de software que distribuyó pegatinas con el logo de su empresa en una conferencia tecnológica. Aunque las pegatinas son un producto promocional barato, su diseño atractivo las convirtieron en un artículo muy codiciado.</p>
 
     <h3>Productos Recomendados para Campañas Exitosas</h3>
     <ul>
-      <li><strong><a href="/categorias/mochilas-y-maletines-personalizados">Bolsas de tela reutilizables</a>:</strong> Ofrecen una gran superficie para tu logo.</li>
-      <li><strong><a href="/categorias/mugs-y-termos-personalizados">Mugs personalizados</a>:</strong> El <a href="/productos/mug-plastico-stash-500-ml-nuevo-13534">Mug Plástico Stash 500 ml</a> es una excelente opción económica.</li>
-      <li><strong><a href="/categorias/boligrafos-publicitarios">Artículos de escritura</a>:</strong> Siempre útiles en oficinas y hogares.</li>
+      <li><strong><a href="/categorias/mochilas-y-maletines-personalizados/">Bolsas de tela reutilizables</a>:</strong> Ofrecen una gran superficie para tu logo.</li>
+      <li><strong><a href="/categorias/mugs-y-termos-personalizados/">Mugs personalizados</a>:</strong> El <a href="/productos/mug-plastico-stash-500-ml-nuevo-13534/">Mug Plástico Stash 500 ml</a> es una excelente opción económica.</li>
+      <li><strong><a href="/categorias/boligrafos-publicitarios/">Artículos de escritura</a>:</strong> Siempre útiles en oficinas y hogares.</li>
     </ul>
 
     <h2>Medir el Éxito: Cómo Analizar el ROI</h2>
@@ -1688,7 +1688,7 @@ export const blogContent = {
         <h3 itemprop="name">¿Qué tipo de productos promocionales económicos suelen ser más efectivos?</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
           <div itemprop="text">
-            <p>Artículos de uso diario como <a href="/categorias/mochilas-y-maletines-personalizados">bolsas de tela reutilizables</a>, memorias USB con tu logo o pequeños kits de jardinería suelen generar un buen impacto. Considera la durabilidad del producto.</p>
+            <p>Artículos de uso diario como <a href="/categorias/mochilas-y-maletines-personalizados/">bolsas de tela reutilizables</a>, memorias USB con tu logo o pequeños kits de jardinería suelen generar un buen impacto. Considera la durabilidad del producto.</p>
           </div>
         </div>
       </div>
@@ -1697,7 +1697,7 @@ export const blogContent = {
         <h3 itemprop="name">¿Cómo puedo evitar que mis artículos promocionales baratos se perciban como de baja calidad?</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
           <div itemprop="text">
-            <p>La clave está en el diseño y la utilidad. Incluso un <a href="/categorias/boligrafos-publicitarios">bolígrafo económico</a> puede parecer valioso si tiene un diseño atractivo y tinta de buena calidad. Opta por materiales reciclados o biodegradables.</p>
+            <p>La clave está en el diseño y la utilidad. Incluso un <a href="/categorias/boligrafos-publicitarios/">bolígrafo económico</a> puede parecer valioso si tiene un diseño atractivo y tinta de buena calidad. Opta por materiales reciclados o biodegradables.</p>
           </div>
         </div>
       </div>
@@ -1721,12 +1721,12 @@ export const blogContent = {
     <h2>Explora Nuestras Categorías de Productos Económicos</h2>
 
     <ul>
-      <li><strong><a href="/categorias/boligrafos-publicitarios">Artículos de Escritura</a></strong> - Bolígrafos, lápices y más desde precios accesibles</li>
-      <li><strong><a href="/categorias/llaveros-personalizados">Llaveros Personalizados</a></strong> - Económicos y siempre visibles</li>
-      <li><strong><a href="/categorias/mochilas-y-maletines-personalizados">Bolsos y Mochilas</a></strong> - Bolsas de tela ecológicas</li>
-      <li><strong><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos</a></strong> - Uso diario garantizado</li>
-      <li><strong><a href="/categorias/ecologia">Productos Ecológicos</a></strong> - Sostenibilidad a buen precio</li>
-      <li><strong><a href="/categorias/articulos-de-oficina-personalizados">Artículos de Oficina</a></strong> - Organizadores y accesorios útiles</li>
+      <li><strong><a href="/categorias/boligrafos-publicitarios/">Artículos de Escritura</a></strong> - Bolígrafos, lápices y más desde precios accesibles</li>
+      <li><strong><a href="/categorias/llaveros-personalizados/">Llaveros Personalizados</a></strong> - Económicos y siempre visibles</li>
+      <li><strong><a href="/categorias/mochilas-y-maletines-personalizados/">Bolsos y Mochilas</a></strong> - Bolsas de tela ecológicas</li>
+      <li><strong><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos</a></strong> - Uso diario garantizado</li>
+      <li><strong><a href="/categorias/ecologia/">Productos Ecológicos</a></strong> - Sostenibilidad a buen precio</li>
+      <li><strong><a href="/categorias/articulos-de-oficina-personalizados/">Artículos de Oficina</a></strong> - Organizadores y accesorios útiles</li>
     </ul>
 
     <p><strong>¿Quieres ver más opciones?</strong> Visita nuestro <a href="/">catálogo completo</a> o explora nuestros <a href="/">catálogos digitales</a> para inspirarte.</p>
@@ -1762,17 +1762,17 @@ export const blogContent = {
     <div style="background: #f8fafc; border-radius: 16px; padding: 24px; margin: 32px 0; border: 1px solid #e2e8f0;">
       <h4 style="margin: 0 0 16px 0; color: #1e293b;">Productos Ideales para Compra por Mayor:</h4>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-        <a href="/productos/boligrafo-metalico-shell-oferta-7326" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; transition: all 0.3s;">
+        <a href="/productos/boligrafo-metalico-shell-oferta-7326/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; transition: all 0.3s;">
           <img src="https://cataprom.com/images/productos/13341.jpg" alt="Bolígrafo Metálico Shell" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Bolígrafo Metálico Shell</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">Ideal para grandes cantidades</p>
         </a>
-        <a href="/productos/boligrafo-dormin-bamboo-10839" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; transition: all 0.3s;">
+        <a href="/productos/boligrafo-dormin-bamboo-10839/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; transition: all 0.3s;">
           <img src="https://cataprom.com/images/productos/9802.jpg" alt="Bolígrafo Dormin Bamboo" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Bolígrafo Dormin Bamboo</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">Ecológico y económico</p>
         </a>
-        <a href="/categorias/boligrafos-publicitarios" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; transition: all 0.3s;">
+        <a href="/categorias/boligrafos-publicitarios/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; transition: all 0.3s;">
           <div style="width: 100%; height: 120px; background: linear-gradient(135deg, #f97316, #ea580c); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px;">
             <span style="color: white; font-weight: bold;">Ver Más +</span>
           </div>
@@ -1787,11 +1787,11 @@ export const blogContent = {
     <p>La variedad de <strong>productos promocionales por mayoreo</strong> es inmensa:</p>
 
     <ul>
-      <li><strong>Artículos de escritura:</strong> <a href="/categorias/boligrafos-publicitarios">Bolígrafos, lápices, marcadores</a> - los clásicos que nunca fallan.</li>
-      <li><strong>Ropa:</strong> <a href="/categorias/camisetas-y-confeccion-corporativa">Camisetas, gorras, sudaderas</a> - embajadores móviles de tu marca.</li>
-      <li><strong>Artículos de oficina:</strong> <a href="/categorias/articulos-de-oficina-personalizados">Tazas, libretas, calendarios</a> - presencia constante en el escritorio.</li>
-      <li><strong>Tecnología:</strong> <a href="/categorias/tecnologia-promocional">Memorias USB, power banks, audífonos</a> - alto valor percibido.</li>
-      <li><strong>Bolsas y mochilas:</strong> <a href="/categorias/mochilas-y-maletines-personalizados">Bolsas de tela, mochilas promocionales</a> - publicidad ambulante.</li>
+      <li><strong>Artículos de escritura:</strong> <a href="/categorias/boligrafos-publicitarios/">Bolígrafos, lápices, marcadores</a> - los clásicos que nunca fallan.</li>
+      <li><strong>Ropa:</strong> <a href="/categorias/camisetas-y-confeccion-corporativa/">Camisetas, gorras, sudaderas</a> - embajadores móviles de tu marca.</li>
+      <li><strong>Artículos de oficina:</strong> <a href="/categorias/articulos-de-oficina-personalizados/">Tazas, libretas, calendarios</a> - presencia constante en el escritorio.</li>
+      <li><strong>Tecnología:</strong> <a href="/categorias/tecnologia-promocional/">Memorias USB, power banks, audífonos</a> - alto valor percibido.</li>
+      <li><strong>Bolsas y mochilas:</strong> <a href="/categorias/mochilas-y-maletines-personalizados/">Bolsas de tela, mochilas promocionales</a> - publicidad ambulante.</li>
     </ul>
 
     <h2 id="beneficios-de-comprar-al-por-mayor">Beneficios Clave de Comprar Productos Promocionales al Por Mayor</h2>
@@ -1825,17 +1825,17 @@ export const blogContent = {
     <div style="background: #f8fafc; border-radius: 16px; padding: 24px; margin: 32px 0; border: 1px solid #e2e8f0;">
       <h4 style="margin: 0 0 16px 0; color: #1e293b;">Tecnología Promocional por Mayor:</h4>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-        <a href="/categorias/memorias-usb-personalizadas" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/memorias-usb-personalizadas/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <img src="https://cataprom.com/images/productos/10177.jpg" alt="Memoria USB 8GB" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Memoria USB 8GB</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">Metálica giratoria</p>
         </a>
-        <a href="/categorias/tecnologia-promocional" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/tecnologia-promocional/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <img src="https://cataprom.com/images/productos/12687.jpg" alt="Parlante Bluetooth Vogue" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Parlante Bluetooth Vogue</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">Con LED personalizable</p>
         </a>
-        <a href="/categorias/tecnologia-promocional" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/tecnologia-promocional/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <div style="width: 100%; height: 120px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px;">
             <span style="color: white; font-weight: bold;">Ver Más +</span>
           </div>
@@ -1905,17 +1905,17 @@ export const blogContent = {
     <div style="background: #f8fafc; border-radius: 16px; padding: 24px; margin: 32px 0; border: 1px solid #e2e8f0;">
       <h4 style="margin: 0 0 16px 0; color: #1e293b;">Textiles para Compra por Mayor:</h4>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-        <a href="/categorias/camisetas-y-confeccion-corporativa" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/camisetas-y-confeccion-corporativa/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <img src="https://cataprom.com/images/productos/7010.jpg" alt="Polo Cotton Nature" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Polo Cotton Nature</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">Algodón de calidad</p>
         </a>
-        <a href="/categorias/gorras-personalizadas" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/gorras-personalizadas/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <img src="https://cataprom.com/images/productos/9901.jpg" alt="Gorra 6 Paneles Galva" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Gorra 6 Paneles Galva</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">Ideal para eventos</p>
         </a>
-        <a href="/categorias/camisetas-y-confeccion-corporativa" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/camisetas-y-confeccion-corporativa/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <div style="width: 100%; height: 120px; background: linear-gradient(135deg, #8b5cf6, #7c3aed); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px;">
             <span style="color: white; font-weight: bold;">Ver Más +</span>
           </div>
@@ -1952,17 +1952,17 @@ export const blogContent = {
     <div style="background: #f8fafc; border-radius: 16px; padding: 24px; margin: 32px 0; border: 1px solid #e2e8f0;">
       <h4 style="margin: 0 0 16px 0; color: #1e293b;">Mugs y Termos para Mayor Impacto:</h4>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-        <a href="/categorias/mugs-y-termos-personalizados" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/mugs-y-termos-personalizados/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <img src="https://cataprom.com/images/productos/1175.jpg" alt="Mug Sublimable 11oz" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Mug Sublimable 11oz</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">El clásico que nunca falla</p>
         </a>
-        <a href="/categorias/mugs-y-termos-personalizados" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/mugs-y-termos-personalizados/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <img src="https://cataprom.com/images/productos/10820.jpg" alt="Vaso Térmico Treking" style="width: 100%; height: 120px; object-fit: contain; margin-bottom: 12px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 14px;">Vaso Térmico Treking</p>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 12px;">450ml premium</p>
         </a>
-        <a href="/categorias/mugs-y-termos-personalizados" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
+        <a href="/categorias/mugs-y-termos-personalizados/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0;">
           <div style="width: 100%; height: 120px; background: linear-gradient(135deg, #ec4899, #db2777); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px;">
             <span style="color: white; font-weight: bold;">Ver Más +</span>
           </div>
@@ -2029,12 +2029,12 @@ export const blogContent = {
     <h2>Explora Nuestras Categorías para Compra por Mayor</h2>
 
     <ul>
-      <li><strong><a href="/categorias/boligrafos-publicitarios">Artículos de Escritura</a></strong> - Bolígrafos ideales para distribución masiva</li>
-      <li><strong><a href="/categorias/camisetas-y-confeccion-corporativa">Textiles Personalizados</a></strong> - Polos, camisetas y gorras para equipos</li>
-      <li><strong><a href="/categorias/tecnologia-promocional">Tecnología Promocional</a></strong> - Gadgets que impresionan</li>
-      <li><strong><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos</a></strong> - El clásico que nunca falla</li>
-      <li><strong><a href="/categorias/mochilas-y-maletines-personalizados">Bolsos y Mochilas</a></strong> - Publicidad ambulante</li>
-      <li><strong><a href="/categorias/articulos-de-oficina-personalizados">Artículos de Oficina</a></strong> - Presencia en cada escritorio</li>
+      <li><strong><a href="/categorias/boligrafos-publicitarios/">Artículos de Escritura</a></strong> - Bolígrafos ideales para distribución masiva</li>
+      <li><strong><a href="/categorias/camisetas-y-confeccion-corporativa/">Textiles Personalizados</a></strong> - Polos, camisetas y gorras para equipos</li>
+      <li><strong><a href="/categorias/tecnologia-promocional/">Tecnología Promocional</a></strong> - Gadgets que impresionan</li>
+      <li><strong><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos</a></strong> - El clásico que nunca falla</li>
+      <li><strong><a href="/categorias/mochilas-y-maletines-personalizados/">Bolsos y Mochilas</a></strong> - Publicidad ambulante</li>
+      <li><strong><a href="/categorias/articulos-de-oficina-personalizados/">Artículos de Oficina</a></strong> - Presencia en cada escritorio</li>
     </ul>
 
     <p>En <strong>KS Promocionales</strong> te ayudamos a encontrar los productos perfectos para tu campaña. <a href="https://wa.me/593999814838?text=Hola,%20necesito%20asesoría%20para%20elegir%20productos%20promocionales%20al%20por%20mayor">Escríbenos por WhatsApp</a> para una asesoría personalizada.</p>
@@ -2082,7 +2082,7 @@ export const blogContent = {
         <span style="color: #dc2626; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Productos Recomendados para Visibilidad</span>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-        <a href="/categorias/mugs-y-termos-personalizados" style="display: flex; gap: 12px; padding: 16px; background: white; border-radius: 12px; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: transform 0.2s;">
+        <a href="/categorias/mugs-y-termos-personalizados/" style="display: flex; gap: 12px; padding: 16px; background: white; border-radius: 12px; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: transform 0.2s;">
           <img src="https://images.unsplash.com/photo-1511268559489-34b624fbfcf5?w=200&q=80" alt="Tazas Navideñas" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
           <div>
             <p style="margin: 0 0 4px 0; color: #dc2626; font-size: 11px; font-weight: 600;">MUGS Y TERMOS</p>
@@ -2090,7 +2090,7 @@ export const blogContent = {
             <p style="margin: 0; color: #64748b; font-size: 12px;">Personalizadas con tu logo</p>
           </div>
         </a>
-        <a href="/categorias/articulos-de-oficina-personalizados" style="display: flex; gap: 12px; padding: 16px; background: white; border-radius: 12px; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: transform 0.2s;">
+        <a href="/categorias/articulos-de-oficina-personalizados/" style="display: flex; gap: 12px; padding: 16px; background: white; border-radius: 12px; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: transform 0.2s;">
           <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=200&q=80" alt="Calendarios" style="width: 70px; height: 70px; object-fit: cover; border-radius: 8px;">
           <div>
             <p style="margin: 0 0 4px 0; color: #dc2626; font-size: 11px; font-weight: 600;">OFICINA</p>
@@ -2139,7 +2139,7 @@ export const blogContent = {
             <h4 style="margin: 0 0 8px 0; color: #1e293b; font-size: 20px;">Calendarios de Adviento Personalizados</h4>
             <p style="margin: 0 0 16px 0; color: #64748b; font-size: 14px; line-height: 1.6;">Mantén tu marca presente durante todo diciembre. Incluye chocolates, mensajes inspiradores o mini cupones de descuento detrás de cada ventanilla.</p>
             <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-              <a href="/categorias/variedades" style="display: inline-flex; align-items: center; gap: 6px; background: #dc2626; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Ver Productos</a>
+              <a href="/categorias/variedades/" style="display: inline-flex; align-items: center; gap: 6px; background: #dc2626; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Ver Productos</a>
               <a href="https://wa.me/593999814838?text=Hola,%20me%20interesan%20calendarios%20de%20adviento%20personalizados" style="display: inline-flex; align-items: center; gap: 6px; background: #25D366; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Cotizar</a>
             </div>
           </div>
@@ -2165,17 +2165,17 @@ export const blogContent = {
         <span style="font-size: 20px;">🎄</span> Explora Nuestros Productos Clásicos Navideños
       </h4>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;">
-        <a href="/categorias/mugs-y-termos-personalizados" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; text-align: center;">
+        <a href="/categorias/mugs-y-termos-personalizados/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; text-align: center;">
           <img src="https://images.unsplash.com/photo-1511268559489-34b624fbfcf5?w=200&q=80" alt="Tazas y Termos" style="width: 100%; height: 100px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 13px;">Tazas y Termos</p>
           <p style="margin: 4px 0 0 0; color: #dc2626; font-size: 11px; font-weight: 500;">128 productos</p>
         </a>
-        <a href="/categorias/articulos-de-oficina-personalizados" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; text-align: center;">
+        <a href="/categorias/articulos-de-oficina-personalizados/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; text-align: center;">
           <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=200&q=80" alt="Agendas y Calendarios" style="width: 100%; height: 100px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 13px;">Agendas y Calendarios</p>
           <p style="margin: 4px 0 0 0; color: #dc2626; font-size: 11px; font-weight: 500;">61 productos</p>
         </a>
-        <a href="/categorias/llaveros-personalizados" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; text-align: center;">
+        <a href="/categorias/llaveros-personalizados/" style="display: block; background: white; border-radius: 12px; padding: 16px; text-decoration: none; border: 1px solid #e2e8f0; text-align: center;">
           <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=200&q=80" alt="Llaveros" style="width: 100%; height: 100px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;">
           <p style="margin: 0; color: #1e293b; font-weight: 600; font-size: 13px;">Llaveros Navideños</p>
           <p style="margin: 4px 0 0 0; color: #dc2626; font-size: 11px; font-weight: 500;">12 productos</p>
@@ -2203,7 +2203,7 @@ export const blogContent = {
           <h4 style="margin: 0 0 8px 0; color: white; font-size: 20px;">Gadgets Tecnológicos Navideños</h4>
           <p style="margin: 0 0 16px 0; color: #94a3b8; font-size: 14px; line-height: 1.6;">Power banks, audífonos Bluetooth, cargadores inalámbricos y más. Regalos que posicionan tu marca como innovadora.</p>
           <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            <a href="/categorias/tecnologia-promocional" style="display: inline-flex; align-items: center; gap: 6px; background: #dc2626; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Ver Tecnología</a>
+            <a href="/categorias/tecnologia-promocional/" style="display: inline-flex; align-items: center; gap: 6px; background: #dc2626; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Ver Tecnología</a>
             <a href="https://wa.me/593999814838?text=Hola,%20me%20interesan%20productos%20tecnológicos%20para%20regalos%20navideños" style="display: inline-flex; align-items: center; gap: 6px; background: #25D366; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Cotizar</a>
           </div>
         </div>
@@ -2240,7 +2240,7 @@ export const blogContent = {
           <p style="margin: 8px 0 0 0; color: #1e293b; font-size: 12px; font-weight: 500;">Biodegradables</p>
         </div>
       </div>
-      <a href="/categorias/ecologia" style="display: inline-flex; align-items: center; gap: 8px; background: #16a34a; color: white; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 14px;">Ver Productos Ecológicos →</a>
+      <a href="/categorias/ecologia/" style="display: inline-flex; align-items: center; gap: 8px; background: #16a34a; color: white; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 14px;">Ver Productos Ecológicos →</a>
     </div>
 
     <h3 id="productos-de-larga-duración-y-utilidad">Productos de Larga Duración y Utilidad</h3>
@@ -2274,17 +2274,17 @@ export const blogContent = {
         <div style="background: white; padding: 16px; border-radius: 12px;">
           <p style="margin: 0 0 8px 0; color: #a855f7; font-size: 12px; font-weight: 600;">CLIENTES VIP</p>
           <p style="margin: 0 0 12px 0; color: #1e293b; font-size: 14px;">Sets premium, tecnología de alta gama, mochilas ejecutivas</p>
-          <a href="/categorias/tecnologia-promocional" style="color: #a855f7; font-size: 13px; font-weight: 500; text-decoration: none;">Ver opciones →</a>
+          <a href="/categorias/tecnologia-promocional/" style="color: #a855f7; font-size: 13px; font-weight: 500; text-decoration: none;">Ver opciones →</a>
         </div>
         <div style="background: white; padding: 16px; border-radius: 12px;">
           <p style="margin: 0 0 8px 0; color: #a855f7; font-size: 12px; font-weight: 600;">COLABORADORES</p>
           <p style="margin: 0 0 12px 0; color: #1e293b; font-size: 14px;">Textiles corporativos, termos, kits de oficina</p>
-          <a href="/categorias/camisetas-y-confeccion-corporativa" style="color: #a855f7; font-size: 13px; font-weight: 500; text-decoration: none;">Ver opciones →</a>
+          <a href="/categorias/camisetas-y-confeccion-corporativa/" style="color: #a855f7; font-size: 13px; font-weight: 500; text-decoration: none;">Ver opciones →</a>
         </div>
         <div style="background: white; padding: 16px; border-radius: 12px;">
           <p style="margin: 0 0 8px 0; color: #a855f7; font-size: 12px; font-weight: 600;">PROSPECTOS</p>
           <p style="margin: 0 0 12px 0; color: #1e293b; font-size: 14px;">Bolígrafos, llaveros, artículos de bajo costo alto impacto</p>
-          <a href="/categorias/boligrafos-publicitarios" style="color: #a855f7; font-size: 13px; font-weight: 500; text-decoration: none;">Ver opciones →</a>
+          <a href="/categorias/boligrafos-publicitarios/" style="color: #a855f7; font-size: 13px; font-weight: 500; text-decoration: none;">Ver opciones →</a>
         </div>
       </div>
     </div>
@@ -2389,7 +2389,7 @@ export const blogContent = {
           <h4 style="margin: 0 0 8px 0; color: #1e293b; font-size: 20px;">Kits de Regalo Corporativos</h4>
           <p style="margin: 0 0 16px 0; color: #64748b; font-size: 14px; line-height: 1.6;">Paquetes armados con múltiples productos coordinados. Empaque premium incluido para una experiencia de unboxing memorable.</p>
           <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            <a href="/categorias/variedades" style="display: inline-flex; align-items: center; gap: 6px; background: #16a34a; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Ver Kits</a>
+            <a href="/categorias/variedades/" style="display: inline-flex; align-items: center; gap: 6px; background: #16a34a; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Ver Kits</a>
             <a href="https://wa.me/593999814838?text=Hola,%20me%20interesan%20kits%20de%20regalo%20corporativos%20para%20navidad" style="display: inline-flex; align-items: center; gap: 6px; background: #25D366; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px;">Armar mi Kit</a>
           </div>
         </div>
@@ -2620,17 +2620,17 @@ export const blogContent = {
     <h2>Explora Nuestras Categorías para Regalos Navideños</h2>
 
     <ul>
-      <li><strong><a href="/categorias/mugs-y-termos-personalizados">Tazas y Termos</a></strong> - Perfectos para las mañanas de invierno</li>
-      <li><strong><a href="/categorias/articulos-de-oficina-personalizados">Artículos de Oficina</a></strong> - Calendarios, agendas y más</li>
-      <li><strong><a href="/categorias/tecnologia-promocional">Tecnología Promocional</a></strong> - Gadgets que impresionan</li>
-      <li><strong><a href="/categorias/ecologia">Productos Ecológicos</a></strong> - Regalos con conciencia ambiental</li>
-      <li><strong><a href="/categorias/variedades">Variedades</a></strong> - Sets y kits de regalo</li>
-      <li><strong><a href="/categorias/camisetas-y-confeccion-corporativa">Textiles Personalizados</a></strong> - Bufandas, gorros y más</li>
+      <li><strong><a href="/categorias/mugs-y-termos-personalizados/">Tazas y Termos</a></strong> - Perfectos para las mañanas de invierno</li>
+      <li><strong><a href="/categorias/articulos-de-oficina-personalizados/">Artículos de Oficina</a></strong> - Calendarios, agendas y más</li>
+      <li><strong><a href="/categorias/tecnologia-promocional/">Tecnología Promocional</a></strong> - Gadgets que impresionan</li>
+      <li><strong><a href="/categorias/ecologia/">Productos Ecológicos</a></strong> - Regalos con conciencia ambiental</li>
+      <li><strong><a href="/categorias/variedades/">Variedades</a></strong> - Sets y kits de regalo</li>
+      <li><strong><a href="/categorias/camisetas-y-confeccion-corporativa/">Textiles Personalizados</a></strong> - Bufandas, gorros y más</li>
     </ul>
 
     <p>En <strong>KS Promocionales</strong> te ayudamos a encontrar los productos navideños perfectos para tu campaña. <a href="https://wa.me/593999814838?text=Hola,%20necesito%20asesoría%20para%20elegir%20productos%20promocionales%20navideños">Escríbenos por WhatsApp</a> para una asesoría personalizada y sin compromiso.</p>
 
-    <p>Descubre ideas frescas en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o regala calidez esta temporada con nuestra colección de <a href="/categorias/mugs-y-termos-personalizados" class="text-primary hover:underline font-medium">mugs y termos personalizados</a>.</p>
+    <p>Descubre ideas frescas en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o regala calidez esta temporada con nuestra colección de <a href="/categorias/mugs-y-termos-personalizados/" class="text-primary hover:underline font-medium">mugs y termos personalizados</a>.</p>
   `,
 
   'adios-a-las-perdidas-boomtag-bp-29-el-rastreador-airtag-promocional-que-impulsa-tu-marca': `
@@ -2680,7 +2680,7 @@ export const blogContent = {
 <p>¿Listo para llevar tu marca al siguiente nivel? Contáctanos ahora mismo para hablar con un asesor experto que te guiará en el proceso. ¡Estamos aquí para ayudarte a alcanzar tus objetivos de marketing! Llama al [Numero de telefono] o envíanos un correo a [Correo electrónico]. ¡Te esperamos!</p>
 <h2>Conclusion</h2>
 <p>En resumen, el Boomtag BP-29 se erige como una solución integral para la gestión de activos y una herramienta de marketing promocional de vanguardia. Permite a tus clientes y empleados mantener sus pertenencias seguras, al tiempo que tu marca gana visibilidad constante y un posicionamiento innovador. No se trata solo de evitar pérdidas, sino de construir lealtad y fortalecer tu imagen. ¿Listo para transformar la manera en que te conectas con tu audiencia y proteges tus valiosos recursos? ¡Solicita hoy mismo una cotización y descubre cómo el Boomtag BP-29 puede revolucionar tu estrategia!</p>
-<p>Descubre más gadgets innovadores en nuestra <a href="/categorias/tecnologia-promocional" class="text-primary hover:underline font-medium">categoría de tecnología promocional</a>, o explora nuestros <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> para sorprender a tus clientes.</p>
+<p>Descubre más gadgets innovadores en nuestra <a href="/categorias/tecnologia-promocional/" class="text-primary hover:underline font-medium">categoría de tecnología promocional</a>, o explora nuestros <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a> para sorprender a tus clientes.</p>
 <p>---</p>
 <h2>¿Listo para impulsar tu marca con BP-29?</h2>
 <blockquote><p><strong>¿Te interesa este producto?</strong></p><p><a href="https://wa.me/+593999814838?text=Hola%21%20Me%20interesa%20BP-29.%20Quisiera%20mas%20informacion.">Solicita tu cotización vía WhatsApp aquí</a></p></blockquote>
@@ -2693,7 +2693,7 @@ export const blogContent = {
 
 <p>¿Cuántas veces al día toca tu equipo de trabajo superficies compartidas, bolígrafos prestados o elementos de oficina que pasan de mano en mano? En entornos corporativos, la higiene ya no es solo responsabilidad del área de facilities: es también una declaración de valores de marca. Las empresas que entregan artículos promocionales con propiedades antimicrobianas no solo cuidan a sus colaboradores y clientes, también comunican un mensaje poderoso: <strong>nos importa tu bienestar</strong>.</p>
 
-<p>En KS Promocionales llevamos esta tendencia al mundo del marketing B2B en Ecuador. Si buscas un regalo corporativo que combine utilidad real, diferenciación y cuidado de la salud, los <a href="/categorias/antimicrobianos">productos antimicrobianos promocionales</a> son exactamente lo que tu estrategia necesita.</p>
+<p>En KS Promocionales llevamos esta tendencia al mundo del marketing B2B en Ecuador. Si buscas un regalo corporativo que combine utilidad real, diferenciación y cuidado de la salud, los <a href="/categorias/antimicrobianos/">productos antimicrobianos promocionales</a> son exactamente lo que tu estrategia necesita.</p>
 
 <h2>¿Qué son los productos promocionales antimicrobianos?</h2>
 
@@ -2743,11 +2743,11 @@ export const blogContent = {
 <p>El proceso de personalización de artículos antimicrobianos es prácticamente idéntico al de cualquier artículo promocional convencional. Lo importante es confirmar que la técnica de impresión elegida no afecte las propiedades del material.</p>
 
 <ul>
-  <li><strong>Bolígrafos antibacterianos (<a href="/categorias/boligrafos-publicitarios">ver categoría escritura</a>):</strong> se personalizan con serigrafía o tampografía directamente sobre la carcasa. El acabado antimicrobiano es del material, no de la tinta, así que la personalización es totalmente compatible.</li>
+  <li><strong>Bolígrafos antibacterianos (<a href="/categorias/boligrafos-publicitarios/">ver categoría escritura</a>):</strong> se personalizan con serigrafía o tampografía directamente sobre la carcasa. El acabado antimicrobiano es del material, no de la tinta, así que la personalización es totalmente compatible.</li>
   <li><strong>Dispensadores de gel:</strong> impresión de logo en etiqueta adhesiva de alta calidad o serigrafía directa en el cuerpo plástico. Se puede incluir el nombre del evento, fecha y mensaje personalizado.</li>
   <li><strong>Sets de cubiertos:</strong> grabado láser o serigrafía en el estuche. El material del cubierto en sí no requiere personalización adicional.</li>
   <li><strong>Mascarillas:</strong> bordado o impresión sublimada del logo en la parte exterior. Importante verificar que el tratamiento sea de la tela y no un coating que se degrade con el lavado.</li>
-  <li><strong>Artículos de <a href="/categorias/articulos-de-oficina-personalizados">oficina</a> en general:</strong> mouse pads, organizadores y superficies de trabajo con tratamiento antimicrobiano se personalizan con sublimación o impresión UV.</li>
+  <li><strong>Artículos de <a href="/categorias/articulos-de-oficina-personalizados/">oficina</a> en general:</strong> mouse pads, organizadores y superficies de trabajo con tratamiento antimicrobiano se personalizan con sublimación o impresión UV.</li>
 </ul>
 
 <p>En KS Promocionales te asesoramos en cada paso: desde la selección del artículo correcto para tu industria hasta la técnica de personalización que mejor represente tu marca.</p>
@@ -2763,7 +2763,7 @@ export const blogContent = {
   <li><strong>Asesoría en tendencias:</strong> te orientamos sobre qué artículo funciona mejor según tu industria, el mensaje que quieres comunicar y el perfil de tu audiencia.</li>
 </ul>
 
-<p>Explora nuestra línea completa de <a href="/categorias/antimicrobianos">productos antimicrobianos personalizables</a> y descubre cómo transformar un artículo de higiene cotidiana en el embajador más constante de tu marca. ¿Listo para dar el paso? Escríbenos y te preparamos una cotización sin compromiso.</p>
+<p>Explora nuestra línea completa de <a href="/categorias/antimicrobianos/">productos antimicrobianos personalizables</a> y descubre cómo transformar un artículo de higiene cotidiana en el embajador más constante de tu marca. ¿Listo para dar el paso? Escríbenos y te preparamos una cotización sin compromiso.</p>
 
   `,
 
@@ -2784,7 +2784,7 @@ export const blogContent = {
   <li><strong>Asociación emocional positiva:</strong> se usa en momentos de disfrute: reuniones con amigos, celebraciones, partidos de fútbol, almuerzos familiares. Tu marca queda asociada a esos momentos positivos, no a momentos de necesidad o estrés.</li>
 </ul>
 
-<p>Explora nuestra línea completa de artículos de <a href="/categorias/bar-y-vino">bar y vino personalizables</a> para complementar tu estrategia promocional.</p>
+<p>Explora nuestra línea completa de artículos de <a href="/categorias/bar-y-vino/">bar y vino personalizables</a> para complementar tu estrategia promocional.</p>
 
 <h2>Beneficios concretos para las empresas que lo usan</h2>
 
@@ -2813,7 +2813,7 @@ export const blogContent = {
   <li><strong>Hoteles y hospedajes:</strong> como artículo de bienvenida en habitaciones o como parte del kit de amenities para estadías largas, genera una recordación positiva del establecimiento.</li>
 </ul>
 
-<p>Descubre también nuestra categoría de <a href="/categorias/hogar">artículos para el hogar</a> y <a href="/categorias/novedades">novedades</a> donde encontrarás artículos complementarios para armar kits de regalo completos.</p>
+<p>Descubre también nuestra categoría de <a href="/categorias/hogar/">artículos para el hogar</a> y <a href="/categorias/novedades/">novedades</a> donde encontrarás artículos complementarios para armar kits de regalo completos.</p>
 
 <h2>Cómo personalizar tu destapador con imán: lo que necesitas saber</h2>
 
@@ -2863,7 +2863,7 @@ export const blogContent = {
 
 <p>A diferencia de las herramientas de marca blanca sin respaldo, los productos Mustang tienen una percepción de marca que ya trabaja a tu favor: el receptor sabe que recibe algo de calidad real, no un artículo decorativo.</p>
 
-<p>Explora toda la línea disponible en nuestra categoría de <a href="/categorias/herramientas">herramientas promocionales</a>.</p>
+<p>Explora toda la línea disponible en nuestra categoría de <a href="/categorias/herramientas/">herramientas promocionales</a>.</p>
 
 <h2>Beneficios de regalar sets de herramientas como artículo corporativo</h2>
 
@@ -2905,7 +2905,7 @@ export const blogContent = {
 
 <p>Recuerda siempre pedir una prueba de color antes de aprobar la producción masiva. En KS Promocionales incluimos esta validación en nuestro proceso estándar.</p>
 
-<p>También puedes combinar el set de herramientas con otros artículos de nuestras categorías <a href="/categorias/novedades">novedades</a> y <a href="/categorias/articulos-de-oficina-personalizados">oficina</a> para armar un kit corporativo completo con mayor impacto visual.</p>
+<p>También puedes combinar el set de herramientas con otros artículos de nuestras categorías <a href="/categorias/novedades/">novedades</a> y <a href="/categorias/articulos-de-oficina-personalizados/">oficina</a> para armar un kit corporativo completo con mayor impacto visual.</p>
 
 <h2>Por qué elegir KS Promocionales para tus herramientas Mustang</h2>
 
@@ -2918,7 +2918,7 @@ export const blogContent = {
   <li><strong>Facturación empresarial:</strong> proceso de compra pensado para departamentos de compras y marketing con requerimientos de documentación formal.</li>
 </ul>
 
-<p>¿Tienes un evento, lanzamiento de producto o campaña de fidelización próxima? Es el momento ideal para incorporar los <a href="/categorias/herramientas">sets de herramientas Mustang personalizados</a> en tu estrategia. Contáctanos hoy y recibe tu cotización en menos de 24 horas.</p>
+<p>¿Tienes un evento, lanzamiento de producto o campaña de fidelización próxima? Es el momento ideal para incorporar los <a href="/categorias/herramientas/">sets de herramientas Mustang personalizados</a> en tu estrategia. Contáctanos hoy y recibe tu cotización en menos de 24 horas.</p>
 
   `,
   'cucharas-y-tenedores-que-protegen-descubre-el-set-de-cubiertos-antibacterianos-para-empresas-en-ecuador': `<p class="text-gray-700 leading-relaxed mb-4">¿Te imaginas un utensilio que no solo te sirva para disfrutar de un delicioso encebollado en Guayaquil o un locro quiteño, sino que también proteja tu salud? En un mundo donde la higiene es primordial, especialmente en el ámbito empresarial, los cubiertos tradicionales pueden convertirse en un foco de preocupación. La buena noticia es que existe una solución innovadora y efectiva: ¡el set de cubiertos eco-material antibacteriano!</p>
@@ -3010,7 +3010,7 @@ export const blogContent = {
 <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">Conclusion</h2>
 
 <p class="text-gray-700 leading-relaxed mb-4">En resumen, el Set de Cubiertos Eco Antibacteriano representa una inversión inteligente para cualquier empresa ecuatoriana que valore la salud de sus colaboradores y clientes, y que busque proyectar una imagen moderna y comprometida con el medio ambiente. Desde Quito hasta Guayaquil y Cuenca, estos cubiertos ofrecen una solución higiénica y elegante para el día a día, al tiempo que potencian el reconocimiento de tu marca. No pierdas la oportunidad de destacar y diferenciarte. ¡Contáctanos hoy mismo para obtener una cotización personalizada y descubre cómo estos sets de cubiertos pueden transformar tu estrategia promocional!</p>
-<p class="text-gray-700 leading-relaxed mb-4">Explora nuestra gama de <a href="/categorias/antimicrobianos" class="text-primary hover:underline font-medium">productos promocionales antimicrobianos</a> para cuidar la salud de tus clientes, o descubre nuestros <a href="/categorias/hogar" class="text-primary hover:underline font-medium">artículos promocionales para el hogar</a>.</p>
+<p class="text-gray-700 leading-relaxed mb-4">Explora nuestra gama de <a href="/categorias/antimicrobianos/" class="text-primary hover:underline font-medium">productos promocionales antimicrobianos</a> para cuidar la salud de tus clientes, o descubre nuestros <a href="/categorias/hogar/" class="text-primary hover:underline font-medium">artículos promocionales para el hogar</a>.</p>
 
 <hr class="my-8 border-gray-200" />
 
@@ -3107,13 +3107,13 @@ export const blogContent = {
 
 <p class="text-gray-700 leading-relaxed mb-4">Adicionalmente, a diferencia de la publicidad digital, el cuello multifuncional no tiene un "costo de renovación" mensual. Cada vez que el beneficiario lo usa, su marca comunica sin costo adicional. Este efecto residual acumulado durante meses o años es uno de los argumentos más sólidos a favor del merchandising textil como canal de branding a largo plazo.</p>
 
-<p class="text-gray-700 leading-relaxed mb-4">Explora nuestra línea completa de <a href="/categorias/deportes" class="text-primary hover:underline font-medium">artículos promocionales para deportes</a> y descubre toda nuestra colección de <a href="/categorias/camisetas-y-confeccion-corporativa" class="text-primary hover:underline font-medium">confección y textiles personalizados</a> para encontrar la combinación perfecta para tu estrategia.</p>
+<p class="text-gray-700 leading-relaxed mb-4">Explora nuestra línea completa de <a href="/categorias/deportes/" class="text-primary hover:underline font-medium">artículos promocionales para deportes</a> y descubre toda nuestra colección de <a href="/categorias/camisetas-y-confeccion-corporativa/" class="text-primary hover:underline font-medium">confección y textiles personalizados</a> para encontrar la combinación perfecta para tu estrategia.</p>
 
 <h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4 border-l-4 border-primary pl-4">¡Impulsa tu Marca Hoy!</h2>
 
 <p class="text-gray-700 leading-relaxed mb-4">Debido a la altísima demanda, la disponibilidad es limitada. ¡Contáctanos HOY mismo para asegurar tu pedido!</p>
 
-<p class="text-gray-700 leading-relaxed mb-4">Complementa tu estrategia con nuestra selección de <a href="/categorias/deportes" class="text-primary hover:underline font-medium">artículos promocionales para deportes</a> y toda nuestra línea de <a href="/categorias/camisetas-y-confeccion-corporativa" class="text-primary hover:underline font-medium">confección y textiles personalizados</a>.</p>
+<p class="text-gray-700 leading-relaxed mb-4">Complementa tu estrategia con nuestra selección de <a href="/categorias/deportes/" class="text-primary hover:underline font-medium">artículos promocionales para deportes</a> y toda nuestra línea de <a href="/categorias/camisetas-y-confeccion-corporativa/" class="text-primary hover:underline font-medium">confección y textiles personalizados</a>.</p>
 
 <hr class="my-8 border-gray-200" />
 
@@ -3228,7 +3228,7 @@ export const blogContent = {
 
 <p class="text-gray-700 leading-relaxed mb-4">Nuestro equipo de asesores está listo para ayudarte a elegir la mejor opción de personalización para tu empresa.</p>
 
-<p class="text-gray-700 leading-relaxed mb-4">Descubre más opciones en nuestra línea de <a href="/categorias/antimicrobianos" class="text-primary hover:underline font-medium">productos promocionales antimicrobianos</a>, o explora toda nuestra colección de <a href="/categorias/boligrafos-publicitarios" class="text-primary hover:underline font-medium">artículos de escritura personalizados</a>.</p>
+<p class="text-gray-700 leading-relaxed mb-4">Descubre más opciones en nuestra línea de <a href="/categorias/antimicrobianos/" class="text-primary hover:underline font-medium">productos promocionales antimicrobianos</a>, o explora toda nuestra colección de <a href="/categorias/boligrafos-publicitarios/" class="text-primary hover:underline font-medium">artículos de escritura personalizados</a>.</p>
 
 <blockquote class="border-l-4 border-primary pl-4 italic text-gray-600 my-4"><strong>Dato Pro:</strong> Aprovecha el precio especial "BOMBA" disponible por tiempo limitado.</blockquote>
 <blockquote class="border-l-4 border-primary pl-4 italic text-gray-600 my-4">🛒 <strong><a href="https://www.kronosolopromocionales.com/#categorias" class="text-primary hover:underline font-medium">Ver catálogo completo de Promocionales</a></strong></blockquote>
@@ -3264,7 +3264,7 @@ export const blogContent = {
       </div>
     </div>
     <div style="text-align: center; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
-      <a href="/categorias/ecologia" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #ea580c; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: transform 0.2s;">
+      <a href="/categorias/ecologia/" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #ea580c; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: transform 0.2s;">
         🛒 Ver Catálogo
       </a>
       <a href="https://wa.me/593999814838?text=Hola%2C%20me%20interesan%20los%20ecologia%20promocionales" style="display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: white; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
@@ -3331,7 +3331,7 @@ export const blogContent = {
     <img src="https://cataprom.com/images/productos/9914.jpg" alt="Bolsa ecológica de algodón personalizada con logo para empresas Ecuador" style="width: 70px; height: 70px; object-fit: contain; border-radius: 10px; background: white; padding: 8px;" />
     <img src="https://cataprom.com/images/productos/10652.jpg" alt="Cuaderno de bambú ecológico personalizado para regalos corporativos Ecuador" style="width: 70px; height: 70px; object-fit: contain; border-radius: 10px; background: white; padding: 8px;" />
   </div>
-  <a href="/categorias/ecologia" style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%); color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
+  <a href="/categorias/ecologia/" style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%); color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
     Explorar Productos Ecológicos →
   </a>
 </div>
@@ -3360,7 +3360,7 @@ export const blogContent = {
         <a href="https://wa.me/593999814838?text=Hola%2C%20necesito%20cotizaci%C3%B3n%20para%20ecologia%20promocionales" style="display: inline-flex; align-items: center; gap: 6px; background: #22c55e; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
           💬 Cotizar Mayoreo
         </a>
-        <a href="/categorias/ecologia" style="display: inline-flex; align-items: center; gap: 6px; background: white; color: #166534; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px; border: 2px solid #22c55e;">
+        <a href="/categorias/ecologia/" style="display: inline-flex; align-items: center; gap: 6px; background: white; color: #166534; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px; border: 2px solid #22c55e;">
           Ver Productos
         </a>
       </div>
@@ -3434,7 +3434,7 @@ export const blogContent = {
     <img src="https://cataprom.com/images/productos/9914.jpg" alt="Bolsa ecológica de algodón personalizada con logo para empresas Ecuador" style="width: 55px; height: 55px; object-fit: contain; border-radius: 8px; background: white; padding: 6px;" />
     <img src="https://cataprom.com/images/productos/10652.jpg" alt="Cuaderno de bambú ecológico personalizado para regalos corporativos Ecuador" style="width: 55px; height: 55px; object-fit: contain; border-radius: 8px; background: white; padding: 6px;" />
   </div>
-  <a href="/categorias/ecologia" style="display: inline-block; background: white; color: #059669; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
+  <a href="/categorias/ecologia/" style="display: inline-block; background: white; color: #059669; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
     Ver Productos Ecológicos Disponibles →
   </a>
 </div>
@@ -3458,7 +3458,7 @@ export const blogContent = {
 
 <p>No esperes más para unirte a la tendencia de la sostenibilidad. ¡Contáctanos hoy mismo y descubre cómo podemos ayudarte a crear productos promocionales ecológicos que marquen la diferencia!</p>
 
-<p>Explora nuestra categoría de <a href="/categorias/ecologia" class="text-primary hover:underline font-medium">productos promocionales ecológicos personalizados</a> para tu empresa.</p>
+<p>Explora nuestra categoría de <a href="/categorias/ecologia/" class="text-primary hover:underline font-medium">productos promocionales ecológicos personalizados</a> para tu empresa.</p>
 
 <div style="background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%); padding: 40px; border-radius: 20px; margin: 40px 0; text-align: center;">
   <h3 style="color: white; font-size: 32px; margin: 0 0 16px 0; font-weight: bold;">¿Listo para impulsar tu marca?</h3>
@@ -3482,7 +3482,7 @@ export const blogContent = {
         <img src="https://cataprom.com/images/productos/10652.jpg" alt="Cuaderno Bambú" style="width: 75px; height: 75px; object-fit: contain; border-radius: 12px; background: white; padding: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
     </div>
     <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
-      <a href="/categorias/ecologia" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #7c3aed; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
+      <a href="/categorias/ecologia/" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #7c3aed; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
         🛒 Explorar Catálogo
       </a>
       <a href="https://wa.me/593999814838?text=Hola%2C%20me%20interesan%20los%20ecologia%20promocionales" style="display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: white; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
@@ -3712,7 +3712,7 @@ export const blogContent = {
 
 <p>En resumen, los <em>productos promocionales en Quito para empresas</em> son una herramienta poderosa para aumentar la visibilidad de tu marca, fidelizar clientes y generar un impacto duradero. ¡Elige los productos adecuados, personalízalos y observa cómo tu negocio crece!</p>
 
-<p>Descubre las últimas tendencias en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o impacta a tus clientes con nuestra <a href="/categorias/tecnologia-promocional" class="text-primary hover:underline font-medium">línea de tecnología promocional</a>.</p>
+<p>Descubre las últimas tendencias en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o impacta a tus clientes con nuestra <a href="/categorias/tecnologia-promocional/" class="text-primary hover:underline font-medium">línea de tecnología promocional</a>.</p>
 
 <div style="background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%); padding: 40px; border-radius: 20px; margin: 40px 0; text-align: center;">
   <h3 style="color: white; font-size: 32px; margin: 0 0 16px 0; font-weight: bold;">¿Listo para impulsar tu marca?</h3>
@@ -3782,7 +3782,7 @@ export const blogContent = {
       </div>
     </div>
     <div style="text-align: center; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
-      <a href="/categorias/llaveros-personalizados" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #ea580c; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: transform 0.2s;">
+      <a href="/categorias/llaveros-personalizados/" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #ea580c; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: transform 0.2s;">
         🛒 Ver Catálogo
       </a>
       <a href="https://wa.me/593999814838?text=Hola%2C%20me%20interesan%20los%20llaveros%20promocionales" style="display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: white; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
@@ -3857,7 +3857,7 @@ Aquí te mostramos algunas razones clave por las que deberías considerar los ll
     <img src="https://cataprom.com/images/productos/2174.jpg" alt="Llavero de cuero personalizado para regalos corporativos Ecuador" style="width: 70px; height: 70px; object-fit: contain; border-radius: 10px; background: white; padding: 8px;" />
     <img src="https://cataprom.com/images/productos/3509.jpg" alt="Llavero acrílico con logo grabado para empresas en Ecuador" style="width: 70px; height: 70px; object-fit: contain; border-radius: 10px; background: white; padding: 8px;" />
   </div>
-  <a href="/categorias/llaveros-personalizados" style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%); color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
+  <a href="/categorias/llaveros-personalizados/" style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%); color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
     Explorar Llaveros →
   </a>
 </div>
@@ -3897,7 +3897,7 @@ Aquí te mostramos algunas razones clave por las que deberías considerar los ll
         <a href="https://wa.me/593999814838?text=Hola%2C%20necesito%20cotizaci%C3%B3n%20para%20llaveros%20promocionales" style="display: inline-flex; align-items: center; gap: 6px; background: #22c55e; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
           💬 Cotizar Mayoreo
         </a>
-        <a href="/categorias/llaveros-personalizados" style="display: inline-flex; align-items: center; gap: 6px; background: white; color: #166534; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px; border: 2px solid #22c55e;">
+        <a href="/categorias/llaveros-personalizados/" style="display: inline-flex; align-items: center; gap: 6px; background: white; color: #166534; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px; border: 2px solid #22c55e;">
           Ver Productos
         </a>
       </div>
@@ -3961,13 +3961,13 @@ Los llaveros promocionales se pueden utilizar en una variedad de situaciones:
     <img src="https://cataprom.com/images/productos/2174.jpg" alt="Llavero de cuero personalizado para regalos corporativos Ecuador" style="width: 55px; height: 55px; object-fit: contain; border-radius: 8px; background: white; padding: 6px;" />
     <img src="https://cataprom.com/images/productos/3509.jpg" alt="Llavero acrílico con logo grabado para empresas en Ecuador" style="width: 55px; height: 55px; object-fit: contain; border-radius: 8px; background: white; padding: 6px;" />
   </div>
-  <a href="/categorias/llaveros-personalizados" style="display: inline-block; background: white; color: #059669; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
+  <a href="/categorias/llaveros-personalizados/" style="display: inline-block; background: white; color: #059669; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 15px;">
     Ver Llaveros Disponibles →
   </a>
 </div>
 
 
-<p>1.  <strong>Visita nuestra tienda online:</strong> Explora nuestra amplia selección de llaveros promocionales. [<a href="/categorias/llaveros-personalizados" class="cta-store">/categorias/llaveros-personalizados</a>]
+<p>1.  <strong>Visita nuestra tienda online:</strong> Explora nuestra amplia selección de llaveros promocionales. [<a href="/categorias/llaveros-personalizados/" class="cta-store">/categorias/llaveros-personalizados</a>]
 2.  <strong>Elige el modelo que mejor se adapte a tus necesidades:</strong> Considera tu presupuesto, público objetivo y mensaje que quieres transmitir.
 3.  <strong>Personaliza tu diseño:</strong> Sube tu logo, añade un mensaje creativo y elige los colores que representen tu marca.
 4.  <strong>Realiza tu pedido:</strong> ¡Recibe tus llaveros promocionales en la puerta de tu casa u oficina!</p>
@@ -4002,7 +4002,7 @@ Los llaveros promocionales se pueden utilizar en una variedad de situaciones:
         <img src="https://cataprom.com/images/productos/3509.jpg" alt="Llavero Metálico" style="width: 75px; height: 75px; object-fit: contain; border-radius: 12px; background: white; padding: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
     </div>
     <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
-      <a href="/categorias/llaveros-personalizados" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #7c3aed; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
+      <a href="/categorias/llaveros-personalizados/" style="display: inline-flex; align-items: center; gap: 8px; background: white; color: #7c3aed; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
         🛒 Explorar Catálogo
       </a>
       <a href="https://wa.me/593999814838?text=Hola%2C%20me%20interesan%20los%20llaveros%20promocionales" style="display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: white; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
@@ -4062,7 +4062,7 @@ Los llaveros promocionales se pueden utilizar en una variedad de situaciones:
 <ul>
 <li>  <strong>Bolígrafos de plástico:</strong> Económicos y versátiles, ideales para grandes campañas.</li><li>  <strong>Bolígrafos de metal:</strong> Elegantes y duraderos, perfectos para regalos corporativos.</li><li>  <strong>Bolígrafos ecológicos:</strong> Fabricados con materiales reciclados, ideales para empresas con conciencia ambiental.</li><li>  <strong>Bolígrafos multifunción:</strong> Con puntero para pantallas táctiles, linterna o regla, para mayor utilidad.</li><li>  <strong>Sets de regalo:</strong> Incluyen bolígrafo y otros accesorios, como llaveros o libretas.</li>
 </ul>
-Visita nuestra sección de <a href="/categorias/boligrafos-publicitarios" class="text-primary hover:underline font-medium">artículos de escritura personalizados</a> para explorar todas las opciones.
+Visita nuestra sección de <a href="/categorias/boligrafos-publicitarios/" class="text-primary hover:underline font-medium">artículos de escritura personalizados</a> para explorar todas las opciones.
 
 <h2>Personalización y Usos Estratégicos</h2>
 
@@ -4352,7 +4352,7 @@ Estos son solo algunos ejemplos de cómo los <em>productos promocionales carnava
 
 <p>Contacta con nosotros hoy mismo y descubre cómo podemos ayudarte a crear productos promocionales únicos y efectivos que hagan que tu marca sea la reina del Carnaval.</p>
 
-<p>Inspírate en nuestra selección de <a href="/categorias/variedades" class="text-primary hover:underline font-medium">artículos promocionales variados</a> perfectos para esta temporada, o descubre las últimas tendencias en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>.</p>
+<p>Inspírate en nuestra selección de <a href="/categorias/variedades/" class="text-primary hover:underline font-medium">artículos promocionales variados</a> perfectos para esta temporada, o descubre las últimas tendencias en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>.</p>
 
 <div style="background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%); padding: 40px; border-radius: 20px; margin: 40px 0; text-align: center;">
   <h3 style="color: white; font-size: 32px; margin: 0 0 16px 0; font-weight: bold;">¿Listo para impulsar tu marca?</h3>
@@ -4511,7 +4511,7 @@ Un empaque atractivo puede hacer que tu regalo sea aún más memorable.
 
 <p>Los <strong>regalos corporativos para el dia del amor y amistad ecuador</strong> son una herramienta poderosa para fortalecer la relación con tus clientes y empleados. ¡No pierdas la oportunidad de demostrarles cuánto te importan! Invierte en regalos que dejen una huella duradera y generen resultados positivos para tu negocio. ¡Haz que este <em>Día del Amor y la Amistad</em> sea inolvidable!</p>
 
-<p>Descubre ideas originales en nuestra sección de <a href="/categorias/novedades" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o sorprende con un detalle cálido con nuestra colección de <a href="/categorias/mugs-y-termos-personalizados" class="text-primary hover:underline font-medium">mugs y termos personalizados</a>.</p>
+<p>Descubre ideas originales en nuestra sección de <a href="/categorias/novedades/" class="text-primary hover:underline font-medium">productos promocionales novedosos</a>, o sorprende con un detalle cálido con nuestra colección de <a href="/categorias/mugs-y-termos-personalizados/" class="text-primary hover:underline font-medium">mugs y termos personalizados</a>.</p>
 
 <div style="background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%); padding: 40px; border-radius: 20px; margin: 40px 0; text-align: center;">
   <h3 style="color: white; font-size: 32px; margin: 0 0 16px 0; font-weight: bold;">¿Listo para impulsar tu marca este Día del Amor?</h3>
@@ -4638,7 +4638,7 @@ Un empaque atractivo puede hacer que tu regalo sea aún más memorable.
 
 <p>Las <strong>Bolas Antiestrés Neón promocionales para empresas</strong> son una forma original, efectiva y económica de promocionar tu marca en Ecuador. No solo alivian el estrés de tus clientes, sino que también generan una conexión positiva con tu marca y aumentan su visibilidad. ¡Contáctanos hoy mismo para obtener tu cotización!</p>
 
-<p>Explora nuestra colección completa de <a href="/categorias/antiestres" class="text-primary hover:underline font-medium">productos antiestrés promocionales personalizados</a> y encuentra el artículo ideal para aliviar el estrés de tus clientes mientras posicionas tu marca.</p>
+<p>Explora nuestra colección completa de <a href="/categorias/antiestres/" class="text-primary hover:underline font-medium">productos antiestrés promocionales personalizados</a> y encuentra el artículo ideal para aliviar el estrés de tus clientes mientras posicionas tu marca.</p>
 
 <p>
 <div style="background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%); padding: 40px; border-radius: 20px; margin: 40px 0; text-align: center;">

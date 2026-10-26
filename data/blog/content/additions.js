@@ -292,7 +292,7 @@ BAJO COSTO              │              ALTO COSTO
 <div style="background: #001A6E; color: white; border-radius: 16px; padding: 32px; margin: 32px 0; text-align: center;">
   <p style="margin: 0 0 12px; font-size: 20px; font-weight: 700;">¿Quieres que diseñemos juntos el kit promocional perfecto para tu cartera de clientes?</p>
   <p style="margin: 0 0 24px; color: #c7d2fe; font-size: 15px;">Analizamos tus 3 perfiles de cliente principales y te entregamos 3 fichas de producto con copywriting neuro-persuasivo incluido. Porque regalar a ciegas es tirar dinero. Regalar con ciencia es invertir.</p>
-  <a href="/contacto" style="display: inline-block; background: white; color: #001A6E; padding: 14px 32px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 16px;">Solicita tu Diagnóstico P.E.R.F.I.L. Gratuito</a>
+  <a href="/contacto/" style="display: inline-block; background: white; color: #001A6E; padding: 14px 32px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 16px;">Solicita tu Diagnóstico P.E.R.F.I.L. Gratuito</a>
 </div>
 
 <p>Mientras tanto, explora nuestro <a href="/regalos-corporativos/">catálogo de regalos corporativos</a> organizado por perfil y presupuesto.</p>
@@ -533,10 +533,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos Personalizados para Empresas</a></li>
-    <li><a href="/productos/boligrafo-mop-like-stylus-10030">Bolígrafo Mop Like Stylus</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos Personalizados</a></li>
-    <li><a href="/categorias/tecnologia-promocional">Tecnología Promocional</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos Personalizados para Empresas</a></li>
+    <li><a href="/productos/boligrafo-mop-like-stylus-10030/">Bolígrafo Mop Like Stylus</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos Personalizados</a></li>
+    <li><a href="/categorias/tecnologia-promocional/">Tecnología Promocional</a></li>
 </ul>
 `,
 
@@ -561,10 +561,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/antimicrobianos">Artículos Antimicrobianos Corporativos</a></li>
-    <li><a href="/productos/boligrafo-flom-4-1-antibacteriano-9531">Bolígrafo Flom 4-1 Antibacteriano</a></li>
-    <li><a href="/productos/boligrafo-spray-max-antibacteriano-9479">Bolígrafo Spray Max Antibacteriano</a></li>
-    <li><a href="/categorias/medicos">Artículos Médicos Promocionales</a></li>
+    <li><a href="/categorias/antimicrobianos/">Artículos Antimicrobianos Corporativos</a></li>
+    <li><a href="/productos/boligrafo-flom-4-1-antibacteriano-9531/">Bolígrafo Flom 4-1 Antibacteriano</a></li>
+    <li><a href="/productos/boligrafo-spray-max-antibacteriano-9479/">Bolígrafo Spray Max Antibacteriano</a></li>
+    <li><a href="/categorias/medicos/">Artículos Médicos Promocionales</a></li>
 </ul>
 `,
 
@@ -591,10 +591,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/mochilas-y-maletines-personalizados">Morrales y Maletines Personalizados</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos Personalizados</a></li>
-    <li><a href="/productos/termo-metalico-calypso-chili-500ml-9781">Termo Metalico Calypso Chili 500ml</a></li>
-    <li><a href="/categorias/relojes">Relojes Corporativos</a></li>
+    <li><a href="/categorias/mochilas-y-maletines-personalizados/">Morrales y Maletines Personalizados</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos Personalizados</a></li>
+    <li><a href="/productos/termo-metalico-calypso-chili-500ml-9781/">Termo Metalico Calypso Chili 500ml</a></li>
+    <li><a href="/categorias/relojes/">Relojes Corporativos</a></li>
 </ul>
 `,
 
@@ -637,10 +637,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos Por Mayor</a></li>
-    <li><a href="/categorias/gorras-personalizadas">Gorras Personalizadas Por Mayor</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos Por Mayor</a></li>
-    <li><a href="/categorias/articulos-de-oficina-personalizados">Artículos de Oficina Por Mayor</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos Por Mayor</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras Personalizadas Por Mayor</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos Por Mayor</a></li>
+    <li><a href="/categorias/articulos-de-oficina-personalizados/">Artículos de Oficina Por Mayor</a></li>
 </ul>
 `,
 
@@ -674,10 +674,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/ecologia">Artículos Ecológicos y Sostenibles</a></li>
-    <li><a href="/productos/espejo-cork-ii-10689">Espejo Cork ii</a></li>
-    <li><a href="/productos/bolsa-en-cambrel-baxter-5260">Bolsa en Cambrel Baxter</a></li>
-    <li><a href="/categorias/econature">Línea Econature (materiales naturales)</a></li>
+    <li><a href="/categorias/ecologia/">Artículos Ecológicos y Sostenibles</a></li>
+    <li><a href="/productos/espejo-cork-ii-10689/">Espejo Cork ii</a></li>
+    <li><a href="/productos/bolsa-en-cambrel-baxter-5260/">Bolsa en Cambrel Baxter</a></li>
+    <li><a href="/categorias/econature/">Línea Econature (materiales naturales)</a></li>
 </ul>
 `,
 
@@ -707,10 +707,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos Personalizados</a></li>
-    <li><a href="/categorias/mochilas-y-maletines-personalizados">Morrales y Maletines Corporativos</a></li>
-    <li><a href="/categorias/tecnologia-promocional">Tecnología Promocional</a></li>
-    <li><a href="/productos/speaker-bluetooth-bass-swiss-peak-8933">Speaker Bluetooth Bass Swisspeak</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos Personalizados</a></li>
+    <li><a href="/categorias/mochilas-y-maletines-personalizados/">Morrales y Maletines Corporativos</a></li>
+    <li><a href="/categorias/tecnologia-promocional/">Tecnología Promocional</a></li>
+    <li><a href="/productos/speaker-bluetooth-bass-swiss-peak-8933/">Speaker Bluetooth Bass Swisspeak</a></li>
 </ul>
 `,
 
@@ -760,10 +760,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos con Tampografía y Grabado</a></li>
-    <li><a href="/categorias/gorras-personalizadas">Gorras con Bordado Corporativo</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs Sublimables</a></li>
-    <li><a href="/categorias/camisetas-y-confeccion-corporativa">Confección y Textiles con Bordado</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos con Tampografía y Grabado</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras con Bordado Corporativo</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs Sublimables</a></li>
+    <li><a href="/categorias/camisetas-y-confeccion-corporativa/">Confección y Textiles con Bordado</a></li>
 </ul>
 `,
 
@@ -790,10 +790,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/llaveros-personalizados">Ver Catálogo de Llaveros Personalizados</a></li>
-    <li><a href="/productos/llavero-pito-maxi-7877">Llavero Pito Maxi</a></li>
-    <li><a href="/productos/mini-llavero-pito-3156">Mini Llavero Pito</a></li>
-    <li><a href="/productos/llavero-destapador-nash-7432">Llavero Destapador Nash</a></li>
+    <li><a href="/categorias/llaveros-personalizados/">Ver Catálogo de Llaveros Personalizados</a></li>
+    <li><a href="/productos/llavero-pito-maxi-7877/">Llavero Pito Maxi</a></li>
+    <li><a href="/productos/mini-llavero-pito-3156/">Mini Llavero Pito</a></li>
+    <li><a href="/productos/llavero-destapador-nash-7432/">Llavero Destapador Nash</a></li>
 </ul>
 `,
 
@@ -821,8 +821,8 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/gorras-personalizadas">Gorras Personalizadas para Eventos</a></li>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos Corporativos</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras Personalizadas para Eventos</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos Corporativos</a></li>
     <li><a href="/merchandising-corporativo/">Artículos para Ferias y Eventos</a></li>
     <li><a href="/articulos-promocionales/">Ver todos los Artículos Promocionales</a></li>
 </ul>
@@ -855,10 +855,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/precio-bomba">Productos Precio Bomba (Ofertas)</a></li>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos desde precio mínimo</a></li>
-    <li><a href="/categorias/llaveros-personalizados">Llaveros Económicos</a></li>
-    <li><a href="/productos/mini-llavero-pito-3156">Mini Llavero Pito</a></li>
+    <li><a href="/categorias/precio-bomba/">Productos Precio Bomba (Ofertas)</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos desde precio mínimo</a></li>
+    <li><a href="/categorias/llaveros-personalizados/">Llaveros Económicos</a></li>
+    <li><a href="/productos/mini-llavero-pito-3156/">Mini Llavero Pito</a></li>
 </ul>
 `,
 
@@ -887,10 +887,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/ecologia">Artículos Ecológicos y Sostenibles</a></li>
-    <li><a href="/productos/bolsa-en-cambrel-baxter-5260">Bolsa en Cambrel Baxter</a></li>
-    <li><a href="/categorias/econature">Línea Econature — materiales naturales</a></li>
-    <li><a href="/productos/boligrafo-carter-eco-10533">Bolígrafo Carter-eco (bambú)</a></li>
+    <li><a href="/categorias/ecologia/">Artículos Ecológicos y Sostenibles</a></li>
+    <li><a href="/productos/bolsa-en-cambrel-baxter-5260/">Bolsa en Cambrel Baxter</a></li>
+    <li><a href="/categorias/econature/">Línea Econature — materiales naturales</a></li>
+    <li><a href="/productos/boligrafo-carter-eco-10533/">Bolígrafo Carter-eco (bambú)</a></li>
 </ul>
 `,
 
@@ -920,10 +920,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/llaveros-personalizados">Llaveros y Accesorios Personalizados</a></li>
-    <li><a href="/productos/llavero-destapador-nash-7432">Llavero Destapador Nash</a></li>
-    <li><a href="/categorias/bar-y-vino">Set de Vino y Bar Corporativo</a></li>
-    <li><a href="/productos/set-de-vino-bottle-4049">Set de Vino Bottle</a></li>
+    <li><a href="/categorias/llaveros-personalizados/">Llaveros y Accesorios Personalizados</a></li>
+    <li><a href="/productos/llavero-destapador-nash-7432/">Llavero Destapador Nash</a></li>
+    <li><a href="/categorias/bar-y-vino/">Set de Vino y Bar Corporativo</a></li>
+    <li><a href="/productos/set-de-vino-bottle-4049/">Set de Vino Bottle</a></li>
 </ul>
 `,
 
@@ -962,10 +962,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/gorras-personalizadas">Gorras Personalizadas (colores corporativos)</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos con Color de Marca</a></li>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos en Colores Corporativos</a></li>
-    <li><a href="/categorias/articulos-de-oficina-personalizados">Artículos de Oficina</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras Personalizadas (colores corporativos)</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos con Color de Marca</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos en Colores Corporativos</a></li>
+    <li><a href="/categorias/articulos-de-oficina-personalizados/">Artículos de Oficina</a></li>
 </ul>
 `,
 
@@ -994,10 +994,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Ver todos los Bolígrafos Personalizados</a></li>
-    <li><a href="/productos/boligrafo-spray-max-antibacteriano-9479">Bolígrafo Spray Max Antibacteriano</a></li>
-    <li><a href="/categorias/antimicrobianos">Artículos Antimicrobianos para Empresas</a></li>
-    <li><a href="/categorias/medicos">Artículos de Salud y Bienestar</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Ver todos los Bolígrafos Personalizados</a></li>
+    <li><a href="/productos/boligrafo-spray-max-antibacteriano-9479/">Bolígrafo Spray Max Antibacteriano</a></li>
+    <li><a href="/categorias/antimicrobianos/">Artículos Antimicrobianos para Empresas</a></li>
+    <li><a href="/categorias/medicos/">Artículos de Salud y Bienestar</a></li>
 </ul>
 `,
 
@@ -1090,10 +1090,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/herramientas">Ver Herramientas Promocionales</a></li>
-    <li><a href="/productos/set-de-herramientas-scout-10287">Set de Herramientas Scout</a></li>
-    <li><a href="/productos/set-de-herramientas-speed-7999">Set de Herramientas Speed</a></li>
-    <li><a href="/categorias/articulos-de-oficina-personalizados">Artículos de Oficina y Escritorio</a></li>
+    <li><a href="/categorias/herramientas/">Ver Herramientas Promocionales</a></li>
+    <li><a href="/productos/set-de-herramientas-scout-10287/">Set de Herramientas Scout</a></li>
+    <li><a href="/productos/set-de-herramientas-speed-7999/">Set de Herramientas Speed</a></li>
+    <li><a href="/categorias/articulos-de-oficina-personalizados/">Artículos de Oficina y Escritorio</a></li>
 </ul>
 `,
 
@@ -1149,10 +1149,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/antimicrobianos">Catálogo de Artículos Antimicrobianos</a></li>
-    <li><a href="/productos/boligrafo-flom-4-1-antibacteriano-9531">Bolígrafo Flom 4-1 Antibacteriano</a></li>
-    <li><a href="/productos/boligrafo-spray-max-antibacteriano-9479">Bolígrafo Spray Max Antibacteriano</a></li>
-    <li><a href="/categorias/medicos">Artículos Médicos Promocionales</a></li>
+    <li><a href="/categorias/antimicrobianos/">Catálogo de Artículos Antimicrobianos</a></li>
+    <li><a href="/productos/boligrafo-flom-4-1-antibacteriano-9531/">Bolígrafo Flom 4-1 Antibacteriano</a></li>
+    <li><a href="/productos/boligrafo-spray-max-antibacteriano-9479/">Bolígrafo Spray Max Antibacteriano</a></li>
+    <li><a href="/categorias/medicos/">Artículos Médicos Promocionales</a></li>
 </ul>
 `,
 
@@ -1185,9 +1185,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/camisetas-y-confeccion-corporativa">Confección y Textiles Corporativos</a></li>
-    <li><a href="/categorias/gorras-personalizadas">Gorras Personalizadas</a></li>
-    <li><a href="/categorias/deportes">Artículos Deportivos Corporativos</a></li>
+    <li><a href="/categorias/camisetas-y-confeccion-corporativa/">Confección y Textiles Corporativos</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras Personalizadas</a></li>
+    <li><a href="/categorias/deportes/">Artículos Deportivos Corporativos</a></li>
     <li><a href="/articulos-promocionales/">Ver Artículos Promocionales</a></li>
 </ul>
 `,
@@ -1224,9 +1224,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos con Logo Corporativo</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs Sublimables con Diseño</a></li>
-    <li><a href="/categorias/gorras-personalizadas">Gorras con Bordado de Logo</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos con Logo Corporativo</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs Sublimables con Diseño</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras con Bordado de Logo</a></li>
     <li><a href="/merchandising-corporativo/">Merchandising Corporativo</a></li>
 </ul>
 `,
@@ -1329,9 +1329,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/camisetas-y-confeccion-corporativa">Confección y Camisetas Corporativas</a></li>
-    <li><a href="/categorias/gorras-personalizadas">Gorras con Bordado</a></li>
-    <li><a href="/productos/gorra-mesh-urban-travel-10602">Gorra Mesh Urban Travel</a></li>
+    <li><a href="/categorias/camisetas-y-confeccion-corporativa/">Confección y Camisetas Corporativas</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras con Bordado</a></li>
+    <li><a href="/productos/gorra-mesh-urban-travel-10602/">Gorra Mesh Urban Travel</a></li>
     <li><a href="/merchandising-corporativo/">Merchandising Corporativo</a></li>
 </ul>
 `,
@@ -1370,9 +1370,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/tecnologia-promocional">Ver Tecnología Promocional</a></li>
-    <li><a href="/productos/speaker-bluetooth-bass-swiss-peak-8933">Speaker Bluetooth Bass Swisspeak</a></li>
-    <li><a href="/productos/puerto-usb-ruler-bamboo-10814">Puerto USB Ruler Bamboo</a></li>
+    <li><a href="/categorias/tecnologia-promocional/">Ver Tecnología Promocional</a></li>
+    <li><a href="/productos/speaker-bluetooth-bass-swiss-peak-8933/">Speaker Bluetooth Bass Swisspeak</a></li>
+    <li><a href="/productos/puerto-usb-ruler-bamboo-10814/">Puerto USB Ruler Bamboo</a></li>
     <li><a href="/audifonos-promocionales/">Auriculares y Parlantes Bluetooth</a></li>
 </ul>
 `,
@@ -1441,9 +1441,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos de Marca</a></li>
-    <li><a href="/categorias/mochilas-y-maletines-personalizados">Morrales y Maletines Corporativos</a></li>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos Personalizados</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos de Marca</a></li>
+    <li><a href="/categorias/mochilas-y-maletines-personalizados/">Morrales y Maletines Corporativos</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos Personalizados</a></li>
     <li><a href="/merchandising-corporativo/">Merchandising Corporativo</a></li>
 </ul>
 `,
@@ -1478,9 +1478,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos Personalizados Ecuador</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos Corporativos</a></li>
-    <li><a href="/categorias/tecnologia-promocional">Tecnología Promocional</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos Personalizados Ecuador</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos Corporativos</a></li>
+    <li><a href="/categorias/tecnologia-promocional/">Tecnología Promocional</a></li>
     <li><a href="/articulos-promocionales/">Ver todos los Artículos Promocionales</a></li>
 </ul>
 `,
@@ -1518,9 +1518,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos Personalizados</a></li>
-    <li><a href="/categorias/llaveros-personalizados">Llaveros Decorativos</a></li>
-    <li><a href="/productos/set-de-pelotas-cork-10434">Set de Pelotas Cork (antiestrés)</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos Personalizados</a></li>
+    <li><a href="/categorias/llaveros-personalizados/">Llaveros Decorativos</a></li>
+    <li><a href="/productos/set-de-pelotas-cork-10434/">Set de Pelotas Cork (antiestrés)</a></li>
     <li><a href="/regalos-corporativos/">Regalos Corporativos Personalizados</a></li>
 </ul>
 `,
@@ -1562,9 +1562,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Bolígrafos Personalizados en Quito</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos Corporativos</a></li>
-    <li><a href="/categorias/tecnologia-promocional">Tecnología Promocional Ecuador</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Bolígrafos Personalizados en Quito</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos Corporativos</a></li>
+    <li><a href="/categorias/tecnologia-promocional/">Tecnología Promocional Ecuador</a></li>
     <li><a href="/articulos-promocionales/">Ver todos los Artículos Promocionales</a></li>
 </ul>
 `,
@@ -1604,9 +1604,9 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/gorras-personalizadas">Gorras para Eventos Corporativos</a></li>
-    <li><a href="/categorias/mochilas-y-maletines-personalizados">Morrales y Maletines para Eventos</a></li>
-    <li><a href="/categorias/mugs-y-termos-personalizados">Mugs y Termos de Marca</a></li>
+    <li><a href="/categorias/gorras-personalizadas/">Gorras para Eventos Corporativos</a></li>
+    <li><a href="/categorias/mochilas-y-maletines-personalizados/">Morrales y Maletines para Eventos</a></li>
+    <li><a href="/categorias/mugs-y-termos-personalizados/">Mugs y Termos de Marca</a></li>
     <li><a href="/merchandising-corporativo/">Merchandising para Ferias y Eventos</a></li>
 </ul>
 `,
@@ -1662,10 +1662,10 @@ Un termo que quema los labios, un cuaderno que se deforma con la humedad, un lla
 
 <h3>Productos recomendados</h3>
 <ul>
-    <li><a href="/categorias/boligrafos-publicitarios">Ver todo el Catálogo de Bolígrafos</a></li>
-    <li><a href="/productos/boligrafo-mop-like-stylus-10030">Bolígrafo Mop Like Stylus</a></li>
-    <li><a href="/productos/boligrafo-dormin-bamboo-10839">Bolígrafo Dormin Bamboo (bambú ecológico)</a></li>
-    <li><a href="/categorias/articulos-de-oficina-personalizados">Set de Herramientas de Escritura</a></li>
+    <li><a href="/categorias/boligrafos-publicitarios/">Ver todo el Catálogo de Bolígrafos</a></li>
+    <li><a href="/productos/boligrafo-mop-like-stylus-10030/">Bolígrafo Mop Like Stylus</a></li>
+    <li><a href="/productos/boligrafo-dormin-bamboo-10839/">Bolígrafo Dormin Bamboo (bambú ecológico)</a></li>
+    <li><a href="/categorias/articulos-de-oficina-personalizados/">Set de Herramientas de Escritura</a></li>
 </ul>
 `,
 };
