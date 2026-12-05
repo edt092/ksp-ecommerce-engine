@@ -273,21 +273,21 @@ const ALL_CATEGORIES = [
     name: 'Vasos Personalizados',
     slug: 'vasos-personalizados',
     description: 'Metálicos, plásticos, de vidrio y ecológicos con tu logo.',
-    image: 'https://cataprom.com/images/productos/13534.jpg',
+    image: '/images/products/mu-416.jpg',
   },
   {
     id: 'termos-personalizados',
     name: 'Termos Personalizados',
     slug: 'termos-personalizados',
     description: 'Acero inoxidable, doble pared y opciones ecológicas.',
-    image: 'https://cataprom.com/images/productos/13534.jpg',
+    image: '/images/products/mu-416.jpg',
   },
   {
     id: 'tomatodos-botilitos',
     name: 'Tomatodos y Botilitos',
     slug: 'tomatodos-y-botilitos-personalizados',
     description: 'Metálicos, plásticos y ecológicos con tu logo.',
-    image: 'https://cataprom.com/images/productos/13534.jpg',
+    image: '/images/products/mu-416.jpg',
   },
 ];
 
