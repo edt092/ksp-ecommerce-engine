@@ -1,7 +1,9 @@
 import './globals.css';
 import Script from 'next/script';
 import dynamic from 'next/dynamic';
-import { Syne, Nunito_Sans } from 'next/font/google';
+// Fuentes servidas desde el repo: next/font/google las descarga en el build y en Netlify
+// fallaba ("Failed to find font override values"), bloqueando todos los deploys.
+import localFont from 'next/font/local';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
@@ -15,18 +17,20 @@ const CookieConsent = dynamic(() => import('@/components/CookieConsent'), {
   loading: () => null,
 });
 
-const syne = Syne({
-  subsets: ['latin'],
+const syne = localFont({
+  src: './fonts/syne-latin-wght.woff2',
   variable: '--font-syne',
-  weight: ['600', '700', '800'],
+  weight: '600 800',
   display: 'swap',
+  fallback: ['system-ui', 'sans-serif'],
 });
 
-const nunitoSans = Nunito_Sans({
-  subsets: ['latin'],
+const nunitoSans = localFont({
+  src: './fonts/nunito-sans-latin-wght.woff2',
   variable: '--font-nunito-sans',
-  weight: ['400', '500', '600', '700', '800'],
+  weight: '400 800',
   display: 'swap',
+  fallback: ['system-ui', 'sans-serif'],
 });
 
 export const viewport = {
