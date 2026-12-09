@@ -5500,7 +5500,7 @@
       "Diseño compacto"
     ],
     "images": [
-      "https://cataprom.com/images/productos/9475.jpg"
+      "/images/products/ll-107.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Llavero Plástico Multiusos Anticontacto - Produccion Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Llavero Plástico Multiusos Anticontacto - Producci... | KS",
@@ -5514,7 +5514,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "referencia_proveedor": "LL-107"
   },
   {
     "id": "metro-llavero-kurtis-9760",
@@ -16322,7 +16323,7 @@
     "name": "Mug Ceramica Con Corcho 11 oz",
     "description": "Cotiza Mug Ceramica Con Corcho 11 oz con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/7453.jpg"
+      "/images/products/mu-112.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7453.jpg",
     "seoTitle": "Mug Cerámica con Corcho 11 oz Personalizado | Ecuador",
@@ -16346,7 +16347,8 @@
     ],
     "keywords": "Mug Cerámica Con Corcho 11 oz, mugs, mugs personalizados, regalos corporativos Quito",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T08:48:13Z"
+    "last_ai_update": "2026-04-20T08:48:13Z",
+    "referencia_proveedor": "MU-112"
   },
   {
     "id": "mug-ceramica-mug-ceramica-zenith-12oz",
@@ -16426,7 +16428,7 @@
       "Diseño ergonómico con asa robusta para un agarre cómodo y seguro."
     ],
     "images": [
-      "https://cataprom.com/images/productos/1342.jpg"
+      "/images/products/va-97.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Mug Doble Pared en Acero ii - 16oz. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Mug Doble Pared Acero ii 16oz Personalizado | Ecuador",
@@ -16441,7 +16443,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:01:10Z"
+    "last_ai_update": "2026-04-20T03:01:10Z",
+    "referencia_proveedor": "VA-97"
   },
   {
     "id": "mug-metalicos-minimug-en-acero-con-tapa-180ml",
@@ -17096,7 +17099,7 @@
       "Compatible con bebidas frias y calientes hasta 80 grados"
     ],
     "images": [
-      "https://cataprom.com/images/productos/9968.jpg"
+      "/images/products/mu-307.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Botilito en Aluminio Para Sublimación Parsons 750ml. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Botilito Aluminio Personalizado 750ml Sublimacion Ecuador",
@@ -17112,7 +17115,8 @@
     "is_ai_optimized": true,
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:48:09.260Z",
-    "categoria": "Tomatodos y Botilitos Personalizados"
+    "categoria": "Tomatodos y Botilitos Personalizados",
+    "referencia_proveedor": "MU-307"
   },
   {
     "id": "mug-metalico-para-sublimacion-galileo-450ml-9969",
@@ -17462,7 +17466,7 @@
     "name": "Vaso Speedy 14 oz San - Produccion Nacional",
     "description": "Cotiza Vaso Speedy 14 oz San - Produccion Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/5482.jpg"
+      "/images/products/mu-51.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5482.jpg",
     "seoTitle": "Vaso Speedy 14 oz Personalizado con Logo - Ecuador",
@@ -17487,7 +17491,8 @@
       "Promocion de eventos deportivos y festivales con marca visible en mano de asistentes"
     ],
     "keywords": "vaso personalizado 14 oz, vaso con logo Ecuador, promocional Speedy, vaso impreso nacional, regalo corporativo",
-    "last_ai_update": "2026-07-10T20:48:53.164Z"
+    "last_ai_update": "2026-07-10T20:48:53.164Z",
+    "referencia_proveedor": "MU-51"
   },
   {
     "id": "vaso-cuadrado-7oz-cristal-produccion-nacional-5479",
@@ -17534,7 +17539,7 @@
     "name": "Vaso Twister 12 oz San - Produccion Nacional",
     "description": "Vaso Twister 12 oz San - Produccion Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/5481.jpg"
+      "/images/products/mu-50.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5481.jpg",
     "seoTitle": "Vaso Twister 12 oz Personalizado con Logo para Empresas Ecuador",
@@ -17559,7 +17564,8 @@
     ],
     "keywords": "vaso personalizado Ecuador, vaso twister 12 oz, vaso con logo, merchandising corporativo, regalo empresarial Ecuador",
     "quality_score": 80,
-    "last_ai_update": "2026-07-10T20:49:05.565Z"
+    "last_ai_update": "2026-07-10T20:49:05.565Z",
+    "referencia_proveedor": "MU-50"
   },
   {
     "id": "vaso-triangular-250ml-produccion-nacional-3274",
@@ -17672,7 +17678,7 @@
     "name": "Copa Para Vino 7oz- Producción Nacional",
     "description": "Copa Para Vino 7oz- Producción Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/2007.jpg"
+      "/images/products/va-157.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2007.jpg",
     "seoTitle": "Copa Para Vino 7oz Personalizada | Ecuador",
@@ -17696,7 +17702,8 @@
       "Programas de fidelización con clientes VIP: herramienta de recordación permanente en el hogar de directivos que fortalece relaciones comerciales a largo plazo"
     ],
     "keywords": "copa para vino 7oz, copas personalizadas, bar y vino, Quito, promocionales Ecuador",
-    "last_ai_update": "2026-04-21T23:56:22Z"
+    "last_ai_update": "2026-04-21T23:56:22Z",
+    "referencia_proveedor": "VA-157"
   },
   {
     "id": "copa-cilindrica-2oz-cristal-produccion-nacional-5480",
@@ -26522,7 +26529,7 @@
       "Ideal para programas escolares, eventos corporativos y promociones locales"
     ],
     "images": [
-      "https://cataprom.com/images/productos/4086.jpg"
+      "/images/products/mu-07.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Siluet - 500 Ml-ver Tipo Tapa-produccion Nacional[más]. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Siluet 500ml Personalizado - Produccion Nacional Ecuador",
@@ -26538,7 +26545,8 @@
     "is_ai_optimized": true,
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:50:03.132Z",
-    "categoria": "Tomatodos y Botilitos Personalizados"
+    "categoria": "Tomatodos y Botilitos Personalizados",
+    "referencia_proveedor": "MU-07"
   },
   {
     "id": "produccion-nacional-10282",
@@ -29900,7 +29908,7 @@
       "Producto de producción nacional, garantizando calidad y soporte a la industria local."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9855.jpg"
+      "/images/products/va-965.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Portacomidas Con Cubiertos Eco Square ii -produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Portacomidas Con Cubiertos Eco Square ii Personalizado | Ecuador",
@@ -29915,7 +29923,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:45:45Z"
+    "last_ai_update": "2026-04-20T03:45:45Z",
+    "referencia_proveedor": "VA-965"
   },
   {
     "id": "antimicrobianos-9482",
@@ -32219,7 +32228,7 @@
       "Material plástico resistente, ligero y duradero para uso corporativo diario."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10125.jpg"
+      "/images/products/mu-328.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Mug Plástico Con Cuchara Tiffany 350ml - Producción Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Mug Plástico Con Cuchara Tiffany Personalizado | Ecuador",
@@ -32234,7 +32243,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:56:18Z"
+    "last_ai_update": "2026-04-20T03:56:18Z",
+    "referencia_proveedor": "MU-328"
   },
   {
     "id": "econature-5892",
@@ -49053,7 +49063,7 @@
       "Producto de producción nacional, asegurando calidad y tiempos de entrega rápidos."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9729.jpg"
+      "/images/products/cp-146-1.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Limpiador Pantallas 30ml Con Microfibra - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Limpiador Pantallas 30ml con Microfibra Personalizado | Ecuador",
@@ -49068,7 +49078,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:15:20Z"
+    "last_ai_update": "2026-04-20T05:15:20Z",
+    "referencia_proveedor": "CP-146-1"
   },
   {
     "id": "hogar-9882",
@@ -49788,7 +49799,7 @@
       "Personalizacion de logo y diseño corporativo en serigrafía de alta definición"
     ],
     "images": [
-      "https://cataprom.com/images/productos/7793.jpg"
+      "/images/products/va-103pvc.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Energy Pvc Producción Nacional - Stock Telefonicamente. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Energy PVC Personalizado | Promocionales Ecuador",
@@ -49804,7 +49815,8 @@
     "is_ai_optimized": true,
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:54:13.626Z",
-    "categoria": "Tomatodos y Botilitos Personalizados"
+    "categoria": "Tomatodos y Botilitos Personalizados",
+    "referencia_proveedor": "VA-103PVC"
   },
   {
     "id": "produccion-nacional-9357",
@@ -52623,7 +52635,7 @@
     "name": "Cuerpo Plastico Para Abanico (tela Impresa Prod Nal)",
     "description": "Cotiza Cuerpo Plastico Para Abanico (tela Impresa Prod Nal) con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/9439.jpg"
+      "/images/products/va-196-1.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9439.jpg",
     "seoTitle": "Cuerpo Plástico Para Abanico Personalizado | Ecuador",
@@ -52647,7 +52659,8 @@
       "Incentivos de marca para campañas de fidelización en financieras y empresas de servicios con grandes bases de clientes"
     ],
     "keywords": "cuerpo plástico abanico, abanico personalizado Ecuador, producción nacional, abanico Quito, merchandise promocional",
-    "last_ai_update": "2026-04-21T23:06:05Z"
+    "last_ai_update": "2026-04-21T23:06:05Z",
+    "referencia_proveedor": "VA-196-1"
   },
   {
     "id": "carrito-shopping-bag-zipper-9867",
@@ -57547,7 +57560,7 @@
     "name": "Pila Recargable Con Cargador Inalámbrico 4000mah",
     "description": "Pila Recargable Con Cargador Inalámbrico 4000mah con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/10532.jpg"
+      "/images/products/te-316-1.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10532.jpg",
     "seoTitle": "Pila Recargable Con Cargador Inalámbrico 4000mah | Ecuador",
@@ -57571,7 +57584,8 @@
     ],
     "keywords": "Pila Recargable Con Cargador Inalámbrico, tecnologia, pilas personalizadas, regalos corporativos",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T10:58:40Z"
+    "last_ai_update": "2026-04-20T10:58:40Z",
+    "referencia_proveedor": "TE-316-1"
   },
   {
     "id": "speaker-bluetooth-waterproof-ii-10645",
