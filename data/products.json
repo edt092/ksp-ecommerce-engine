@@ -2485,7 +2485,7 @@
     "name": "Mug Plastico Shaker 14 oz - Producción Nacional",
     "description": "Mug Plastico Shaker 14 oz - Producción Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/6809.jpg"
+      "/images/products/cp-mu-93v.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6809.jpg",
     "seoTitle": "Mug Plastico Shaker 14 oz - Personalizado | Ecuador",
@@ -2509,7 +2509,8 @@
     ],
     "keywords": "Mug Plastico Shaker, econature, regalos promocionales, Quito, personalizados",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T08:57:43Z"
+    "last_ai_update": "2026-04-20T08:57:43Z",
+    "referencia_proveedor": "MU-93V"
   },
   {
     "id": "vaso-glitter-produccion-nacional-3277",
@@ -15000,7 +15001,7 @@
     "name": "Botilito Sport Laguna - 800ml",
     "description": "Botilito Sport Laguna - 800ml personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/4440.jpg"
+      "/images/products/cp-mu-11.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/4440.jpg",
     "seoTitle": "Botilito Sport Laguna 800ml Personalizado con Logo Ecuador",
@@ -15025,7 +15026,8 @@
       "Regalos promocionales en ferias y eventos corporativos ecuatorianos"
     ],
     "keywords": "botilito personalizado Ecuador, botellas sport 800ml, articulos promocionales deportivos, tomatodos con logo, regalos corporativos Ecuador",
-    "last_ai_update": "2026-07-10T20:45:04.302Z"
+    "last_ai_update": "2026-07-10T20:45:04.302Z",
+    "referencia_proveedor": "MU-11"
   },
   {
     "id": "botilitos-deportivos-botilito-en-pvc-curvy-525ml-p",
@@ -16486,7 +16488,7 @@
     "name": "Mug Metálico Galileo 16oz",
     "description": "Mug Metálico Galileo 16oz con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/8060.jpg"
+      "/images/products/cp-mu-161.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/8060.jpg",
     "seoTitle": "Mug Metálico Galileo 16oz Personalizado | Ecuador",
@@ -16510,7 +16512,8 @@
     ],
     "keywords": "Mug Metálico Galileo, automovil, mugs personalizados, Quito, mugs promocionales",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T08:16:02Z"
+    "last_ai_update": "2026-04-20T08:16:02Z",
+    "referencia_proveedor": "MU-161"
   },
   {
     "id": "mug-metalico-peyton-470-ml-8667",
@@ -16832,7 +16835,7 @@
       "Apto para lavavajillas y durable"
     ],
     "images": [
-      "https://cataprom.com/images/productos/11149.jpg"
+      "/images/products/cp-mu-401.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Vaso Yumbo 32oz Produccion Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Vaso Yumbo 32oz Personalizado Con Logo | Ecuador",
@@ -16848,7 +16851,8 @@
     "is_ai_optimized": true,
     "categoria": "Vasos Personalizados",
     "quality_score": 80,
-    "last_ai_update": "2026-07-10T20:47:49.592Z"
+    "last_ai_update": "2026-07-10T20:47:49.592Z",
+    "referencia_proveedor": "MU-401"
   },
   {
     "id": "mug-plasticos-mug-plastico-morning-320ml-produccio",
@@ -16866,7 +16870,7 @@
       "Acero inoxidable"
     ],
     "images": [
-      "https://cataprom.com/images/productos/11150.jpg"
+      "/images/products/cp-mu-402.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Mug Plástico Morning 320ml Produccion Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Mug Plástico Morning 320ml Produccion Nacional | KS Ecuador",
@@ -16880,7 +16884,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": false
+    "is_ai_optimized": false,
+    "referencia_proveedor": "MU-402"
   },
   {
     "id": "mug-plasticos-maxi-mug-produccion-nacional",
@@ -17272,7 +17277,7 @@
       "Diseño moderno que refleja profesionalismo empresarial"
     ],
     "images": [
-      "https://cataprom.com/images/productos/912.jpg"
+      "/images/products/cp-va-570.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Termo Bullet 350ml. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Termo Bullet 350ml Personalizado - Obsequios Corporativos Ecuador",
@@ -17288,7 +17293,8 @@
     "is_ai_optimized": true,
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:48:23.945Z",
-    "categoria": "Termos Personalizados"
+    "categoria": "Termos Personalizados",
+    "referencia_proveedor": "VA-570"
   },
   {
     "id": "termo-zeus-500-ml-4432",
@@ -33735,7 +33741,7 @@
       "Opciones de colores variados para alinear con identidad visual de marca"
     ],
     "images": [
-      "https://cataprom.com/images/productos/8665.jpg"
+      "/images/products/cp-mu-178.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Murray 700ml. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Murray 700ml Personalizado para Empresas en Ecuador",
@@ -33751,7 +33757,8 @@
     "is_ai_optimized": true,
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:51:33.897Z",
-    "categoria": "Tomatodos y Botilitos Personalizados"
+    "categoria": "Tomatodos y Botilitos Personalizados",
+    "referencia_proveedor": "MU-178"
   },
   {
     "id": "infantil-7243",
@@ -36351,7 +36358,7 @@
       "Colores vibrantes que destacan tu marca corporativa"
     ],
     "images": [
-      "https://cataprom.com/images/productos/13575.jpg"
+      "/images/products/cp-mu-457.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Plástico, Fruit 600ml Nuevo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Fruit 600ml Personalizado para Empresas Ecuador",
@@ -36367,7 +36374,8 @@
     "is_ai_optimized": true,
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:51:43.148Z",
-    "categoria": "Tomatodos y Botilitos Personalizados"
+    "categoria": "Tomatodos y Botilitos Personalizados",
+    "referencia_proveedor": "MU-457"
   },
   {
     "id": "novedades-13578",
@@ -36452,7 +36460,7 @@
       "Contribuye a politicas de sostenibilidad corporativa"
     ],
     "images": [
-      "https://cataprom.com/images/productos/13571.jpg"
+      "/images/products/cp-mu-455.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Metálico Cuppa 600ml Nuevo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Metalico Cuppa 600ml Personalizado para Empresas Ecuador",
@@ -36468,7 +36476,8 @@
     "is_ai_optimized": true,
     "quality_score": 80,
     "last_ai_update": "2026-07-10T20:51:58.048Z",
-    "categoria": "Tomatodos y Botilitos Personalizados"
+    "categoria": "Tomatodos y Botilitos Personalizados",
+    "referencia_proveedor": "MU-455"
   },
   {
     "id": "novedades-13572",
@@ -37323,7 +37332,7 @@
       "Compatibilidad universal con la mayoría de smartphones y tablets."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13316.jpg"
+      "/images/products/cp-te-663.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Pila Recargable Digital Display5000 Mah. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Pila Recargable Digital Display 5000 mAh Personalizada | Ecuador",
@@ -37338,7 +37347,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:20:29Z"
+    "last_ai_update": "2026-04-20T04:20:29Z",
+    "referencia_proveedor": "TE-663"
   },
   {
     "id": "novedades-13317",
@@ -38425,7 +38435,7 @@
       "Diseño ergonómico y ligero para fácil transporte y agarre cómodo."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13524.jpg"
+      "/images/products/cp-mu-414.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Mug Metálico Lumora 300ml. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Mug Metálico Lumora 300ml Personalizado | Ecuador",
@@ -38440,7 +38450,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:25:18Z"
+    "last_ai_update": "2026-04-20T04:25:18Z",
+    "referencia_proveedor": "MU-414"
   },
   {
     "id": "novedades-13525",
@@ -39840,7 +39851,7 @@
       "Asa ergonómica que facilita su agarre y transporte."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13468.jpg"
+      "/images/products/cp-mu-423.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Mug Metálico Avenix380 ml. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Mug Metálico Avenix 380 ml Personalizado | Ecuador",
@@ -39855,7 +39866,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:32:02Z"
+    "last_ai_update": "2026-04-20T04:32:02Z",
+    "referencia_proveedor": "MU-423"
   },
   {
     "id": "novedades-13470",
