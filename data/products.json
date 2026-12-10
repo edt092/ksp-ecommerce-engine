@@ -2554,7 +2554,7 @@
     "name": "Vaso Arrow - Producción Nacional",
     "description": "Vaso Arrow - Producción Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/3267.jpg"
+      "/images/products/cp-va-257.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/3267.jpg",
     "seoTitle": "Vaso Arrow Personalizado con Logo - Promocionales Ecuador",
@@ -2568,8 +2568,9 @@
     "shortDescription": "Vaso Arrow personalizado con tu logo. Ideal para empresas ecuatorianas que buscan fortalecer su marca con productos promocionales de calidad nacional.",
     "features": [
       "Fabricacion nacional con estandares internacionales de calidad",
-      "Personalizacion de logo a todo color sin costo adicional",
-      "Diseno ergonomico Arrow con capacidad optima para bebidas frias y calientes"
+      "Personalización del logo en tampografía, con área de marca de 5.5 cm",
+      "Diseno ergonomico Arrow con capacidad optima para bebidas frias y calientes",
+      "Medidas: 9.5 cm x 7 cm diámetro."
     ],
     "useCases": [
       "Distribución en ferias comerciales y encuentros empresariales ecuatorianos",
@@ -2577,7 +2578,8 @@
       "Campañas publicitarias de empresas locales que buscan visibilidad constante en manos de su público objetivo"
     ],
     "keywords": "vaso personalizado, vaso con logo, merchandising ecuatoriano, vaso promocional, regalos corporativos Ecuador",
-    "last_ai_update": "2026-07-10T20:44:45.030Z"
+    "last_ai_update": "2026-07-10T20:44:45.030Z",
+    "referencia_proveedor": "VA-257"
   },
   {
     "id": "articulos-cocina-portacomida-sencillo-con-cubierto",
@@ -8181,10 +8183,11 @@
       "Materiales de calidad premium",
       "Múltiples opciones de personalización",
       "Tapa hermética",
-      "Acero inoxidable"
+      "Jarra en SAN con tapa de color en polipropileno",
+      "Medidas: 14 cm x 18.5 cm x 7 cm."
     ],
     "images": [
-      "https://cataprom.com/images/productos/5399.jpg"
+      "/images/products/cp-ho-185.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Jarra Plastica Ovalada 1000ml - Producción Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Jarra Plastica Ovalada 1000ml - Producción Naciona... | KS",
@@ -8198,7 +8201,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "referencia_proveedor": "HO-185"
   },
   {
     "id": "articulos-hogar-hielera-plastica-produccion-nacion",
@@ -8211,10 +8215,11 @@
       "Múltiples opciones de personalización",
       "Uso prolongado y duradero",
       "Materiales de calidad premium",
-      "Disponible en varios colores"
+      "Disponible en varios colores",
+      "Medidas: 21.7 cm x 21.5 cm diámetro."
     ],
     "images": [
-      "https://cataprom.com/images/productos/4056.jpg"
+      "/images/products/cp-ho-90.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Hielera Plástica - Producción Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Hielera Plástica - Producción Nacional | KS Ecuador",
@@ -8228,7 +8233,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "referencia_proveedor": "HO-90"
   },
   {
     "id": "articulos-cocina-set-de-contenedores-x-3-unidades-",
@@ -8241,10 +8247,11 @@
       "Personalización con tu logo",
       "Acabado profesional",
       "Disponible en varios colores",
-      "Materiales de calidad premium"
+      "Materiales de calidad premium",
+      "Medidas: Taza grande: 8.5 cm x 12.5 cm diámetro Taza Mediana: 7 cm x 11.5 cm diámetro Taza Pequeña: 6.5 cm x 10.5 cm diámetro."
     ],
     "images": [
-      "https://cataprom.com/images/productos/6269.jpg"
+      "/images/products/cp-va-512.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Set de Contenedores x 3 Unidades - Produccion Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Set de Contenedores x 3 Unidades - Produccion Naci... | KS",
@@ -8258,7 +8265,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "referencia_proveedor": "VA-512"
   },
   {
     "id": "articulos-cocina-portacomida-produccion-nacional",
@@ -9914,10 +9922,11 @@
       "Personalización con tu logo",
       "Impresión de alta calidad",
       "Múltiples opciones de personalización",
-      "Uso prolongado y duradero"
+      "Uso prolongado y duradero",
+      "Medidas: 13.5 cm x 13 cm."
     ],
     "images": [
-      "https://cataprom.com/images/productos/2390.jpg"
+      "/images/products/cp-va-125.webp"
     ],
     "whatsappMessage": "Hola! Me interesa el Alcancía Estrella 13.5cm- Producción Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Alcancía Estrella 13.5cm- Producción Nacional | KS Ecuador",
@@ -9931,7 +9940,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "referencia_proveedor": "VA-125"
   },
   {
     "id": "alcancia-balon-produccion-nacional-5687",
@@ -10697,7 +10707,7 @@
     "name": "Portabolígrafos Frost - Producción Nacional",
     "description": "Portabolígrafos Frost - Producción Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/2388.jpg"
+      "/images/products/cp-of-43.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2388.jpg",
     "seoTitle": "Portabolígrafos Frost Personalizado | Ecuador",
@@ -10712,7 +10722,8 @@
       "Fabricado con materiales resistentes de larga durabilidad.",
       "Acabado 'frost' que realza el logo corporativo con discreción y modernidad.",
       "Diseño compacto que optimiza el espacio en cualquier escritorio.",
-      "Producción nacional en Ecuador, garantizando entregas rápidas y menor huella ambiental."
+      "Producción nacional en Ecuador, garantizando entregas rápidas y menor huella ambiental.",
+      "Medidas: 10.5 cm x 7 cm."
     ],
     "useCases": [
       "Entrega en ferias comerciales o eventos corporativos para recordar la marca.",
@@ -10721,7 +10732,8 @@
     ],
     "keywords": "Portabolígrafos Frost, médicos, promocionales, Quito, personalizados",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T09:52:02Z"
+    "last_ai_update": "2026-04-20T09:52:02Z",
+    "referencia_proveedor": "OF-43"
   },
   {
     "id": "portaboligrafos-3-en-1-produccion-nacional-2389",
@@ -10796,7 +10808,7 @@
     "name": "Portatarjetas Arc - Produccion Nacional",
     "description": "Portatarjetas Arc - Produccion Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/2385.jpg"
+      "/images/products/cp-of-122.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2385.jpg",
     "seoTitle": "Portatarjetas Arc Personalizado | Ecuador",
@@ -10812,7 +10824,8 @@
       "Acceso rápido a tarjetas sin abrir completamente el estuche, optimizado para uso en reuniones y gestiones profesionales",
       "Diseño ergonómico que cabe cómodamente en bolsillos y maletines sin agregar volumen innecesario",
       "Acabados que transmiten exclusividad y cuidado por los detalles, reforzando la imagen de profesionalismo de tu marca",
-      "Personalización con logo o mensaje corporativo visible en cada uso, asegurando presencia en momentos de relevancia profesional"
+      "Personalización con logo o mensaje corporativo visible en cada uso, asegurando presencia en momentos de relevancia profesional",
+      "Medidas: 10 cm x 4 cm."
     ],
     "useCases": [
       "Regalar durante lanzamientos de productos o convenciones de negocios donde ejecutivos necesitan intercambiar tarjetas de presentación constantemente",
@@ -10820,7 +10833,8 @@
       "Campaña de atracción de talento dirigida a profesionales que aprecian regalos útiles que reflejan la calidad y valores de la empresa receptora"
     ],
     "keywords": "Portatarjetas Arc, producción nacional, Quito, accesorios promocionales, personalización",
-    "last_ai_update": "2026-04-22T00:45:20Z"
+    "last_ai_update": "2026-04-22T00:45:20Z",
+    "referencia_proveedor": "OF-122"
   },
   {
     "id": "portaidentificador-de-carnet-con-destapador-10378",
@@ -19720,7 +19734,7 @@
     "name": "Portatarjetas Plástico - Produccion Nacional",
     "description": "Cotiza Portatarjetas Plástico - Produccion Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/4462.jpg"
+      "/images/products/cp-of-314.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/4462.jpg",
     "seoTitle": "Portatarjetas Plástico - Producción Nacional | Ecuador",
@@ -19735,7 +19749,8 @@
       "Fabricación nacional en Ecuador, garantizando rapidez en entrega y control de calidad.",
       "Amplia superficie plástica personalizable para el logo o mensaje de su empresa.",
       "Diseño compacto y ligero para facilitar el transporte de tarjetas de presentación o identificación.",
-      "Construcción duradera de plástico que protege el contenido contra el desgaste diario."
+      "Construcción duradera de plástico que protege el contenido contra el desgaste diario.",
+      "Medidas: 6 cm x 9.5 cm."
     ],
     "useCases": [
       "Entrega como parte de kits de bienvenida para nuevos empleados, promoviendo la organización desde el inicio.",
@@ -19744,7 +19759,8 @@
     ],
     "keywords": "portatarjetas plástico, producción nacional, promocionales, Quito, portatarjetas personalizados",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T09:53:46Z"
+    "last_ai_update": "2026-04-20T09:53:46Z",
+    "referencia_proveedor": "OF-314"
   },
   {
     "id": "mobile-holder-3-1-produccion-nacional-3471",
@@ -22006,7 +22022,7 @@
     "name": "Reloj Dual-produccion Nacional",
     "description": "Reloj Dual-produccion Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/933.jpg"
+      "/images/products/cp-re-32.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/933.jpg",
     "seoTitle": "Reloj Dual Personalizado Ecuador",
@@ -22020,8 +22036,9 @@
     "features": [
       "Producción ecuatoriana que garantiza entregas rápidas sin intermediarios de importación",
       "Personalización integral con logo corporativo, nombre de empresa o mensaje personalizado en la carátula",
-      "Funciones adicionales como alarma, cronómetro e iluminación LED que lo hacen útil en entornos profesionales",
-      "Peso y presencia física que transmiten valor real, diferenciándolo de obsequios promocionales convencionales"
+      "Reloj de pared con mecanismo incluido; funciona con 1 pila AA (no incluida) y se entrega en caja individual",
+      "Peso y presencia física que transmiten valor real, diferenciándolo de obsequios promocionales convencionales",
+      "Medidas: 25.5 cm diámetro."
     ],
     "useCases": [
       "Entregarlos en inauguraciones de sucursales o eventos de lanzamiento para que clientes y socios recuerden el hito empresarial",
@@ -22030,7 +22047,8 @@
     ],
     "keywords": "Reloj Dual, relojes personalizados, regalo corporativo Quito, promocionales Ecuador",
     "quality_score": 100,
-    "last_ai_update": "2026-04-22T19:07:43Z"
+    "last_ai_update": "2026-04-22T19:07:43Z",
+    "referencia_proveedor": "RE-32"
   },
   {
     "id": "reloj-mondrian-cuadrado-produccion-nacional-5252",
@@ -22039,7 +22057,7 @@
     "name": "Reloj Mondrian Cuadrado - Produccion Nacional",
     "description": "Reloj Mondrian Cuadrado - Produccion Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/5252.jpg"
+      "/images/products/cp-re-153.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5252.jpg",
     "seoTitle": "Reloj Mondrian Cuadrado Personalizado | Ecuador",
@@ -22054,7 +22072,8 @@
       "Diseño cuadrado con composición geométrica tipo Mondrian que genera reconocimiento visual inmediato",
       "Producción 100% nacional con control de calidad directo y entrega rápida en Ecuador",
       "Mecanismo de relojería confiable que garantiza utilidad práctica diaria durante meses",
-      "Personalización con logo empresarial en esfera o correa sin comprometer la estética del diseño base"
+      "Personalización con logo empresarial en la esfera: área de marca de 12 cm en litografía",
+      "Medidas: 28 cm x 28 cm."
     ],
     "useCases": [
       "Entrega como reconocimiento a clientes estratégicos al cierre de proyectos importantes en consultorías y firmas de diseño",
@@ -22063,7 +22082,8 @@
     ],
     "keywords": "reloj mondrian, relojes personalizados Ecuador, reloj cuadrado, Quito, relojes promocionales",
     "quality_score": 100,
-    "last_ai_update": "2026-04-22T19:08:06Z"
+    "last_ai_update": "2026-04-22T19:08:06Z",
+    "referencia_proveedor": "RE-153"
   },
   {
     "id": "reloj-de-pared-cosmos-produccion-nacional-8232",
@@ -24385,7 +24405,7 @@
     "name": "Alcancia Piggy - Producción Nacional",
     "description": "Alcancia Piggy - Producción Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/2868.jpg"
+      "/images/products/cp-va-221.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2868.jpg",
     "seoTitle": "Alcancía Piggy Promocional Personalizada | Ecuador",
@@ -24400,7 +24420,8 @@
       "Diseño clásico de cerdito, universalmente reconocido como símbolo del ahorro.",
       "Fabricación nacional en Ecuador, garantizando calidad y soporte local.",
       "Superficie lisa ideal para personalización con logo o mensaje empresarial en alta definición.",
-      "Variedad de colores vibrantes disponibles para alinearse con la identidad de marca."
+      "Variedad de colores vibrantes disponibles para alinearse con la identidad de marca.",
+      "Medidas: 10 cm x 12 cm."
     ],
     "useCases": [
       "Obsequio para nuevos clientes en bancos y cooperativas para promover programas de ahorro infantil o juvenil.",
@@ -24409,7 +24430,8 @@
     ],
     "keywords": "Alcancía Piggy, infantil, promocionales, Quito, Guayaquil",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T06:51:12Z"
+    "last_ai_update": "2026-04-20T06:51:12Z",
+    "referencia_proveedor": "VA-221"
   },
   {
     "id": "alcancia-flex-produccion-nacional-7578",
@@ -25084,7 +25106,7 @@
     "name": "Estuche Multifunción - Producción Nacional",
     "description": "Estuche Multifunción - Producción Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/2874.jpg"
+      "/images/products/cp-va-225.webp"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2874.jpg",
     "seoTitle": "Estuche Multifunción Personalizado - Producción Nacional Ecuador",
@@ -25099,7 +25121,8 @@
       "Diseño compacto y adaptable para diversos objetos pequeños (cables, audífonos, memorias USB).",
       "Producto de producción nacional, apoyando la economía local y el talento en Ecuador.",
       "Amplia superficie de personalización con logo o mensaje, adaptable a la identidad visual de la empresa.",
-      "Variedad de materiales y acabados disponibles para una perfecta integración con la estética de marca."
+      "Variedad de materiales y acabados disponibles para una perfecta integración con la estética de marca.",
+      "Medidas: 18 cm x 5 cm."
     ],
     "useCases": [
       "Obsequio en eventos corporativos y ferias comerciales para aumentar la visibilidad de marca y atraer nuevos contactos.",
@@ -25108,7 +25131,8 @@
     ],
     "keywords": "Estuche Multifunción, juegos promocionales, Quito, Guayaquil, productos personalizados, obsequios empresariales",
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T06:58:54Z"
+    "last_ai_update": "2026-04-20T06:58:54Z",
+    "referencia_proveedor": "VA-225"
   },
   {
     "id": "cosmetiquera-monroe-8233",
@@ -26376,10 +26400,11 @@
       "Fabricación nacional que garantiza menor tiempo de entrega y apoyo a la economía local.",
       "Diseño ligero y aerodinámico para vuelos estables y un manejo intuitivo.",
       "Amplia superficie para personalización con logos o mensajes corporativos.",
-      "Material resistente, ideal para uso repetitivo en exteriores."
+      "Material resistente, ideal para uso repetitivo en exteriores.",
+      "Medidas: 25 cm diametro."
     ],
     "images": [
-      "https://cataprom.com/images/productos/2864.jpg"
+      "/images/products/cp-ju-35.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Frisbee Dínamo - Producción Nacional[más]. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Frisbee Dínamo Personalizado | Marketing en Ecuador",
@@ -26394,7 +26419,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:32:20Z"
+    "last_ai_update": "2026-04-20T03:32:20Z",
+    "referencia_proveedor": "JU-35"
   },
   {
     "id": "juegos-7685",
@@ -33932,10 +33958,11 @@
       "Diseño ergonómico, fácil de transportar por adultos y niños.",
       "Materiales resistentes, aptos para uso diario y limpieza sencilla.",
       "Opciones de personalización con logo a todo color o grabado.",
-      "Producción local en Ecuador, asegurando agilidad en entrega y customización."
+      "Producción local en Ecuador, asegurando agilidad en entrega y customización.",
+      "Medidas: 22 cm x 22 cm."
     ],
     "images": [
-      "https://cataprom.com/images/productos/3280.jpg"
+      "/images/products/cp-va-259.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Lonchera Multifunción - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Lonchera Multifunción Personalizada | Ecuador",
@@ -33951,7 +33978,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:04:54Z"
+    "last_ai_update": "2026-04-20T04:04:54Z",
+    "referencia_proveedor": "VA-259"
   },
   {
     "id": "juegos-10651",
@@ -50300,7 +50328,7 @@
       "Lienzo versátil para logotipos, mensajes específicos o patrones de marca."
     ],
     "images": [
-      "https://cataprom.com/images/productos/5744.jpg"
+      "/images/products/cp-of-371.webp"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cinta Blanca Especial Para Sublimación - Producción Nacional Sobre Pedido. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cinta Blanca Sublimación: Producción Nacional - Ecuador",
@@ -50315,7 +50343,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:20:57Z"
+    "last_ai_update": "2026-04-20T05:20:57Z",
+    "referencia_proveedor": "OF-371"
   },
   {
     "id": "produccion-nacional-9353",
