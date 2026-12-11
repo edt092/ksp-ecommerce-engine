@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "description": "fixture C+",
+  "items": {
+    "alcancia-test-1": {
+      "local": "/images/products/alcancia-test-1.jpg",
+      "sha256": "fixture",
+      "status": "EXACT_MATCH"
+    }
+  },
+  "review_overrides": {}
+}
