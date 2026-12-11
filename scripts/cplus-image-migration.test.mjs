@@ -48,7 +48,18 @@ const PLAN_OK = [
   { slug: 'alcancia-test-1', ref: 'VA-427', source: 'owner-checkout:images/products/va-427.jpg' },
   { slug: 'bowl-test-2', ref: 'VA-805', source: 'owner-checkout:images/products/va-805.jpg' },
 ];
-const ctxFor = (repo, plan, extra = {}) => C.loadContext({ root: repo.root, ownerCheckout: repo.owner, plan, ...extra });
+/** Añade una revisión de sellos CLEAN/ALLOW ligada al SHA de cada fuente existente, salvo que el ítem ya traiga badgeReview. */
+const REVIEW = { classification: 'CLEAN', decision: 'ALLOW', reviewedBy: 'pruebas', reviewedAt: '2026-12-11', reason: 'imagen sintética sin sellos' };
+function autoReview(repo, plan) {
+  return plan.map((it) => {
+    if (!it || 'badgeReview' in it || typeof it.source !== 'string' || !it.source.startsWith('owner-checkout:')) return it;
+    const file = path.join(repo.owner, 'public', it.source.slice('owner-checkout:'.length));
+    if (!fs.existsSync(file) || !fs.statSync(file).isFile()) return it;
+    return { ...it, badgeReview: { ...REVIEW, ref: it.ref, sourceSha256: C.sha256(fs.readFileSync(file)) } };
+  });
+}
+const ctxFor = (repo, plan, extra = {}) => C.loadContext({ root: repo.root, ownerCheckout: repo.owner, plan: autoReview(repo, plan), ...extra });
+const srcSha = (repo, f) => C.sha256(fs.readFileSync(path.join(repo.owner, 'public/images/products', f)));
 const statusOf = (a, slug) => a.items.find((r) => r.slug === slug).status;
 const tree = (root) => {
   const out = {};
@@ -328,7 +339,7 @@ test('límite de 20 productos por ejecución', async () => {
 
 test('apply sin --apply no escribe (CLI)', async () => {
   const repo = await makeRepo();
-  const planFile = path.join(repo.root, 'plan.json'); fs.writeFileSync(planFile, JSON.stringify(PLAN_OK));
+  const planFile = path.join(repo.root, 'plan.json'); fs.writeFileSync(planFile, JSON.stringify(autoReview(repo, PLAN_OK)));
   const before = tree(repo.root);
   const code = await C.main(['apply', '--root', repo.root, '--plan', planFile, '--owner-checkout', repo.owner]);
   assert.equal(code, 2);
@@ -347,4 +358,122 @@ test('sourceSha256 y optimizedSha256 reproducibles entre ejecuciones y repos', a
   assert.equal(C.sha256(o1.buf), C.sha256(o2.buf));
   const q = await C.quality(src, o1.buf);
   assert.ok(q.ssim > 0.8 && q.ssim <= 1 && q.psnr > 20, JSON.stringify(q));
+});
+
+// ------------------------------------------------------------------ política de sellos (tarea 33)
+const review = (repo, file, ref, over = {}) => ({ classification: 'CLEAN', decision: 'ALLOW', reviewedBy: 'revisor', reviewedAt: '2026-12-11', reason: 'revisión visual', ref, sourceSha256: srcSha(repo, file), ...over });
+const one = async (repo, badgeReview, extra = {}) => (await C.assess(ctxFor(repo, [{ ...PLAN_OK[0], badgeReview }], extra))).items[0];
+
+test('sellos: sin badgeClassification la ficha queda bloqueada (no hay ALLOW por defecto)', async () => {
+  const repo = await makeRepo();
+  assert.equal((await one(repo, null)).status, 'BADGE_REVIEW_MISSING');
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: '' }))).status, 'BADGE_REVIEW_MISSING');
+  const sinDecision = review(repo, 'va-427.jpg', 'VA-427'); delete sinDecision.decision;
+  assert.equal((await one(repo, sinDecision)).status, 'BADGE_REVIEW_INCOMPLETE');
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: 'SIN_SELLO' }))).status, 'BADGE_REVIEW_INVALID');
+});
+
+for (const cls of ['ORIGIN_BADGE', 'PRICE_BADGE', 'STOCK_BADGE', 'COMMERCIAL_BADGE']) {
+  test(`sellos: ${cls} con BLOCK queda bloqueado y con ALLOW no se acepta sin evidencia`, async () => {
+    const repo = await makeRepo();
+    const b = await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: cls, decision: 'BLOCK', reason: 'sello visible' }));
+    assert.equal(b.status, 'BADGE_BLOCKED');
+    const a = await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: cls, decision: 'ALLOW' }));
+    assert.equal(a.status, cls === 'ORIGIN_BADGE' ? 'BADGE_EVIDENCE_REQUIRED' : 'BADGE_ALLOW_NOT_PERMITTED');
+    if (cls !== 'ORIGIN_BADGE') {   // precio, stock y promoción no se publican ni con evidencia
+      const e = await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: cls, decision: 'ALLOW', evidence: 'cualquier texto' }));
+      assert.equal(e.status, 'BADGE_ALLOW_NOT_PERMITTED');
+    }
+  });
+}
+
+test('sellos: UNKNOWN_BADGE exige MANUAL_REVIEW y queda en revisión', async () => {
+  const repo = await makeRepo();
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: 'UNKNOWN_BADGE', decision: 'MANUAL_REVIEW' }))).status, 'BADGE_MANUAL_REVIEW');
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: 'UNKNOWN_BADGE', decision: 'ALLOW' }))).status, 'BADGE_REVIEW_INVALID');
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: 'UNKNOWN_BADGE', decision: 'BLOCK' }))).status, 'BADGE_REVIEW_INVALID');
+});
+
+test('sellos: TECHNICAL_BADGE solo se permite con evidencia', async () => {
+  const repo = await makeRepo();
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: 'TECHNICAL_BADGE' }))).status, 'BADGE_EVIDENCE_REQUIRED');
+  const ok = await one(repo, review(repo, 'va-427.jpg', 'VA-427', { classification: 'TECHNICAL_BADGE', evidence: 'ficha VA-427: «Conexión tipo C»' }));
+  assert.equal(ok.status, 'READY');
+});
+
+test('sellos: CLEAN con ALLOW queda listo; REPLACE_WITH_CLEAN_SOURCE bloquea', async () => {
+  const repo = await makeRepo();
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427'))).status, 'READY');
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { decision: 'REPLACE_WITH_CLEAN_SOURCE' }))).status, 'BADGE_REPLACE_WITH_CLEAN_SOURCE');
+});
+
+test('sellos: ALLOW sin reviewedBy o sin reviewedAt se rechaza', async () => {
+  const repo = await makeRepo();
+  for (const k of ['reviewedBy', 'reviewedAt', 'reason']) {
+    const r = review(repo, 'va-427.jpg', 'VA-427'); delete r[k];
+    assert.equal((await one(repo, r)).status, 'BADGE_REVIEW_INCOMPLETE', k);
+  }
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { reviewedAt: 'ayer' }))).status, 'BADGE_REVIEW_INCOMPLETE');
+});
+
+test('sellos: la revisión queda ligada a los bytes y a la referencia; policy y plan no pueden contradecirse', async () => {
+  const repo = await makeRepo();
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { sourceSha256: 'a'.repeat(64) }))).status, 'BADGE_REVIEW_MISMATCH');
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-805'))).status, 'BADGE_REVIEW_MISMATCH');
+  const pol = C.loadPolicy(); pol.badgeReviews = { [srcSha(repo, 'va-427.jpg')]: review(repo, 'va-427.jpg', 'VA-427', { classification: 'ORIGIN_BADGE', decision: 'BLOCK' }) };
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427'), { policy: pol })).status, 'BADGE_REVIEW_CONFLICT');
+  // sin revisión en el plan, se usa la de policy.json
+  assert.equal((await C.assess(C.loadContext({ root: repo.root, ownerCheckout: repo.owner, plan: [PLAN_OK[0]], policy: pol }))).items[0].status, 'BADGE_BLOCKED');
+});
+
+test('sellos: fuente limpia sustituye una imagen actual con sello y lo deja registrado', async () => {
+  const repo = await makeRepo();
+  const ctx = ctxFor(repo, [{ ...PLAN_OK[0], badgeReview: review(repo, 'va-427.jpg', 'VA-427', { currentClassification: 'PRICE_BADGE', reason: 'fuente sin sellos; la actual tiene «Precio bomba»' }) }]);
+  const a = await C.assess(ctx);
+  assert.equal(a.items[0].status, 'READY');
+  await C.applyTransaction(ctx, a, { now: NOW });
+  const e = JSON.parse(fs.readFileSync(path.join(repo.root, 'data/image-localization.json'), 'utf8')).cplus.entries['alcancia-test-1'];
+  assert.equal(e.badgeClassification, 'CLEAN'); assert.equal(e.badgeDecision, 'ALLOW'); assert.equal(e.badgeReviewedBy, 'revisor');
+  assert.equal(e.previousImageBadgeClassification, 'PRICE_BADGE');
+  assert.equal(e.previousImage, '/images/products/alcancia-test-1.jpg');
+  assert.deepEqual(C.verify(repo.root).problems, []);
+  // verify detecta una entrada 1.1.0 manipulada para quitar la revisión
+  const mf = path.join(repo.root, 'data/image-localization.json'); const M = JSON.parse(fs.readFileSync(mf, 'utf8'));
+  M.cplus.entries['alcancia-test-1'].badgeDecision = 'BLOCK'; fs.writeFileSync(mf, toCRLF(JSON.stringify(M, null, 2) + '\n'));
+  assert.ok(C.verify(repo.root).problems.some((p) => p.includes('BADGE_BLOCKED')));
+});
+
+test('dry-run con todos los productos bloqueados produce 0 cambios', async () => {
+  const repo = await makeRepo();
+  const before = tree(repo.root);
+  const plan = [
+    { ...PLAN_OK[0], badgeReview: review(repo, 'va-427.jpg', 'VA-427', { classification: 'ORIGIN_BADGE', decision: 'BLOCK' }) },
+    { ...PLAN_OK[1], badgeReview: null },
+  ];
+  const r = await C.dryRun(ctxFor(repo, plan), { now: NOW });
+  assert.deepEqual(r.assessed.map((x) => x.status), ['BADGE_BLOCKED', 'BADGE_REVIEW_MISSING']);
+  assert.equal(r.result.ready, 0); assert.equal(r.diff.length, 0); assert.equal(r.realTreeUnchanged, true);
+  assert.deepEqual(tree(repo.root), before);
+});
+
+test('policy.json real: toda revisión de sellos es válida en forma y ninguna permite precio, stock, promoción u origen', () => {
+  const pol = JSON.parse(fs.readFileSync(C.DEFAULT_POLICY, 'utf8'));
+  const reviews = Object.entries(pol.badgeReviews || {});
+  assert.ok(reviews.length >= 24, 'se esperan las 24 fuentes del mapa');
+  for (const [sha, r] of reviews) {
+    assert.match(sha, /^[0-9a-f]{64}$/); assert.equal(r.sourceSha256, sha);
+    const res = C.checkBadgeReview(r, { sourceSha256: sha });
+    if (r.decision === 'ALLOW') assert.equal(res, null, `${r.ref}: ${res?.reason}`);
+    else assert.ok(res && res.status.startsWith('BADGE_'), r.ref);
+    if (['PRICE_BADGE', 'STOCK_BADGE', 'COMMERCIAL_BADGE', 'ORIGIN_BADGE'].includes(r.classification)) assert.equal(r.decision, 'BLOCK', r.ref);
+    if (r.classification === 'UNKNOWN_BADGE') assert.equal(r.decision, 'MANUAL_REVIEW', r.ref);
+    assert.doesNotThrow(() => C.assertPortable({ slug: r.ref, ...r }));
+  }
+});
+
+test('mapa V3: sin rutas absolutas ni URLs firmadas (si se proporciona con CPLUS_MAP_V3)', { skip: !process.env.CPLUS_MAP_V3 }, () => {
+  const txt = fs.readFileSync(process.env.CPLUS_MAP_V3, 'utf8');
+  assert.ok(!/(^|[^A-Za-z])[A-Za-z]:[\\/]|\\\\|\/Users\/|\/home\/|AppData|file:/.test(txt), 'ruta absoluta en el mapa');
+  assert.ok(!/[?&](token|signature|x-amz-|alt=media)/i.test(txt), 'URL firmada en el mapa');
+  assert.equal(txt.replace(/^\uFEFF/, '').trim().split(/\r?\n/).length, 25, '24 filas + cabecera');
 });

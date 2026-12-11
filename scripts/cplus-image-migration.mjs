@@ -31,11 +31,18 @@ import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 
-export const TOOL_VERSION = '1.0.0';
+export const TOOL_VERSION = '1.1.0';
 export const SCHEMA_VERSION = 1;
 export const MAX_BATCH = 20;
 export const CANONICAL_DIR = '/images/products/provider/';
 export const ENCODE = Object.freeze({ format: 'jpeg', quality: 82, progressive: true, optimize: true, subsampling: '4:2:0', maxSide: 1200 });
+// Revisión manual de sellos en la imagen fuente (sin visión artificial). Ver docs/cplus-image-migration.md.
+export const BADGE_CLASSES = Object.freeze(['CLEAN', 'TECHNICAL_BADGE', 'COMMERCIAL_BADGE', 'ORIGIN_BADGE', 'STOCK_BADGE', 'PRICE_BADGE', 'UNKNOWN_BADGE']);
+export const BADGE_DECISIONS = Object.freeze(['ALLOW', 'BLOCK', 'REPLACE_WITH_CLEAN_SOURCE', 'MANUAL_REVIEW']);
+const BADGE_NEVER_ALLOW = new Set(['COMMERCIAL_BADGE', 'STOCK_BADGE', 'PRICE_BADGE']);   // precio, stock o promoción: nunca se publican
+const BADGE_ALLOW_WITH_EVIDENCE = new Set(['TECHNICAL_BADGE', 'ORIGIN_BADGE']);         // solo con evidencia específica del producto
+const BADGE_DECISION_STATUS = { BLOCK: 'BADGE_BLOCKED', MANUAL_REVIEW: 'BADGE_MANUAL_REVIEW', REPLACE_WITH_CLEAN_SOURCE: 'BADGE_REPLACE_WITH_CLEAN_SOURCE' };
+const nonEmpty = (v) => typeof v === 'string' && v.trim() !== '';
 const PRODUCTS_REL = 'data/products.json';
 const MANIFEST_REL = 'data/image-localization.json';
 const TX_DIR = '.cplus-tx';
@@ -194,7 +201,7 @@ export function resolveSource(locator, opts, norm) {
 // --------------------------------------------------------------- contexto
 export function loadPolicy(file = DEFAULT_POLICY) {
   const p = JSON.parse(fs.readFileSync(file, 'utf8'));
-  return { blocked: p.blockedSlugs || {}, exclude: (p.excludeRules || []).map((r) => ({ ...r, ref: normalizeRef(r.ref) })) };
+  return { blocked: p.blockedSlugs || {}, exclude: (p.excludeRules || []).map((r) => ({ ...r, ref: normalizeRef(r.ref) })), badgeReviews: p.badgeReviews || {} };
 }
 
 export function loadContext(opts) {
@@ -205,6 +212,27 @@ export function loadContext(opts) {
   if (!Array.isArray(plan)) throw new CplusError('PLAN_INVALID', 'el plan debe ser un array');
   const catalogRefs = Array.isArray(opts.catalogRefs) ? opts.catalogRefs : opts.catalogRefs ? JSON.parse(fs.readFileSync(opts.catalogRefs, 'utf8')) : null;
   return { ...opts, root, products, manifest, plan, policy: opts.policy || loadPolicy(opts.policyFile), catalogRefs };
+}
+
+/**
+ * Valida la revisión de sellos de una fuente. Devuelve null si permite migrar o { status, reason } si bloquea.
+ * Nunca hay ALLOW por defecto: sin revisión completa, la ficha queda bloqueada.
+ */
+export function checkBadgeReview(review, { norm, sourceSha256 } = {}) {
+  if (!review || typeof review !== 'object' || !nonEmpty(review.classification)) return { status: 'BADGE_REVIEW_MISSING', reason: 'falta badgeClassification de la imagen fuente' };
+  if (!BADGE_CLASSES.includes(review.classification)) return { status: 'BADGE_REVIEW_INVALID', reason: `clasificación desconocida: ${review.classification}` };
+  if (!nonEmpty(review.decision)) return { status: 'BADGE_REVIEW_INCOMPLETE', reason: 'falta badgeDecision' };
+  if (!BADGE_DECISIONS.includes(review.decision)) return { status: 'BADGE_REVIEW_INVALID', reason: `decisión desconocida: ${review.decision}` };
+  if (!nonEmpty(review.reviewedBy)) return { status: 'BADGE_REVIEW_INCOMPLETE', reason: 'falta badgeReviewedBy' };
+  if (!nonEmpty(review.reviewedAt) || !/^\d{4}-\d{2}-\d{2}/.test(review.reviewedAt) || Number.isNaN(Date.parse(review.reviewedAt))) return { status: 'BADGE_REVIEW_INCOMPLETE', reason: 'falta badgeReviewedAt (fecha ISO)' };
+  if (!nonEmpty(review.reason)) return { status: 'BADGE_REVIEW_INCOMPLETE', reason: 'falta badgeReason' };
+  if (!nonEmpty(review.sourceSha256) || (sourceSha256 && review.sourceSha256 !== sourceSha256)) return { status: 'BADGE_REVIEW_MISMATCH', reason: 'la revisión no corresponde a los bytes de esta fuente (sourceSha256)' };
+  if (review.ref != null) { let n; try { n = normalizeRef(review.ref); } catch { n = null; } if (norm && n !== norm) return { status: 'BADGE_REVIEW_MISMATCH', reason: `la revisión es de ${review.ref}` }; }
+  if (review.classification === 'UNKNOWN_BADGE' && review.decision !== 'MANUAL_REVIEW') return { status: 'BADGE_REVIEW_INVALID', reason: 'UNKNOWN_BADGE exige MANUAL_REVIEW' };
+  if (review.decision !== 'ALLOW') return { status: BADGE_DECISION_STATUS[review.decision], reason: `${review.classification}: ${review.reason}` };
+  if (BADGE_NEVER_ALLOW.has(review.classification)) return { status: 'BADGE_ALLOW_NOT_PERMITTED', reason: `${review.classification} no se puede publicar (precio, stock o promoción)` };
+  if (BADGE_ALLOW_WITH_EVIDENCE.has(review.classification) && !nonEmpty(review.evidence)) return { status: 'BADGE_EVIDENCE_REQUIRED', reason: `${review.classification} solo se permite con evidencia específica del producto` };
+  return null;
 }
 
 /** Índice global: referencias de los 2100 productos, del catálogo externo opcional, del manifest C+ y del plan. */
@@ -276,6 +304,11 @@ export async function assess(ctx) {
     let meta;
     try { meta = await inspectSource(srcBuf); } catch (e) { block(e.code, e.message); continue; }
     r.sourceKind = src.kind; r.sourceLocator = src.locator; r.sourceSha256 = sha256(srcBuf); r.sourceBytes = srcBuf.length; r.sourceDimensions = `${meta.width}x${meta.height}`;
+    const fromPlan = it.badgeReview || null, fromPolicy = ctx.policy.badgeReviews?.[r.sourceSha256] || null;
+    if (fromPlan && fromPolicy && (fromPlan.classification !== fromPolicy.classification || fromPlan.decision !== fromPolicy.decision)) { block('BADGE_REVIEW_CONFLICT', 'el plan y policy.json clasifican distinto esta fuente'); continue; }
+    r.badge = fromPolicy || fromPlan;
+    const badgeBlock = checkBadgeReview(r.badge, { norm: r.norm, sourceSha256: r.sourceSha256 });
+    if (badgeBlock) { block(badgeBlock.status, badgeBlock.reason); continue; }
     const prev = entries[it.slug];
     if (prev && prev.sourceSha256 !== r.sourceSha256 && !ctx.acceptChanged) { block('SOURCE_CHANGED', `fuente cambiada ${prev.sourceSha256.slice(0, 12)}→${r.sourceSha256.slice(0, 12)}; requiere revisión y --accept-changed`); continue; }
     const opt = await optimize(srcBuf);
@@ -321,7 +354,11 @@ export function prepareData(ctx, ready, now) {
       sourceKind: r.sourceKind, sourceLocator: r.sourceLocator, sourceSha256: r.sourceSha256, optimizedSha256: r.optimizedSha256,
       sourceBytes: r.sourceBytes, optimizedBytes: r.optimizedBytes, sourceDimensions: r.sourceDimensions, optimizedDimensions: r.optimizedDimensions,
       format: ENCODE.format, quality: ENCODE.quality, progressive: ENCODE.progressive, subsampling: ENCODE.subsampling, maxSide: ENCODE.maxSide,
-      ssim: r.ssim, psnr: r.psnr, migratedAt: now, lastVerifiedAt: now, status: 'MIGRATED',
+      ssim: r.ssim, psnr: r.psnr,
+      badgeClassification: r.badge.classification, badgeDecision: r.badge.decision, badgeReviewedBy: r.badge.reviewedBy, badgeReviewedAt: r.badge.reviewedAt, badgeReason: r.badge.reason,
+      ...(r.badge.evidence ? { badgeEvidence: r.badge.evidence } : {}),
+      ...(r.badge.currentClassification ? { previousImageBadgeClassification: r.badge.currentClassification } : {}),
+      migratedAt: now, lastVerifiedAt: now, status: 'MIGRATED',
     });
   }
   man.cplus.entries = sortKeys(man.cplus.entries);
@@ -505,6 +542,10 @@ export function verify(root) {
     if (!exists(f)) { problems.push(`${slug}: falta ${e.canonicalImage}`); continue; }
     if (sha256(fs.readFileSync(f)) !== e.optimizedSha256) problems.push(`${slug}: hash distinto en ${e.canonicalImage}`);
     if (M.items?.[slug]) problems.push(`${slug}: sigue en items (debería estar en superseded)`);
+    if (e.toolVersion !== '1.0.0') {   // desde 1.1.0 cada entrada debe llevar revisión de sellos ALLOW válida
+      const b = checkBadgeReview({ classification: e.badgeClassification, decision: e.badgeDecision, reviewedBy: e.badgeReviewedBy, reviewedAt: e.badgeReviewedAt, reason: e.badgeReason, evidence: e.badgeEvidence, sourceSha256: e.sourceSha256 }, { sourceSha256: e.sourceSha256 });
+      if (b) problems.push(`${slug}: ${b.status} ${b.reason}`);
+    }
   }
   for (const p of P) for (const img of p.images || []) if (typeof img === 'string' && img.startsWith(CANONICAL_DIR) && !Object.values(entries).some((e) => e.canonicalImage === img && e.slug === p.slug))
     problems.push(`${p.slug}: usa ${img} sin entrada C+ propia`);

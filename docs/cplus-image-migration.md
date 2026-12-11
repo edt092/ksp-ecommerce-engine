@@ -95,12 +95,66 @@ Estado de cada ficha, en este orden de evaluación:
 | `SOURCE_MISSING` | No existe el archivo fuente |
 | `SOURCE_INVALID` | Los bytes no son JPEG, PNG ni WebP (por ejemplo, HTML) |
 | `SOURCE_HAS_ALPHA` | La fuente tiene transparencia, que el JPEG perdería |
+| `BADGE_REVIEW_MISSING` | La fuente no tiene revisión de sellos (ni en `policy.json` ni en el plan). Nunca hay ALLOW por defecto |
+| `BADGE_REVIEW_INVALID` | Clasificación o decisión fuera de la lista, o `UNKNOWN_BADGE` sin `MANUAL_REVIEW` |
+| `BADGE_REVIEW_INCOMPLETE` | Falta `decision`, `reviewedBy`, `reviewedAt` (fecha ISO) o `reason` |
+| `BADGE_REVIEW_MISMATCH` | La revisión es de otros bytes (`sourceSha256`) o de otra referencia |
+| `BADGE_REVIEW_CONFLICT` | El plan y `policy.json` clasifican distinto la misma fuente |
+| `BADGE_BLOCKED` / `BADGE_MANUAL_REVIEW` / `BADGE_REPLACE_WITH_CLEAN_SOURCE` | La decisión registrada no es `ALLOW` |
+| `BADGE_ALLOW_NOT_PERMITTED` | `ALLOW` sobre `PRICE_BADGE`, `STOCK_BADGE` o `COMMERCIAL_BADGE`: nunca se publican |
+| `BADGE_EVIDENCE_REQUIRED` | `ALLOW` sobre `TECHNICAL_BADGE` u `ORIGIN_BADGE` sin `evidence` |
 | `SOURCE_CHANGED` | El `sourceSha256` difiere del manifest; hace falta `--accept-changed` |
 | `CANONICAL_HASH_MISMATCH` | Ya existe el archivo canónico con otro hash. Solo se sustituye si es el que esta misma ficha publicó antes y además se pasó `--accept-changed` |
 | `UNCHANGED` | Ya está migrada con los mismos hashes; no se hace nada |
 | `READY` / `READY_UPDATE` | Lista para aplicar |
 
 Avisos que no bloquean: `OPTIMIZED_NOT_SMALLER`, cuando la fuente ya estaba más comprimida que el resultado.
+
+## Revisión de sellos (desde 1.1.0)
+
+Cada imagen fuente necesita una clasificación manual antes de quedar `READY`. La herramienta no usa visión artificial ni recorta ni edita imágenes: solo comprueba que la revisión exista, esté completa y permita migrar.
+
+La revisión se registra en `scripts/cplus/policy.json` → `badgeReviews`, indexada por el `sourceSha256` de la fuente, o en el ítem del plan como `badgeReview`. Si están en los dos sitios y no coinciden, la ficha queda bloqueada.
+
+Campos obligatorios:
+
+- `classification`
+- `decision`
+- `reviewedBy`
+- `reviewedAt` (fecha ISO)
+- `reason`
+- `sourceSha256`
+
+Campos opcionales:
+
+- `ref` (si está, debe coincidir con la referencia del plan);
+- `evidence`;
+- `text` (texto del sello);
+- `currentClassification` / `currentText`: describen la imagen actual que se sustituiría; son informativos.
+
+| Clasificación | Decisiones admitidas para migrar |
+| --- | --- |
+| `CLEAN` | `ALLOW` |
+| `TECHNICAL_BADGE` | `ALLOW` solo con `evidence` específica del producto (ficha del proveedor) |
+| `ORIGIN_BADGE` | `BLOCK` por defecto; `ALLOW` solo con evidencia específica de origen aplicable al mercado |
+| `COMMERCIAL_BADGE`, `PRICE_BADGE`, `STOCK_BADGE` | Nunca `ALLOW` |
+| `UNKNOWN_BADGE` | Solo `MANUAL_REVIEW` |
+
+Decisiones posibles: `ALLOW`, `BLOCK`, `REPLACE_WITH_CLEAN_SOURCE` y `MANUAL_REVIEW`. Solo `ALLOW` deja pasar.
+
+El manifest guarda en cada entrada `cplus`:
+
+- `badgeClassification`
+- `badgeDecision`
+- `badgeReviewedBy`
+- `badgeReviewedAt`
+- `badgeReason`
+- `badgeEvidence`, si existe
+- `previousImageBadgeClassification`, si se registró
+
+`verify` rechaza las entradas 1.1.0 cuya revisión no sea un `ALLOW` válido.
+
+Una revisión depende de los bytes: si la fuente cambia (otro `sourceSha256`), hay que revisarla de nuevo.
 
 ## Transacción (`apply`)
 
@@ -119,7 +173,7 @@ Puntos de fallo para pruebas: `CPLUS_FAIL_AT` o `ctx.failAt`, con los valores `b
 
 ## Manifest (`data/image-localization.json`)
 
-- **`cplus.entries[slug]`** tiene estos campos: `schemaVersion`, `toolVersion`, `encoder`, `slug`, `productId`, `providerRefOriginal`, `providerRefNormalized`, `canonicalImage`, `previousImage`, `sourceKind`, `sourceLocator`, `sourceSha256`, `optimizedSha256`, `sourceBytes`, `optimizedBytes`, `sourceDimensions`, `optimizedDimensions`, `format`, `quality`, `progressive`, `subsampling`, `maxSide`, `ssim`, `psnr`, `migratedAt`, `lastVerifiedAt` y `status`.
+- **`cplus.entries[slug]`** tiene estos campos: `schemaVersion`, `toolVersion`, `encoder`, `slug`, `productId`, `providerRefOriginal`, `providerRefNormalized`, `canonicalImage`, `previousImage`, `sourceKind`, `sourceLocator`, `sourceSha256`, `optimizedSha256`, `sourceBytes`, `optimizedBytes`, `sourceDimensions`, `optimizedDimensions`, `format`, `quality`, `progressive`, `subsampling`, `maxSide`, `ssim`, `psnr`, los campos `badge*` (desde 1.1.0), `migratedAt`, `lastVerifiedAt` y `status`.
 - **`items[slug]`.** Si la ficha estaba localizada, su entrada pasa a `superseded[slug]`, con `supersededBy` y `supersededAt`. Así `images:validate`, que exige `items[slug].local === images[0]`, sigue en verde.
 - **Portabilidad.** No admite rutas absolutas (`C:\`, UNC, `/Users`, `/home`, `AppData`) ni URLs firmadas (parámetros `token`, `signature`, `sig`, `x-amz-*`, `expires`, `alt=media`). Esto se comprueba al escribir y otra vez en `verify`.
 
@@ -135,4 +189,4 @@ Puntos de fallo para pruebas: `CPLUS_FAIL_AT` o `ctx.failAt`, con los valores `b
 
 ## Pruebas
 
-`pnpm run images:cplus:test` ejecuta 25 pruebas con fixtures mínimas en `scripts/fixtures/cplus/` e imágenes sintéticas en un temporal. Nunca usa el catálogo real.
+`pnpm run images:cplus:test` ejecuta 39 pruebas (25 de la 1.0.0 y 14 de la política de sellos) con fixtures mínimas en `scripts/fixtures/cplus/` e imágenes sintéticas en un temporal. Nunca usa el catálogo real; solo lee `scripts/cplus/policy.json` para validar la forma de sus revisiones. La prueba del mapa V3 solo corre si se define `CPLUS_MAP_V3` con la ruta del CSV.
