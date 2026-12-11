@@ -301,7 +301,13 @@
       "decision": "ALLOW",
       "reviewedBy": "claude (revisión visual, tarea 33)",
       "reviewedAt": "2026-12-11",
+      "visualReviewedBy": "Claude, revisión visual previa",
       "reason": "Fuente sin sellos.",
+      "ownerApprovedBy": "Dagon",
+      "ownerApprovedAt": "2026-12-11",
+      "ownerDecision": "ALLOW",
+      "ownerScope": "2e6c9d3e89071647e8807a7ad099fe5875d0e579602ec0e589bb151827c69081",
+      "ownerReason": "fuente limpia aprobada después de corregir la ficha editorial",
       "currentClassification": "CLEAN",
       "currentText": ""
     },

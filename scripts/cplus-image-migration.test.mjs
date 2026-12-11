@@ -554,15 +554,15 @@ test('propietario: audit y manifest distinguen revisión visual de aprobación d
   assert.deepEqual(C.verify(repo.root).problems, []);
 });
 
-test('policy.json real: la aprobación del propietario cubre solo las 4 fuentes del lote 1 y conserva la revisión visual', () => {
+test('policy.json real: la aprobación del propietario cubre solo las fuentes aprobadas (lote 1 y VA-109) y conserva la revisión visual', () => {
   const pol = JSON.parse(fs.readFileSync(C.DEFAULT_POLICY, 'utf8'));
   const approved = Object.entries(pol.badgeReviews).filter(([, r]) => r.ownerApprovedBy != null);
-  assert.deepEqual(approved.map(([, r]) => r.ref).sort(), ['HE-297', 'HO-231', 'HO-365', 'TE-601']);
+  assert.deepEqual(approved.map(([, r]) => r.ref).sort(), ['HE-297', 'HO-231', 'HO-365', 'TE-601', 'VA-109']);
   for (const [sha, r] of approved) {
     assert.equal(C.checkOwnerApproval(r, { sourceSha256: sha }), null, r.ref);
     assert.equal(r.ownerScope, sha); assert.equal(r.ownerApprovedBy, 'Dagon'); assert.equal(r.ownerApprovedAt, '2026-12-11');
     assert.equal(r.classification, 'CLEAN'); assert.equal(r.decision, 'ALLOW');
-    assert.equal(r.reviewedBy, 'claude (revisión visual, tarea 33)'); assert.equal(r.visualReviewedBy, 'Claude, tarea 33');
+    assert.equal(r.reviewedBy, 'claude (revisión visual, tarea 33)'); assert.ok(typeof r.visualReviewedBy === 'string' && r.visualReviewedBy.startsWith('Claude'), r.ref);
   }
   for (const r of Object.values(pol.badgeReviews)) if (!approved.some(([, x]) => x === r)) assert.equal(C.checkOwnerApproval(r, { sourceSha256: r.sourceSha256 })?.status, 'OWNER_APPROVAL_MISSING', r.ref);
 });
