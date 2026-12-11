@@ -554,10 +554,10 @@ test('propietario: audit y manifest distinguen revisión visual de aprobación d
   assert.deepEqual(C.verify(repo.root).problems, []);
 });
 
-test('policy.json real: la aprobación del propietario cubre solo las fuentes aprobadas (lote 1 y VA-109) y conserva la revisión visual', () => {
+test('policy.json real: la aprobación del propietario cubre solo las fuentes aprobadas (lote 1, VA-109, VA-805, VA-804 y OF-686) y conserva la revisión visual', () => {
   const pol = JSON.parse(fs.readFileSync(C.DEFAULT_POLICY, 'utf8'));
   const approved = Object.entries(pol.badgeReviews).filter(([, r]) => r.ownerApprovedBy != null);
-  assert.deepEqual(approved.map(([, r]) => r.ref).sort(), ['HE-297', 'HO-231', 'HO-365', 'TE-601', 'VA-109']);
+  assert.deepEqual(approved.map(([, r]) => r.ref).sort(), ['HE-297', 'HO-231', 'HO-365', 'OF-686', 'TE-601', 'VA-109', 'VA-804', 'VA-805']);
   for (const [sha, r] of approved) {
     assert.equal(C.checkOwnerApproval(r, { sourceSha256: sha }), null, r.ref);
     assert.equal(r.ownerScope, sha); assert.equal(r.ownerApprovedBy, 'Dagon'); assert.equal(r.ownerApprovedAt, '2026-12-11');
