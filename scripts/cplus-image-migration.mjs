@@ -7,7 +7,8 @@
  * Modos:
  *   audit     solo lectura: valida plan, catálogo, referencias, fuentes y bloqueos.
  *   dry-run   simula todo en un directorio temporal y muestra diff y métricas.
- *   apply     requiere --apply; máximo 20 productos; transacción con journal.
+ *   apply     requiere --apply; máximo 20 productos; transacción con journal. Desde 1.2.0
+ *             exige además la aprobación del propietario ligada al sourceSha256.
  *   rollback  deshace un apply a partir de su journal (--journal).
  *   verify    comprueba manifest, archivos, hashes y products.json (solo lectura).
  *
@@ -31,7 +32,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 
-export const TOOL_VERSION = '1.1.0';
+export const TOOL_VERSION = '1.2.0';
 export const SCHEMA_VERSION = 1;
 export const MAX_BATCH = 20;
 export const CANONICAL_DIR = '/images/products/provider/';
@@ -235,6 +236,24 @@ export function checkBadgeReview(review, { norm, sourceSha256 } = {}) {
   return null;
 }
 
+/**
+ * Aprobación del propietario (desde 1.2.0), separada de la revisión visual (reviewedBy/visualReviewedBy).
+ * Solo vale para los bytes exactos de la fuente: ownerScope debe ser su sourceSha256.
+ * Devuelve null si es válida o { status, reason }. OWNER_APPROVAL_MISSING es el único estado
+ * que audit y dry-run muestran como READY_PENDING_OWNER_APPROVAL; apply siempre bloquea.
+ */
+export function checkOwnerApproval(review, { sourceSha256 } = {}) {
+  const r = review && typeof review === 'object' ? review : {};
+  const any = ['ownerApprovedBy', 'ownerApprovedAt', 'ownerDecision', 'ownerScope', 'ownerReason'].some((k) => r[k] != null && r[k] !== '');
+  if (!any) return { status: 'OWNER_APPROVAL_MISSING', reason: 'falta la aprobación del propietario (ownerApprovedBy)' };
+  if (!nonEmpty(r.ownerApprovedBy)) return { status: 'OWNER_APPROVAL_INCOMPLETE', reason: 'falta ownerApprovedBy' };
+  if (!nonEmpty(r.ownerApprovedAt) || !/^\d{4}-\d{2}-\d{2}/.test(r.ownerApprovedAt) || Number.isNaN(Date.parse(r.ownerApprovedAt))) return { status: 'OWNER_APPROVAL_INCOMPLETE', reason: 'falta ownerApprovedAt (fecha ISO)' };
+  if (!nonEmpty(r.ownerReason)) return { status: 'OWNER_APPROVAL_INCOMPLETE', reason: 'falta ownerReason' };
+  if (r.ownerDecision !== 'ALLOW') return { status: 'OWNER_APPROVAL_NOT_ALLOW', reason: `la decisión del propietario es ${r.ownerDecision || '(vacía)'}` };
+  if (!nonEmpty(r.ownerScope) || !sourceSha256 || r.ownerScope !== sourceSha256 || (r.sourceSha256 && r.ownerScope !== r.sourceSha256)) return { status: 'OWNER_APPROVAL_MISMATCH', reason: 'la aprobación del propietario es de otros bytes (ownerScope ≠ sourceSha256)' };
+  return null;
+}
+
 /** Índice global: referencias de los 2100 productos, del catálogo externo opcional, del manifest C+ y del plan. */
 export function buildIndex(ctx) {
   const products = ctx.products.data;
@@ -309,6 +328,14 @@ export async function assess(ctx) {
     r.badge = fromPolicy || fromPlan;
     const badgeBlock = checkBadgeReview(r.badge, { norm: r.norm, sourceSha256: r.sourceSha256 });
     if (badgeBlock) { block(badgeBlock.status, badgeBlock.reason); continue; }
+    r.visualReviewedBy = r.badge.visualReviewedBy || r.badge.reviewedBy; r.visualReviewedAt = r.badge.reviewedAt;
+    const ownerBlock = checkOwnerApproval(r.badge, { sourceSha256: r.sourceSha256 });
+    r.ownerApproval = ownerBlock ? { status: ownerBlock.status } : { status: 'APPROVED', by: r.badge.ownerApprovedBy, at: r.badge.ownerApprovedAt, decision: r.badge.ownerDecision, scope: r.badge.ownerScope };
+    if (ownerBlock) {
+      // solo audit y dry-run toleran la falta de aprobación (para mostrarla); apply y cualquier otro uso bloquean
+      if (ownerBlock.status === 'OWNER_APPROVAL_MISSING' && (ctx.mode === 'audit' || ctx.mode === 'dry-run')) r.pendingOwner = ownerBlock.reason;
+      else { block(ownerBlock.status, ownerBlock.reason); continue; }
+    }
     const prev = entries[it.slug];
     if (prev && prev.sourceSha256 !== r.sourceSha256 && !ctx.acceptChanged) { block('SOURCE_CHANGED', `fuente cambiada ${prev.sourceSha256.slice(0, 12)}→${r.sourceSha256.slice(0, 12)}; requiere revisión y --accept-changed`); continue; }
     const opt = await optimize(srcBuf);
@@ -325,7 +352,8 @@ export async function assess(ctx) {
     if (r.optimizedBytes >= r.sourceBytes) r.warning = 'OPTIMIZED_NOT_SMALLER';   // la fuente ya estaba comprimida: revisar si conviene migrar
     r.previousImage = prev ? prev.previousImage : p.images[0];
     r.productId = p.id; r.fileExists = !!onDisk;
-    r.status = prev ? 'READY_UPDATE' : 'READY';
+    r.status = r.pendingOwner ? 'READY_PENDING_OWNER_APPROVAL' : prev ? 'READY_UPDATE' : 'READY';
+    if (r.pendingOwner) r.reason = r.pendingOwner;
   }
   return { items: out, globalProblems: idx.problems };
 }
@@ -358,6 +386,8 @@ export function prepareData(ctx, ready, now) {
       badgeClassification: r.badge.classification, badgeDecision: r.badge.decision, badgeReviewedBy: r.badge.reviewedBy, badgeReviewedAt: r.badge.reviewedAt, badgeReason: r.badge.reason,
       ...(r.badge.evidence ? { badgeEvidence: r.badge.evidence } : {}),
       ...(r.badge.currentClassification ? { previousImageBadgeClassification: r.badge.currentClassification } : {}),
+      badgeVisualReviewedBy: r.visualReviewedBy,
+      ownerApprovedBy: r.badge.ownerApprovedBy, ownerApprovedAt: r.badge.ownerApprovedAt, ownerDecision: r.badge.ownerDecision, ownerScope: r.badge.ownerScope, ownerReason: r.badge.ownerReason,
       migratedAt: now, lastVerifiedAt: now, status: 'MIGRATED',
     });
   }
@@ -546,6 +576,11 @@ export function verify(root) {
       const b = checkBadgeReview({ classification: e.badgeClassification, decision: e.badgeDecision, reviewedBy: e.badgeReviewedBy, reviewedAt: e.badgeReviewedAt, reason: e.badgeReason, evidence: e.badgeEvidence, sourceSha256: e.sourceSha256 }, { sourceSha256: e.sourceSha256 });
       if (b) problems.push(`${slug}: ${b.status} ${b.reason}`);
     }
+    if (!['1.0.0', '1.1.0'].includes(e.toolVersion)) {   // desde 1.2.0 además debe llevar la aprobación del propietario ligada al sourceSha256
+      const o = checkOwnerApproval(e, { sourceSha256: e.sourceSha256 });
+      if (o) problems.push(`${slug}: ${o.status} ${o.reason}`);
+      if (!nonEmpty(e.badgeVisualReviewedBy)) problems.push(`${slug}: falta badgeVisualReviewedBy`);
+    }
   }
   for (const p of P) for (const img of p.images || []) if (typeof img === 'string' && img.startsWith(CANONICAL_DIR) && !Object.values(entries).some((e) => e.canonicalImage === img && e.slug === p.slug))
     problems.push(`${p.slug}: usa ${img} sin entrada C+ propia`);
@@ -597,13 +632,14 @@ function printItems(items) {
   for (const r of items) {
     counts[r.status] = (counts[r.status] || 0) + 1;
     const extra = r.optimizedBytes ? ` ${r.sourceBytes}→${r.optimizedBytes} B${r.ssim != null ? ` ssim=${r.ssim} psnr=${r.psnr}` : ''}${r.warning ? ` ⚠ ${r.warning}` : ''}` : '';
-    console.log(`  ${String(r.status).padEnd(24)} ${r.slug} ${r.norm || r.ref || ''}${extra}${r.reason ? ` — ${r.reason}` : ''}${r.involvedSlugs?.length ? ` [${r.involvedSlugs.join(', ')}]` : ''}`);
+    const rev = r.visualReviewedBy ? ` | revisión visual: ${r.visualReviewedBy} (${r.visualReviewedAt}) | aprobación propietario: ${r.ownerApproval?.status === 'APPROVED' ? `${r.ownerApproval.by} (${r.ownerApproval.at}, ${r.ownerApproval.decision}, sha ${String(r.ownerApproval.scope).slice(0, 12)})` : r.ownerApproval?.status}` : '';
+    console.log(`  ${String(r.status).padEnd(24)} ${r.slug} ${r.norm || r.ref || ''}${extra}${r.reason ? ` — ${r.reason}` : ''}${r.involvedSlugs?.length ? ` [${r.involvedSlugs.join(', ')}]` : ''}${rev}`);
   }
   console.log('  resumen:', JSON.stringify(counts));
 }
 export async function main(argv = process.argv.slice(2)) {
   const a = parseArgs(argv); const mode = a._[0];
-  const base = { root: a.root || process.cwd(), planFile: a.plan, ownerCheckout: a['owner-checkout'], providerCache: a['provider-cache'], catalogRefs: a['catalog-refs'], acceptChanged: !!a['accept-changed'], policyFile: a.policy };
+  const base = { root: a.root || process.cwd(), planFile: a.plan, ownerCheckout: a['owner-checkout'], providerCache: a['provider-cache'], catalogRefs: a['catalog-refs'], acceptChanged: !!a['accept-changed'], policyFile: a.policy, mode };
   const report = (obj) => { if (a.report) fs.writeFileSync(a.report, JSON.stringify(obj, null, 2) + '\n'); };
   if (mode === 'verify') { const v = verify(base.root); console.log(`[cplus] verify: ${v.entries} entradas, ${v.problems.length} problemas`); v.problems.forEach((p) => console.log('  ' + p)); report(v); return v.problems.length ? 1 : 0; }
   if (mode === 'rollback') { if (!a.journal) throw new CplusError('ARGS', '--journal requerido'); const r = rollback(base.root, a.journal, { deleteCreated: !!a['delete-created'] }); console.log(`[cplus] rollback: ${r.rollbackStatus}`, r.restored); report(r); return 0; }

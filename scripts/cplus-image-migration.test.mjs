@@ -48,14 +48,16 @@ const PLAN_OK = [
   { slug: 'alcancia-test-1', ref: 'VA-427', source: 'owner-checkout:images/products/va-427.jpg' },
   { slug: 'bowl-test-2', ref: 'VA-805', source: 'owner-checkout:images/products/va-805.jpg' },
 ];
-/** Añade una revisión de sellos CLEAN/ALLOW ligada al SHA de cada fuente existente, salvo que el ítem ya traiga badgeReview. */
+/** Añade una revisión de sellos CLEAN/ALLOW y la aprobación del propietario, ligadas al SHA de cada fuente existente, salvo que el ítem ya traiga badgeReview. */
 const REVIEW = { classification: 'CLEAN', decision: 'ALLOW', reviewedBy: 'pruebas', reviewedAt: '2026-12-11', reason: 'imagen sintética sin sellos' };
+const OWNER = (sha) => ({ ownerApprovedBy: 'propietario', ownerApprovedAt: '2026-12-11', ownerDecision: 'ALLOW', ownerScope: sha, ownerReason: 'aprobada en pruebas' });
 function autoReview(repo, plan) {
   return plan.map((it) => {
     if (!it || 'badgeReview' in it || typeof it.source !== 'string' || !it.source.startsWith('owner-checkout:')) return it;
     const file = path.join(repo.owner, 'public', it.source.slice('owner-checkout:'.length));
     if (!fs.existsSync(file) || !fs.statSync(file).isFile()) return it;
-    return { ...it, badgeReview: { ...REVIEW, ref: it.ref, sourceSha256: C.sha256(fs.readFileSync(file)) } };
+    const sha = C.sha256(fs.readFileSync(file));
+    return { ...it, badgeReview: { ...REVIEW, ref: it.ref, sourceSha256: sha, ...OWNER(sha) } };
   });
 }
 const ctxFor = (repo, plan, extra = {}) => C.loadContext({ root: repo.root, ownerCheckout: repo.owner, plan: autoReview(repo, plan), ...extra });
@@ -361,7 +363,7 @@ test('sourceSha256 y optimizedSha256 reproducibles entre ejecuciones y repos', a
 });
 
 // ------------------------------------------------------------------ política de sellos (tarea 33)
-const review = (repo, file, ref, over = {}) => ({ classification: 'CLEAN', decision: 'ALLOW', reviewedBy: 'revisor', reviewedAt: '2026-12-11', reason: 'revisión visual', ref, sourceSha256: srcSha(repo, file), ...over });
+const review = (repo, file, ref, over = {}) => ({ classification: 'CLEAN', decision: 'ALLOW', reviewedBy: 'revisor', reviewedAt: '2026-12-11', reason: 'revisión visual', ref, sourceSha256: srcSha(repo, file), ...OWNER(srcSha(repo, file)), ...over });
 const one = async (repo, badgeReview, extra = {}) => (await C.assess(ctxFor(repo, [{ ...PLAN_OK[0], badgeReview }], extra))).items[0];
 
 test('sellos: sin badgeClassification la ficha queda bloqueada (no hay ALLOW por defecto)', async () => {
@@ -454,6 +456,115 @@ test('dry-run con todos los productos bloqueados produce 0 cambios', async () =>
   assert.deepEqual(r.assessed.map((x) => x.status), ['BADGE_BLOCKED', 'BADGE_REVIEW_MISSING']);
   assert.equal(r.result.ready, 0); assert.equal(r.diff.length, 0); assert.equal(r.realTreeUnchanged, true);
   assert.deepEqual(tree(repo.root), before);
+});
+
+// ------------------------------------------------- aprobación del propietario (tarea 34)
+const noOwner = (r) => { const o = { ...r }; for (const k of ['ownerApprovedBy', 'ownerApprovedAt', 'ownerDecision', 'ownerScope', 'ownerReason']) delete o[k]; return o; };
+
+test('propietario: ALLOW visual sin ownerApprovedBy queda bloqueado en apply real (CLI) y no escribe', async () => {
+  const repo = await makeRepo();
+  assert.equal((await one(repo, noOwner(review(repo, 'va-427.jpg', 'VA-427')))).status, 'OWNER_APPROVAL_MISSING');
+  assert.equal((await one(repo, noOwner(review(repo, 'va-427.jpg', 'VA-427')), { mode: 'apply' })).status, 'OWNER_APPROVAL_MISSING');
+  const planFile = path.join(repo.root, 'plan.json');
+  fs.writeFileSync(planFile, JSON.stringify([{ ...PLAN_OK[0], badgeReview: noOwner(review(repo, 'va-427.jpg', 'VA-427')) }]));
+  const before = treeNoTx(repo.root); const report = path.join(os.tmpdir(), `cplus-owner-${process.pid}.json`); TEMP_DIRS.push(report);
+  const code = await C.main(['apply', '--apply', '--root', repo.root, '--plan', planFile, '--owner-checkout', repo.owner, '--report', report]);
+  assert.equal(code, 0);
+  assert.equal(JSON.parse(fs.readFileSync(report, 'utf8')).items[0].status, 'OWNER_APPROVAL_MISSING');
+  assert.equal(JSON.parse(fs.readFileSync(report, 'utf8')).journal, null);
+  assert.deepEqual(treeNoTx(repo.root), before);
+});
+
+test('propietario: aprobación incompleta o distinta de ALLOW se rechaza en todos los modos', async () => {
+  const repo = await makeRepo();
+  for (const mode of ['audit', 'dry-run', 'apply']) {
+    assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { ownerDecision: 'BLOCK' }), { mode })).status, 'OWNER_APPROVAL_NOT_ALLOW', mode);
+    assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { ownerApprovedAt: 'hoy' }), { mode })).status, 'OWNER_APPROVAL_INCOMPLETE', mode);
+    assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { ownerApprovedBy: '' }), { mode })).status, 'OWNER_APPROVAL_INCOMPLETE', mode);
+    assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { ownerReason: ' ' }), { mode })).status, 'OWNER_APPROVAL_INCOMPLETE', mode);
+  }
+});
+
+test('propietario: una aprobación ligada a otro hash queda bloqueada', async () => {
+  const repo = await makeRepo();
+  for (const mode of ['audit', 'dry-run', 'apply']) {
+    assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { ownerScope: 'b'.repeat(64) }), { mode })).status, 'OWNER_APPROVAL_MISMATCH', mode);
+    assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { ownerScope: srcSha(repo, 'va-805.jpg') }), { mode })).status, 'OWNER_APPROVAL_MISMATCH', mode);
+  }
+  assert.equal(C.checkOwnerApproval({ ...OWNER('c'.repeat(64)), sourceSha256: 'c'.repeat(64) }, { sourceSha256: 'd'.repeat(64) }).status, 'OWNER_APPROVAL_MISMATCH');
+});
+
+test('propietario: un cambio de fuente exige nueva revisión visual y nueva aprobación', async () => {
+  const repo = await makeRepo();
+  const oldSha = srcSha(repo, 'va-427.jpg');
+  const oldReview = review(repo, 'va-427.jpg', 'VA-427');
+  let ctx = ctxFor(repo, [{ ...PLAN_OK[0], badgeReview: oldReview }]);
+  await C.applyTransaction(ctx, await C.assess(ctx), { now: NOW });
+  await makeImage(path.join(repo.owner, 'public/images/products/va-427.jpg'), { seed: 9 });
+  const newSha = srcSha(repo, 'va-427.jpg'); assert.notEqual(newSha, oldSha);
+  // la revisión y la aprobación antiguas no sirven para los bytes nuevos, ni con --accept-changed
+  assert.equal((await one(repo, oldReview, { acceptChanged: true })).status, 'BADGE_REVIEW_MISMATCH');
+  // nueva revisión visual, pero aprobación del propietario del hash anterior
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427', { ownerScope: oldSha }), { acceptChanged: true })).status, 'OWNER_APPROVAL_MISMATCH');
+  // nueva revisión sin aprobación
+  assert.equal((await one(repo, noOwner(review(repo, 'va-427.jpg', 'VA-427')), { acceptChanged: true })).status, 'OWNER_APPROVAL_MISSING');
+  // con revisión y aprobación nuevas, sigue exigiendo --accept-changed
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427'))).status, 'SOURCE_CHANGED');
+  assert.equal((await one(repo, review(repo, 'va-427.jpg', 'VA-427'), { acceptChanged: true })).status, 'READY_UPDATE');
+});
+
+test('propietario: dry-run y audit muestran READY_PENDING_OWNER_APPROVAL y no aplican nada', async () => {
+  const repo = await makeRepo();
+  const before = tree(repo.root);
+  const plan = [{ ...PLAN_OK[0], badgeReview: noOwner(review(repo, 'va-427.jpg', 'VA-427')) }, PLAN_OK[1]];
+  const r = await C.dryRun(ctxFor(repo, plan, { mode: 'dry-run' }), { now: NOW });
+  assert.deepEqual(r.assessed.map((x) => x.status), ['READY_PENDING_OWNER_APPROVAL', 'READY']);
+  assert.equal(r.result.ready, 1); assert.deepEqual(r.diff.map((d) => d.slug), ['bowl-test-2']);
+  assert.equal(r.realTreeUnchanged, true); assert.deepEqual(tree(repo.root), before);
+  const a = await C.assess(ctxFor(repo, plan, { mode: 'audit' }));
+  assert.equal(a.items[0].status, 'READY_PENDING_OWNER_APPROVAL');
+  assert.ok(a.items[0].optimizedSha256, 'la fila pendiente se evalúa completa');
+  // y applyTransaction no la toma aunque se le pase ese resultado
+  const res = await C.applyTransaction(ctxFor(repo, plan, { mode: 'audit' }), { ...a, items: [a.items[0]] }, { now: NOW });
+  assert.equal(res.ready, 0); assert.deepEqual(tree(repo.root), before);
+});
+
+test('propietario: audit y manifest distinguen revisión visual de aprobación del propietario; verify lo exige', async () => {
+  const repo = await makeRepo();
+  const rv = review(repo, 'va-427.jpg', 'VA-427', { reviewedBy: 'claude (revisión visual)', visualReviewedBy: 'Claude, tarea 33', ownerApprovedBy: 'Dagon' });
+  const a = await C.assess(ctxFor(repo, [{ ...PLAN_OK[0], badgeReview: rv }], { mode: 'audit' }));
+  const it = a.items[0];
+  assert.equal(it.status, 'READY');
+  assert.equal(it.visualReviewedBy, 'Claude, tarea 33'); assert.equal(it.ownerApproval.status, 'APPROVED');
+  assert.equal(it.ownerApproval.by, 'Dagon'); assert.equal(it.ownerApproval.scope, it.sourceSha256);
+  const ctx = ctxFor(repo, [{ ...PLAN_OK[0], badgeReview: rv }]);
+  await C.applyTransaction(ctx, await C.assess(ctx), { now: NOW });
+  const mf = path.join(repo.root, 'data/image-localization.json');
+  const e = JSON.parse(fs.readFileSync(mf, 'utf8')).cplus.entries['alcancia-test-1'];
+  assert.equal(e.toolVersion, '1.2.0');
+  assert.equal(e.badgeReviewedBy, 'claude (revisión visual)'); assert.equal(e.badgeVisualReviewedBy, 'Claude, tarea 33');
+  assert.equal(e.ownerApprovedBy, 'Dagon'); assert.equal(e.ownerDecision, 'ALLOW'); assert.equal(e.ownerScope, e.sourceSha256);
+  assert.deepEqual(C.verify(repo.root).problems, []);
+  for (const [k, v, st] of [['ownerScope', 'e'.repeat(64), 'OWNER_APPROVAL_MISMATCH'], ['ownerApprovedBy', undefined, 'OWNER_APPROVAL_INCOMPLETE'], ['ownerDecision', 'BLOCK', 'OWNER_APPROVAL_NOT_ALLOW']]) {
+    const M = JSON.parse(fs.readFileSync(mf, 'utf8')); const orig = M.cplus.entries['alcancia-test-1'][k];
+    M.cplus.entries['alcancia-test-1'][k] = v; fs.writeFileSync(mf, toCRLF(JSON.stringify(M, null, 2) + '\n'));
+    assert.ok(C.verify(repo.root).problems.some((p) => p.includes(st)), k);
+    M.cplus.entries['alcancia-test-1'][k] = orig; fs.writeFileSync(mf, toCRLF(JSON.stringify(M, null, 2) + '\n'));
+  }
+  assert.deepEqual(C.verify(repo.root).problems, []);
+});
+
+test('policy.json real: la aprobación del propietario cubre solo las 4 fuentes del lote 1 y conserva la revisión visual', () => {
+  const pol = JSON.parse(fs.readFileSync(C.DEFAULT_POLICY, 'utf8'));
+  const approved = Object.entries(pol.badgeReviews).filter(([, r]) => r.ownerApprovedBy != null);
+  assert.deepEqual(approved.map(([, r]) => r.ref).sort(), ['HE-297', 'HO-231', 'HO-365', 'TE-601']);
+  for (const [sha, r] of approved) {
+    assert.equal(C.checkOwnerApproval(r, { sourceSha256: sha }), null, r.ref);
+    assert.equal(r.ownerScope, sha); assert.equal(r.ownerApprovedBy, 'Dagon'); assert.equal(r.ownerApprovedAt, '2026-12-11');
+    assert.equal(r.classification, 'CLEAN'); assert.equal(r.decision, 'ALLOW');
+    assert.equal(r.reviewedBy, 'claude (revisión visual, tarea 33)'); assert.equal(r.visualReviewedBy, 'Claude, tarea 33');
+  }
+  for (const r of Object.values(pol.badgeReviews)) if (!approved.some(([, x]) => x === r)) assert.equal(C.checkOwnerApproval(r, { sourceSha256: r.sourceSha256 })?.status, 'OWNER_APPROVAL_MISSING', r.ref);
 });
 
 test('policy.json real: toda revisión de sellos es válida en forma y ninguna permite precio, stock, promoción u origen', () => {

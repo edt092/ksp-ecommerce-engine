@@ -103,10 +103,15 @@ Estado de cada ficha, en este orden de evaluación:
 | `BADGE_BLOCKED` / `BADGE_MANUAL_REVIEW` / `BADGE_REPLACE_WITH_CLEAN_SOURCE` | La decisión registrada no es `ALLOW` |
 | `BADGE_ALLOW_NOT_PERMITTED` | `ALLOW` sobre `PRICE_BADGE`, `STOCK_BADGE` o `COMMERCIAL_BADGE`: nunca se publican |
 | `BADGE_EVIDENCE_REQUIRED` | `ALLOW` sobre `TECHNICAL_BADGE` u `ORIGIN_BADGE` sin `evidence` |
+| `OWNER_APPROVAL_MISSING` | Falta la aprobación del propietario. `apply` bloquea; `audit` y `dry-run` muestran la fila como `READY_PENDING_OWNER_APPROVAL` |
+| `OWNER_APPROVAL_INCOMPLETE` | Falta `ownerApprovedBy`, `ownerApprovedAt` (fecha ISO) u `ownerReason` |
+| `OWNER_APPROVAL_NOT_ALLOW` | `ownerDecision` no es `ALLOW` |
+| `OWNER_APPROVAL_MISMATCH` | La aprobación es de otros bytes: `ownerScope` ≠ `sourceSha256` |
 | `SOURCE_CHANGED` | El `sourceSha256` difiere del manifest; hace falta `--accept-changed` |
 | `CANONICAL_HASH_MISMATCH` | Ya existe el archivo canónico con otro hash. Solo se sustituye si es el que esta misma ficha publicó antes y además se pasó `--accept-changed` |
 | `UNCHANGED` | Ya está migrada con los mismos hashes; no se hace nada |
 | `READY` / `READY_UPDATE` | Lista para aplicar |
+| `READY_PENDING_OWNER_APPROVAL` | Solo en `audit` y `dry-run`: todo correcto salvo la aprobación del propietario. No se aplica ni en la simulación |
 
 Avisos que no bloquean: `OPTIMIZED_NOT_SMALLER`, cuando la fuente ya estaba más comprimida que el resultado.
 
@@ -156,6 +161,20 @@ El manifest guarda en cada entrada `cplus`:
 
 Una revisión depende de los bytes: si la fuente cambia (otro `sourceSha256`), hay que revisarla de nuevo.
 
+## Aprobación del propietario (desde 1.2.0)
+
+La revisión visual y la aprobación comercial son dos responsabilidades distintas y se registran por separado en la misma revisión (`policy.json` → `badgeReviews[sha]` o `badgeReview` del plan):
+
+| Responsabilidad | Campos |
+| --- | --- |
+| Revisión visual (quién inspeccionó la imagen) | `reviewedBy` (se conserva tal cual), `visualReviewedBy`, `reviewedAt` |
+| Aprobación del propietario | `ownerApprovedBy`, `ownerApprovedAt` (fecha ISO), `ownerDecision` (`ALLOW`), `ownerScope`, `ownerReason` |
+
+- `ownerScope` es el `sourceSha256` exacto aprobado. Si la fuente cambia, la aprobación deja de valer y hacen falta una revisión visual y una aprobación nuevas, además de `--accept-changed` si la ficha ya estaba migrada.
+- `apply` exige las dos. `audit` y `dry-run` marcan `READY_PENDING_OWNER_APPROVAL` cuando solo falta la aprobación; una aprobación incompleta, distinta de `ALLOW` o de otro hash bloquea en todos los modos.
+- `audit` imprime por fila quién hizo la revisión visual y quién aprobó, con fecha, decisión y hash.
+- El manifest guarda `badgeVisualReviewedBy`, `ownerApprovedBy`, `ownerApprovedAt`, `ownerDecision`, `ownerScope` y `ownerReason`. `verify` rechaza las entradas 1.2.0 sin aprobación válida o con `ownerScope` distinto de su `sourceSha256`.
+
 ## Transacción (`apply`)
 
 1. Si el plan o las fichas listas superan 20, `LIMIT_EXCEEDED` antes de tocar nada.
@@ -173,7 +192,7 @@ Puntos de fallo para pruebas: `CPLUS_FAIL_AT` o `ctx.failAt`, con los valores `b
 
 ## Manifest (`data/image-localization.json`)
 
-- **`cplus.entries[slug]`** tiene estos campos: `schemaVersion`, `toolVersion`, `encoder`, `slug`, `productId`, `providerRefOriginal`, `providerRefNormalized`, `canonicalImage`, `previousImage`, `sourceKind`, `sourceLocator`, `sourceSha256`, `optimizedSha256`, `sourceBytes`, `optimizedBytes`, `sourceDimensions`, `optimizedDimensions`, `format`, `quality`, `progressive`, `subsampling`, `maxSide`, `ssim`, `psnr`, los campos `badge*` (desde 1.1.0), `migratedAt`, `lastVerifiedAt` y `status`.
+- **`cplus.entries[slug]`** tiene estos campos: `schemaVersion`, `toolVersion`, `encoder`, `slug`, `productId`, `providerRefOriginal`, `providerRefNormalized`, `canonicalImage`, `previousImage`, `sourceKind`, `sourceLocator`, `sourceSha256`, `optimizedSha256`, `sourceBytes`, `optimizedBytes`, `sourceDimensions`, `optimizedDimensions`, `format`, `quality`, `progressive`, `subsampling`, `maxSide`, `ssim`, `psnr`, los campos `badge*` (desde 1.1.0), `badgeVisualReviewedBy` y `owner*` (desde 1.2.0), `migratedAt`, `lastVerifiedAt` y `status`.
 - **`items[slug]`.** Si la ficha estaba localizada, su entrada pasa a `superseded[slug]`, con `supersededBy` y `supersededAt`. Así `images:validate`, que exige `items[slug].local === images[0]`, sigue en verde.
 - **Portabilidad.** No admite rutas absolutas (`C:\`, UNC, `/Users`, `/home`, `AppData`) ni URLs firmadas (parámetros `token`, `signature`, `sig`, `x-amz-*`, `expires`, `alt=media`). Esto se comprueba al escribir y otra vez en `verify`.
 
@@ -189,4 +208,4 @@ Puntos de fallo para pruebas: `CPLUS_FAIL_AT` o `ctx.failAt`, con los valores `b
 
 ## Pruebas
 
-`pnpm run images:cplus:test` ejecuta 39 pruebas (25 de la 1.0.0 y 14 de la política de sellos) con fixtures mínimas en `scripts/fixtures/cplus/` e imágenes sintéticas en un temporal. Nunca usa el catálogo real; solo lee `scripts/cplus/policy.json` para validar la forma de sus revisiones. La prueba del mapa V3 solo corre si se define `CPLUS_MAP_V3` con la ruta del CSV.
+`pnpm run images:cplus:test` ejecuta 46 pruebas (25 de la 1.0.0, 14 de la política de sellos y 7 de la aprobación del propietario) con fixtures mínimas en `scripts/fixtures/cplus/` e imágenes sintéticas en un temporal. Nunca usa el catálogo real; solo lee `scripts/cplus/policy.json` para validar la forma de sus revisiones. La prueba del mapa V3 solo corre si se define `CPLUS_MAP_V3` con la ruta del CSV.
