@@ -34,6 +34,22 @@
       "evidence": "slug idéntico; ID proveedor 6034 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría infantil",
       "localized_at": "2026-12-11"
     },
+    "audifonos-bluetooth-osmin-10897": {
+      "local": "/images/products/audifonos-bluetooth-osmin-10897.jpg",
+      "original_url": "https://cataprom.com/images/productos/10897.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10897.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/audifonos-bluetooth-osmin-10897.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10897.jpg",
+      "sha256": "939e57064b5020a4feb51a911f926cbab0c248b57a71246187d00397b6969264",
+      "bytes": 37030,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10897 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
+      "localized_at": "2026-12-11"
+    },
     "audifonos-bluetooth-soccer-ball-13385": {
       "local": "/images/products/audifonos-bluetooth-soccer-ball-13385.jpg",
       "original_url": "https://cataprom.com/images/productos/13385.jpg",
@@ -64,6 +80,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 7330 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
+    "bbq-grill-soccer-cook-13202": {
+      "local": "/images/products/bbq-grill-soccer-cook-13202.jpg",
+      "original_url": "https://cataprom.com/images/productos/13202.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13202.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/bbq-grill-soccer-cook-13202.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13202.jpg",
+      "sha256": "2cfd7a0bde81ba8df91167021e8b1bbb315de37028c7e8a0b8e3addc74deee4c",
+      "bytes": 42486,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13202 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría hogar",
       "localized_at": "2026-12-11"
     },
     "billy-7010": {
@@ -258,6 +290,54 @@
       "evidence": "slug idéntico; ID proveedor 13476 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
       "localized_at": "2026-12-11"
     },
+    "canguro-gemini-produccion-nacional-8721": {
+      "local": "/images/products/canguro-gemini-produccion-nacional-8721.jpg",
+      "original_url": "https://cataprom.com/images/productos/8721.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/8721.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/canguro-gemini-produccion-nacional-8721.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/8721.jpg",
+      "sha256": "790c55eb2c070a3d389f173d23c835d7d8204484258ec19b4915302089aeb784",
+      "bytes": 58471,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 8721 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría deportes",
+      "localized_at": "2026-12-11"
+    },
+    "cargador-inalambrico-bamboo-square-oferta-9979": {
+      "local": "/images/products/cargador-inalambrico-bamboo-square-oferta-9979.jpg",
+      "original_url": "https://cataprom.com/images/productos/9979.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/9979.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/cargador-inalambrico-bamboo-square-oferta-9979.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/9979.jpg",
+      "sha256": "5ab515961da1c487c3f34a99687f8c257d1fae2324352d7c8b2ac9add6100399",
+      "bytes": 54525,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 9979 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría ecologia",
+      "localized_at": "2026-12-11"
+    },
+    "cargador-inalambrico-con-lampara-flex-oferta-10467": {
+      "local": "/images/products/cargador-inalambrico-con-lampara-flex-oferta-10467.jpg",
+      "original_url": "https://cataprom.com/images/productos/10467.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10467.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/cargador-inalambrico-con-lampara-flex-oferta-10467.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10467.jpg",
+      "sha256": "f1596c6100cb5207916f805d93e51a9788ce821704fa8198d91cf472914feecd",
+      "bytes": 65136,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10467 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría iluminacion",
+      "localized_at": "2026-12-11"
+    },
     "cargador-inalambrico-element-nuevo-13541": {
       "local": "/images/products/cargador-inalambrico-element-nuevo-13541.jpg",
       "original_url": "https://cataprom.com/images/productos/13541.jpg",
@@ -272,6 +352,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 13541 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
+      "localized_at": "2026-12-11"
+    },
+    "cargador-inalambrico-en-aluminio-reciclado-10812": {
+      "local": "/images/products/cargador-inalambrico-en-aluminio-reciclado-10812.jpg",
+      "original_url": "https://cataprom.com/images/productos/10812.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10812.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/cargador-inalambrico-en-aluminio-reciclado-10812.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10812.jpg",
+      "sha256": "d877af90c7c9cbe9fb832d311e1f9e8b2a6d7f4ff83ca46f11e3346b736375f2",
+      "bytes": 38321,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10812 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
       "localized_at": "2026-12-11"
     },
     "cargador-inalambrico-heston-13328": {
@@ -306,6 +402,22 @@
       "evidence": "slug idéntico; ID proveedor 10482 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría tecnologia",
       "localized_at": "2026-12-11"
     },
+    "cargador-inalambrico-multiorganizador-8715": {
+      "local": "/images/products/cargador-inalambrico-multiorganizador-8715.jpg",
+      "original_url": "https://cataprom.com/images/productos/8715.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/8715.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/cargador-inalambrico-multiorganizador-8715.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/8715.jpg",
+      "sha256": "475f858cc36074a7d9624dd89bd315fc755218f0b50eb6035f94e7087bbf8c67",
+      "bytes": 57834,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 8715 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
     "cargador-para-carro-dino-10460": {
       "local": "/images/products/cargador-para-carro-dino-10460.jpg",
       "original_url": "https://cataprom.com/images/productos/10460.jpg",
@@ -338,6 +450,22 @@
       "evidence": "slug idéntico; ID proveedor 13528 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría hogar",
       "localized_at": "2026-12-11"
     },
+    "destapador-con-navaja-eco-11049": {
+      "local": "/images/products/destapador-con-navaja-eco-11049.jpg",
+      "original_url": "https://cataprom.com/images/productos/11049.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/11049.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/destapador-con-navaja-eco-11049.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/11049.jpg",
+      "sha256": "cdd765b7dc35c2b69d5ee058bfb1e0690910d7115b70b0dcd676d3dbaa30fc43",
+      "bytes": 33590,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 11049 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
     "espejo-bamboo-9737": {
       "local": "/images/products/espejo-bamboo-9737.jpg",
       "original_url": "https://cataprom.com/images/productos/9737.jpg",
@@ -368,6 +496,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 7613 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría econature",
+      "localized_at": "2026-12-11"
+    },
+    "funda-en-silicona-para-cp-242-colapsible-de-60ml-oferta-9492": {
+      "local": "/images/products/funda-en-silicona-para-cp-242-colapsible-de-60ml-oferta-9492.jpg",
+      "original_url": "https://cataprom.com/images/productos/9492.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/9492.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/funda-en-silicona-para-cp-242-colapsible-de-60ml-oferta-9492.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/9492.jpg",
+      "sha256": "adec932c0533370bef1fd06ad84973288bcbd0a3cc0b23ada2e9934e2d2d370a",
+      "bytes": 45748,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 9492 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría cuidado-personal",
       "localized_at": "2026-12-11"
     },
     "globo-terraqueo-antique-oferta-9144": {
@@ -432,6 +576,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 10108 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría ecologia",
+      "localized_at": "2026-12-11"
+    },
+    "llavero-corcho-oferta-8884": {
+      "local": "/images/products/llavero-corcho-oferta-8884.jpg",
+      "original_url": "https://cataprom.com/images/productos/8884.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/8884.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/llavero-corcho-oferta-8884.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/8884.jpg",
+      "sha256": "d968d48e1c255a085eec8634de74cc21f22165b5a5689b27c9c55832c2853237",
+      "bytes": 54959,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 8884 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría llaveros",
       "localized_at": "2026-12-11"
     },
     "llavero-destapador-campello-4808": {
@@ -514,6 +674,22 @@
       "evidence": "slug idéntico; ID proveedor 6161 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría maletines",
       "localized_at": "2026-12-11"
     },
+    "maletin-compacto-soccer-cup-13291": {
+      "local": "/images/products/maletin-compacto-soccer-cup-13291.jpg",
+      "original_url": "https://cataprom.com/images/productos/13291.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13291.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/maletin-compacto-soccer-cup-13291.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13291.jpg",
+      "sha256": "d5fa4ee1e486857cd3642047844cf0e8d354d60fba44d1ddc66ee967a98ee97b",
+      "bytes": 48572,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13291 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría deportes",
+      "localized_at": "2026-12-11"
+    },
     "maletin-deportivo-soccer-oferta-9930": {
       "local": "/images/products/maletin-deportivo-soccer-oferta-9930.jpg",
       "original_url": "https://cataprom.com/images/productos/9930.jpg",
@@ -528,6 +704,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 9930 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría maletines",
+      "localized_at": "2026-12-11"
+    },
+    "mini-libreta-darvi-11059": {
+      "local": "/images/products/mini-libreta-darvi-11059.jpg",
+      "original_url": "https://cataprom.com/images/productos/11059.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/11059.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/mini-libreta-darvi-11059.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/11059.jpg",
+      "sha256": "caf65b7c514081b2f2ef051c095ac3eba3e34786200e03ebc589c8e4fb3531d8",
+      "bytes": 41138,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 11059 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
       "localized_at": "2026-12-11"
     },
     "morral-backpack-circuit-urban-travel-13341": {
@@ -642,6 +834,22 @@
       "evidence": "slug idéntico; ID proveedor 13370 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría hogar",
       "localized_at": "2026-12-11"
     },
+    "portacomidas-novus-13368": {
+      "local": "/images/products/portacomidas-novus-13368.jpg",
+      "original_url": "https://cataprom.com/images/productos/13368.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13368.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/portacomidas-novus-13368.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13368.jpg",
+      "sha256": "234d6242f243135ec6a94c5b1fc0e4cd35529a7509e0d2e0a36d2e2b785d95fa",
+      "bytes": 35746,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13368 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría hogar",
+      "localized_at": "2026-12-11"
+    },
     "portacomidas-triton-13369": {
       "local": "/images/products/portacomidas-triton-13369.jpg",
       "original_url": "https://cataprom.com/images/productos/13369.jpg",
@@ -736,6 +944,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 10055 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría bicicleta",
+      "localized_at": "2026-12-11"
+    },
+    "set-de-mini-destornilladores-con-nivelador-10966": {
+      "local": "/images/products/set-de-mini-destornilladores-con-nivelador-10966.jpg",
+      "original_url": "https://cataprom.com/images/productos/10966.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10966.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/set-de-mini-destornilladores-con-nivelador-10966.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10966.jpg",
+      "sha256": "c547168a3e97fa0e0128d8eecadcf914e2c7987715df84ae4d639366669f0e97",
+      "bytes": 35923,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10966 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría herramientas",
       "localized_at": "2026-12-11"
     },
     "set-de-queso-cajun-9139": {
@@ -834,6 +1058,54 @@
       "evidence": "slug idéntico; ID proveedor 13470 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
       "localized_at": "2026-12-11"
     },
+    "speaker-bluetooth-bryson-9801": {
+      "local": "/images/products/speaker-bluetooth-bryson-9801.jpg",
+      "original_url": "https://cataprom.com/images/productos/9801.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/9801.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/speaker-bluetooth-bryson-9801.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/9801.jpg",
+      "sha256": "23a9c1fa0d5e2509800b204b52d47b3af38ef47ba865ae7ce6c7a48c6751d9dd",
+      "bytes": 46981,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 9801 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría ecologia",
+      "localized_at": "2026-12-11"
+    },
+    "speaker-bluetooth-onyx-oferta-10135": {
+      "local": "/images/products/speaker-bluetooth-onyx-oferta-10135.jpg",
+      "original_url": "https://cataprom.com/images/productos/10135.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10135.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/speaker-bluetooth-onyx-oferta-10135.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10135.jpg",
+      "sha256": "88f5c1425c69a3616764ced7be915f0795881930601acb740876df448524f7b6",
+      "bytes": 38446,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10135 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría ecologia",
+      "localized_at": "2026-12-11"
+    },
+    "speaker-bluetooth-owen-urban-travel-10476": {
+      "local": "/images/products/speaker-bluetooth-owen-urban-travel-10476.jpg",
+      "original_url": "https://cataprom.com/images/productos/10476.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10476.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/speaker-bluetooth-owen-urban-travel-10476.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10476.jpg",
+      "sha256": "82e2b5550060f8bca98603b01d66ab11c9cadbf699b4189871c9c9b269b9e58b",
+      "bytes": 59152,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10476 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
+      "localized_at": "2026-12-11"
+    },
     "speaker-bluetooth-retro-bamboo-9923": {
       "local": "/images/products/speaker-bluetooth-retro-bamboo-9923.jpg",
       "original_url": "https://cataprom.com/images/productos/9923.jpg",
@@ -848,6 +1120,38 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 9923 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
+    "speaker-bluetooth-soccer-ball-13276": {
+      "local": "/images/products/speaker-bluetooth-soccer-ball-13276.jpg",
+      "original_url": "https://cataprom.com/images/productos/13276.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13276.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/speaker-bluetooth-soccer-ball-13276.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13276.jpg",
+      "sha256": "0a97df698155e1ea0462ff8ef0f2a959d0e36d27bd24809882ddc6871c36f78f",
+      "bytes": 34715,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13276 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
+      "localized_at": "2026-12-11"
+    },
+    "speaker-bluetooth-soccer-man-nuevo-13389": {
+      "local": "/images/products/speaker-bluetooth-soccer-man-nuevo-13389.jpg",
+      "original_url": "https://cataprom.com/images/productos/13389.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13389.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/speaker-bluetooth-soccer-man-nuevo-13389.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13389.jpg",
+      "sha256": "e707c90b01d93322c4d6fed223247bfc18aab7bc7d03964fd8ad5dcce7e02e4b",
+      "bytes": 50377,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13389 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
       "localized_at": "2026-12-11"
     },
     "speaker-bluetooth-soundbar-9796": {
@@ -928,6 +1232,22 @@
       "width": 800,
       "height": 800,
       "evidence": "slug idéntico; ID proveedor 2374 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría vasos-personalizados",
+      "localized_at": "2026-12-11"
+    },
+    "vaso-con-pitillo-produccion-nacional-2870": {
+      "local": "/images/products/vaso-con-pitillo-produccion-nacional-2870.jpg",
+      "original_url": "https://cataprom.com/images/productos/2870.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/2870.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/vaso-con-pitillo-produccion-nacional-2870.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/2870.jpg",
+      "sha256": "1a2cc253b5352befbf492709c4be7eeb4f7e5058fcf14dc45363149d69e6f01d",
+      "bytes": 36170,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 2870 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría vasos-personalizados",
       "localized_at": "2026-12-11"
     },
     "vaso-doble-pared-de-seguridad-450ml-prod-nacional-9618": {
