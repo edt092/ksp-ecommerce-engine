@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "description": "Imágenes de producto localizadas por scripts/image-localization.mjs. Procedencia y verificación; validado en prebuild.",
+  "items": {
+    "boligrafo-carson-3-1-10497": {
+      "local": "/images/products/boligrafo-carson-3-1-10497.jpg",
+      "original_url": "https://cataprom.com/images/productos/10497.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10497.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/boligrafo-carson-3-1-10497.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10497.jpg",
+      "sha256": "434dc5e16032162bd64a90ac4969380055d34507a3f855ff3d2e8baf3204987f",
+      "bytes": 31893,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10497 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    }
+  },
+  "review_overrides": {
+    "vaso-glitter-produccion-nacional-3277": {
+      "status": "MANUAL_REVIEW",
+      "decided_at": "2026-12-11",
+      "decided_by": "propietario (revisión de TAREA15-lote-propuesto-20.jpg)",
+      "reason": "La foto candidata (Promogimmicks, ID 3277) muestra vasos lisos de colores con sello PLA y no muestra de forma inequívoca el efecto glitter que indica el nombre. Coincidir en slug, ID, nombre y categoría no basta.",
+      "evidence_needed": "Ficha o foto del proveedor para Vaso Glitter 3277 (catálogo PDF, Firebase por REF o confirmación escrita) que muestre el acabado glitter, o confirmación de que la foto PLA corresponde a este producto."
+    }
+  }
+}

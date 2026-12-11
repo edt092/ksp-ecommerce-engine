@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useState } from 'react';
 import { displayName } from '@/lib/product-display';
+import ProductImageFallback, { reportImageError } from '@/components/ProductImageFallback';
 import { buildProductQuoteMessage, buildWhatsAppUrl, productReference, trackWhatsAppClick } from '@/lib/whatsapp';
 
 const EyeIcon = () => (
@@ -53,12 +54,10 @@ export default function ProductCard({ product, category, onQuickView = null }) {
               fill
               sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
               className="object-contain p-4 transition-transform duration-500 group-hover:scale-[1.04]"
-              onError={() => setImgError(true)}
+              onError={() => { reportImageError(product.slug, product.images[0]); setImgError(true); }}
             />
           ) : (
-            <div className="absolute inset-0 flex items-center justify-center">
-              <span className="text-5xl opacity-10">📦</span>
-            </div>
+            <ProductImageFallback name={name} slug={product.slug} failedSrc={imgError ? product.images?.[0] : ''} compact />
           )}
         </Link>
 

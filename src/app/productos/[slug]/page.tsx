@@ -6,6 +6,7 @@ import ProductImageGallery from '@/components/ProductImageGallery';
 import { displayName, cleanProductText, toCardProduct } from '@/lib/product-display';
 import { selectRelatedProducts } from '@/lib/related-products';
 import { leadTimeAnswer, minimumOrderAnswer, quoteChecklist, responseTimeLabel } from '@/lib/business-facts';
+import { socialImageForProduct } from '@/lib/product-images';
 
 import productsData from '../../../../data/products.json';
 import categoriesData from '../../../../data/categories.json';
@@ -22,7 +23,9 @@ export async function generateMetadata({ params }) {
 
   const name = displayName(product);
   const url = `${BASE_URL}/productos/${product.slug}/`;
-  const image = product.images?.length > 0 ? product.images[0] : null;
+  // Solo fotos alojadas en el sitio; una URL remota del proveedor no se publica
+  // como og:image/twitter:image (ver src/lib/product-images.ts).
+  const image = socialImageForProduct(product);
 
   // Productos retenidos (is_ai_optimized=false, 64 al 2026-10-09): ficha real
   // y distinta, pero sin contenido revisado. noindex,follow + canonical propia

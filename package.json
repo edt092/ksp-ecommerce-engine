@@ -4,7 +4,7 @@
   "description": "Tienda de productos promocionales con storytelling y conversiones por WhatsApp",
   "scripts": {
     "dev": "next dev --turbo",
-    "prebuild": "node scripts/validate-unique-slugs.js && node scripts/split-products-by-category.js",
+    "prebuild": "node scripts/validate-unique-slugs.js && node scripts/image-localization.mjs validate && node scripts/split-products-by-category.js",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
@@ -13,7 +13,10 @@
     "seo:links": "node scripts/find-broken-internal-links.mjs",
     "seo:indexability": "node scripts/audit-indexability.mjs",
     "seo:indexing": "node scripts/analyze-indexing-reasons.mjs",
-    "seo:test": "node scripts/run-seo-tests.mjs"
+    "seo:test": "node scripts/run-seo-tests.mjs",
+    "images:audit": "node scripts/image-localization.mjs audit",
+    "images:localize": "node scripts/image-localization.mjs localize",
+    "images:validate": "node scripts/image-localization.mjs validate"
   },
   "dependencies": {
     "lucide-react": "^0.553.0",

@@ -654,5 +654,90 @@ check('sin preload de /images/hero/9781.jpg (retirado, no se usa)', () => {
   assert(offenders.length === 0, `${offenders.length} página(s), ej: ${offenders[0] && relOf(offenders[0])}`);
 });
 
+console.log('\n[6] Imagen social de fichas (og:image / twitter:image) — src/lib/product-images.ts');
+
+// Solo se publica como imagen social una foto alojada en el sitio. Una URL remota
+// del proveedor (cataprom.com no resuelve) no debe aparecer en og:image ni en
+// twitter:image, ni sustituirse por el fallback "Imagen no disponible".
+const headOf = (html) => html.slice(0, html.indexOf('</head>'));
+const ogImagesOf = (html) => [...headOf(html).matchAll(/<meta property="og:image" content="([^"]+)"/g)].map((m) => m[1]);
+const twImagesOf = (html) => [...headOf(html).matchAll(/<meta name="twitter:image" content="([^"]+)"/g)].map((m) => m[1]);
+const productHtml = (slug) => {
+  const f = join(OUT, 'productos', slug, 'index.html');
+  assert(existsSync(f), `no existe out/productos/${slug}/index.html`);
+  return readHtml(f);
+};
+const isLocalImg = (src) => typeof src === 'string' && src.startsWith('/') && !src.startsWith('//');
+const firstRemote = products.find((p) => !isLocalImg(p.images?.[0]) && /cataprom\.com/.test(p.images?.[0] || '') && p.is_ai_optimized);
+const firstLocalLegacy = products.find((p) => p.slug === 'reloj-mondrian-cuadrado-produccion-nacional-5252');
+
+const localizationManifest = JSON.parse(readFileSync(join(ROOT, 'data', 'image-localization.json'), 'utf-8'));
+
+check('Carson 10497: og:image y twitter:image locales', () => {
+  // Obligatoria en cuanto el Carson figura en el manifest (images:validate garantiza
+  // que products.json lo renderiza); antes de localizarlo no hay nada que comprobar.
+  if (!localizationManifest.items?.['boligrafo-carson-3-1-10497']) return 'omitida: el Carson aún no está localizado';
+  const html = productHtml('boligrafo-carson-3-1-10497');
+  const expected = `${SITE}/images/products/boligrafo-carson-3-1-10497.jpg`;
+  assert(ogImagesOf(html).length === 1 && ogImagesOf(html)[0] === expected, `og:image = ${JSON.stringify(ogImagesOf(html))}`);
+  assert(twImagesOf(html).length === 1 && twImagesOf(html)[0] === expected, `twitter:image = ${JSON.stringify(twImagesOf(html))}`);
+  return expected;
+});
+
+check('ficha pendiente con imagen en cataprom: sin imagen social rota', () => {
+  // Que no quede ninguna imagen remota es el estado objetivo: éxito, no error.
+  if (!firstRemote) return 'omitida: no quedan imágenes remotas de cataprom';
+  const html = productHtml(firstRemote.slug);
+  const social = [...ogImagesOf(html), ...twImagesOf(html)];
+  assert(social.length === 0, `${firstRemote.slug} publica ${JSON.stringify(social)}`);
+  return firstRemote.slug;
+});
+
+check('fichas localizadas (manifest): og:image y twitter:image apuntan a la foto local', () => {
+  const bad = [];
+  for (const [slug, item] of Object.entries(localizationManifest.items || {})) {
+    const html = productHtml(slug);
+    const expected = `${SITE}${item.local}`;
+    if (ogImagesOf(html)[0] !== expected || twImagesOf(html)[0] !== expected) bad.push(slug);
+  }
+  assert(bad.length === 0, `${bad.length} ficha(s), ej: ${bad[0]}`);
+  return `${Object.keys(localizationManifest.items || {}).length} ficha(s)`;
+});
+
+check('ficha con imagen local previa: conserva su imagen social', () => {
+  assert(firstLocalLegacy, 'producto de referencia no encontrado');
+  const html = productHtml(firstLocalLegacy.slug);
+  const expected = `${SITE}${firstLocalLegacy.images[0]}`;
+  assert(ogImagesOf(html)[0] === expected && twImagesOf(html)[0] === expected, `og=${ogImagesOf(html)[0]} tw=${twImagesOf(html)[0]}`);
+  return expected;
+});
+
+check('ninguna ficha publica una URL remota como og:image/twitter:image; las locales la publican', () => {
+  const remoteLeaks = [], localMissing = [];
+  for (const p of products) {
+    const html = productHtml(p.slug);
+    const social = [...ogImagesOf(html), ...twImagesOf(html)];
+    if (social.some((u) => !u.startsWith(`${SITE}/`) || /cataprom\.com/.test(u))) remoteLeaks.push(p.slug);
+    if (isLocalImg(p.images?.[0]) && !(ogImagesOf(html)[0] === `${SITE}${p.images[0]}` && twImagesOf(html)[0] === `${SITE}${p.images[0]}`)) localMissing.push(p.slug);
+  }
+  assert(remoteLeaks.length === 0, `${remoteLeaks.length} ficha(s) con imagen social remota, ej: ${remoteLeaks[0]}`);
+  assert(localMissing.length === 0, `${localMissing.length} ficha(s) con foto local sin imagen social, ej: ${localMissing[0]}`);
+  return `${products.length} fichas`;
+});
+
+check('fichas: canonical propia y robots según is_ai_optimized (sin cambios)', () => {
+  const offenders = [];
+  for (const p of products) {
+    const html = productHtml(p.slug);
+    const canonical = canonicalOf(html);
+    const robots = robotsOf(html).join('|');
+    if (canonical !== `${SITE}/productos/${p.slug}/`) offenders.push(`${p.slug}: canonical ${canonical}`);
+    const expected = p.is_ai_optimized ? /^index, follow/ : /^noindex, follow/;
+    if (!expected.test(robots)) offenders.push(`${p.slug}: robots ${robots}`);
+  }
+  assert(offenders.length === 0, `${offenders.length} ficha(s), ej: ${offenders[0]}`);
+  return `${products.length} fichas`;
+});
+
 console.log(`\n${failures === 0 ? 'TODAS LAS PRUEBAS PASARON' : `${failures} PRUEBA(S) FALLARON`}\n`);
 process.exit(failures === 0 ? 0 : 1);

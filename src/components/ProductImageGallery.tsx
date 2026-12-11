@@ -3,9 +3,17 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { displayName } from '@/lib/product-display';
+import ProductImageFallback, { reportImageError } from '@/components/ProductImageFallback';
 
 export default function ProductImageGallery({ product, category }) {
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
+  // Rutas que fallaron al cargar: se sustituyen por el estado "Imagen no
+  // disponible" (sin volver a pedirlas, así que no hay bucle de onError).
+  const [failed, setFailed] = useState<Record<string, true>>({});
+  const markFailed = (src: string) => {
+    reportImageError(product.slug, src);
+    setFailed((prev) => (prev[src] ? prev : { ...prev, [src]: true }));
+  };
 
   return (
     <div className="animate-slide-up">
@@ -34,14 +42,19 @@ export default function ProductImageGallery({ product, category }) {
                 343 px a 375 de ancho y empujaba el CTA fuera de la primera
                 pantalla. Desde sm vuelve al formato cuadrado. */}
             <div className="w-full aspect-[4/3] sm:aspect-square rounded-2xl shadow-2xl overflow-hidden mb-4 relative bg-white sm:bg-gray-100 group">
-              <Image
-                src={product.images[selectedImageIndex]}
-                alt={selectedImageIndex === 0 ? displayName(product) : `${displayName(product)} — vista ${selectedImageIndex + 1}`}
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-contain sm:object-cover transition-transform duration-500 group-hover:scale-110"
-                priority
-              />
+              {failed[product.images[selectedImageIndex]] ? (
+                <ProductImageFallback name={displayName(product)} slug={product.slug} failedSrc={product.images[selectedImageIndex]} />
+              ) : (
+                <Image
+                  src={product.images[selectedImageIndex]}
+                  alt={selectedImageIndex === 0 ? displayName(product) : `${displayName(product)} — vista ${selectedImageIndex + 1}`}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-contain sm:object-cover transition-transform duration-500 group-hover:scale-110"
+                  priority
+                  onError={() => markFailed(product.images[selectedImageIndex])}
+                />
+              )}
 
               {/* Navegación con flechas si hay más de 1 imagen */}
               {product.images.length > 1 && (
@@ -91,13 +104,18 @@ export default function ProductImageGallery({ product, category }) {
                     }`}
                     aria-label={`Ver imagen ${i + 1}`}
                   >
-                    <Image
-                      src={image}
-                      alt=""
-                      fill
-                      sizes="100px"
-                      className="object-cover"
-                    />
+                    {failed[image] ? (
+                      <ProductImageFallback slug={product.slug} failedSrc={image} compact />
+                    ) : (
+                      <Image
+                        src={image}
+                        alt=""
+                        fill
+                        sizes="100px"
+                        className="object-cover"
+                        onError={() => markFailed(image)}
+                      />
+                    )}
                     {selectedImageIndex === i && (
                       <div className="absolute inset-0 bg-primary/20 flex items-center justify-center">
                         <svg className="w-8 h-8 text-white drop-shadow-lg" fill="currentColor" viewBox="0 0 20 20">
@@ -111,24 +129,11 @@ export default function ProductImageGallery({ product, category }) {
             )}
           </>
         ) : (
-          <>
-            {/* Fallback - Placeholder with gradient */}
-            <div className="w-full aspect-square rounded-2xl shadow-2xl overflow-hidden mb-4 bg-gradient-to-br from-primary/80 to-primary-light/60">
-              <div className="w-full h-full flex items-center justify-center text-white text-9xl opacity-40">
-                {category?.icon || '📦'}
-              </div>
-            </div>
-
-            {/* Thumbnail Gallery - Placeholder */}
-            <div className="flex gap-4">
-              {[1, 2, 3].map((i) => (
-                <div
-                  key={i}
-                  className="w-20 h-20 rounded-lg cursor-pointer hover:opacity-80 transition-opacity bg-gradient-to-br from-primary/60 to-primary-light/40"
-                ></div>
-              ))}
-            </div>
-          </>
+          // Sin imagen verificada: se muestra el estado real, sin miniaturas
+          // ficticias ni una foto inventada.
+          <div className="w-full aspect-[4/3] sm:aspect-square rounded-2xl shadow-2xl overflow-hidden mb-4 relative">
+            <ProductImageFallback name={displayName(product)} slug={product.slug} />
+          </div>
         )}
       </div>
     </div>
