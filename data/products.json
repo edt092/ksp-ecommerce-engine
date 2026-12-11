@@ -2383,7 +2383,7 @@
     "name": "Vaso Doble Pared de Seguridad 450ml -prod Nacional",
     "description": "Vaso Doble Pared de Seguridad 450ml -prod Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/9618.jpg"
+      "/images/products/vaso-doble-pared-de-seguridad-450ml-prod-nacional-9618.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9618.jpg",
     "seoTitle": "Vasos Doble Pared Personalizados 450ml para Empresas Ecuador",
@@ -5687,7 +5687,7 @@
     "name": "Nolton Stylus",
     "description": "Nolton Stylus con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/5756.jpg"
+      "/images/products/nolton-stylus-5756.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5756.jpg",
     "seoTitle": "Nolton Stylus Personalizado | Ecuador",
@@ -5847,7 +5847,7 @@
     "name": "Billy",
     "description": "Billy con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/7010.jpg"
+      "/images/products/billy-7010.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7010.jpg",
     "seoTitle": "Billy Personalizado | Ecuador",
@@ -6008,7 +6008,7 @@
     "name": "Balmax Stylus",
     "description": "Cotiza Balmax Stylus con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/7330.jpg"
+      "/images/products/balmax-stylus-7330.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7330.jpg",
     "seoTitle": "Balmax Stylus Personalizado | Ecuador",
@@ -6136,7 +6136,7 @@
     "name": "Set Jersey Antibacteriano",
     "description": "Set Jersey Antibacteriano personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/9681.jpg"
+      "/images/products/set-jersey-antibacteriano-9681.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9681.jpg",
     "seoTitle": "Set Jersey Antibacteriano Personalizado | Ecuador",
@@ -6204,7 +6204,7 @@
     "name": "Portaminas Jester Coffee",
     "description": "Cotiza Portaminas Jester Coffee con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/10021.jpg"
+      "/images/products/portaminas-jester-coffee-10021.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10021.jpg",
     "seoTitle": "Portaminas Jester Coffee Personalizado Ecuador",
@@ -8809,7 +8809,7 @@
     "name": "Juego Portavasos en Acero Inoxidable - Produccion Nacional",
     "description": "Juego Portavasos en Acero Inoxidable - Produccion Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/7406.jpg"
+      "/images/products/juego-portavasos-en-acero-inoxidable-produccion-nacional-7406.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7406.jpg",
     "seoTitle": "Portavasos Acero Inoxidable Personalizado | Ecuador",
@@ -9538,7 +9538,7 @@
       "Acabado profesional"
     ],
     "images": [
-      "https://cataprom.com/images/productos/9139.jpg"
+      "/images/products/set-de-queso-cajun-9139.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Set de Queso Cajun. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Set de Queso Cajun Personalizado | KS Ecuador",
@@ -9552,7 +9552,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "imagen_original_url": "https://cataprom.com/images/productos/9139.jpg"
   },
   {
     "id": "set-de-quesos-set-de-2-utensilios-para-queso-book-",
@@ -9883,7 +9884,7 @@
     "name": "Alcancia Cerdito - Produccion Nacional",
     "description": "Alcancia Cerdito - Produccion Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/5412.jpg"
+      "/images/products/alcancia-cerdito-produccion-nacional-5412.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5412.jpg",
     "seoTitle": "Alcancía Cerdito Personalizada | Regalos Corporativos Ecuador",
@@ -17450,7 +17451,7 @@
     "name": "Vaso Circular 320ml - Producción Nacional",
     "description": "Cotiza Vaso Circular 320ml - Producción Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/2374.jpg"
+      "/images/products/vaso-circular-320ml-produccion-nacional-2374.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2374.jpg",
     "seoTitle": "Vasos Personalizados 320ml Produccion Nacional Ecuador",
@@ -18004,7 +18005,7 @@
     "name": "Regla Flexy Pvc 30cm - Produccion Nacional",
     "description": "Regla Flexy Pvc 30cm - Produccion Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/6848.jpg"
+      "/images/products/regla-flexy-pvc-30cm-produccion-nacional-6848.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6848.jpg",
     "seoTitle": "Regla Flexy PVC 30cm Personalizada | Ecuador",
@@ -18104,7 +18105,7 @@
     "name": "Set de Bandas Elásticas - Oferta",
     "description": "Set de Bandas Elásticas - Oferta con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/6560.jpg"
+      "/images/products/set-de-bandas-elasticas-oferta-6560.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6560.jpg",
     "seoTitle": "Set Bandas Elásticas - Oferta | Promocionales Ecuador",
@@ -25444,7 +25445,7 @@
     "name": "Aplausometro Manos - Produccion Nacional",
     "description": "Cotiza Aplausometro Manos - Produccion Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/6034.jpg"
+      "/images/products/aplausometro-manos-produccion-nacional-6034.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6034.jpg",
     "seoTitle": "Aplausometro Manos Personalizado | Ecuador",
@@ -27568,7 +27569,7 @@
       "Diseño ergonómico y ligero, ideal para uso prolongado."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10019.jpg"
+      "/images/products/boligrafo-jester-coffee-10019.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Jester Coffee. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Jester Coffee Personalizado | Ecuador",
@@ -27583,7 +27584,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:11:12Z"
+    "last_ai_update": "2026-04-20T03:11:12Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10019.jpg"
   },
   {
     "id": "juegos-10484",
@@ -27663,7 +27665,7 @@
       "Mecanismo retráctil de pulsador para uso cómodo y duradero."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9946.jpg"
+      "/images/products/boligrafo-maze-9946.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Maze. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Maze Personalizado | Regalo Promocional Ecuador",
@@ -27678,7 +27680,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:11:30Z"
+    "last_ai_update": "2026-04-20T03:11:30Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9946.jpg"
   },
   {
     "id": "precio-bomba-8052",
@@ -28341,7 +28344,7 @@
       "Superficie apta para personalización con logo o mensaje empresarial."
     ],
     "images": [
-      "https://cataprom.com/images/productos/11022.jpg"
+      "/images/products/boligrafo-pebble-11022.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Pebble. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Pebble Personalizado | Ecuador",
@@ -28356,7 +28359,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:38:25Z"
+    "last_ai_update": "2026-04-20T03:38:25Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/11022.jpg"
   },
   {
     "id": "econature-10031",
@@ -28403,7 +28407,7 @@
       "Objeto práctico de uso diario para exposición constante de la marca."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10034.jpg"
+      "/images/products/boligrafo-rush-neon-10034.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Rush Neón. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Rush Neón Personalizado | Promocionales Ecuador",
@@ -28418,7 +28422,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:38:42Z"
+    "last_ai_update": "2026-04-20T03:38:42Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10034.jpg"
   },
   {
     "id": "precio-bomba-8910",
@@ -35871,7 +35876,7 @@
       "Fabricación nacional que asegura tiempos de entrega rápidos y logística eficiente."
     ],
     "images": [
-      "https://cataprom.com/images/productos/2547.jpg"
+      "/images/products/portatacos-frost-con-portatarjetas-produccion-nacional-2547.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Portatacos Frost Con Portatarjetas - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Portatacos Frost Con Portatarjetas Personalizado | Ecuador",
@@ -35886,7 +35891,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:13:31Z"
+    "last_ai_update": "2026-04-20T04:13:31Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/2547.jpg"
   },
   {
     "id": "medicos-7491",
@@ -42606,7 +42612,7 @@
       "Amplia superficie para personalización con logos o mensajes de marca."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13528.jpg"
+      "/images/products/cobija-manta-de-viaje-travel-produccion-nacional-13528.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cobija / Manta de Viaje Travel - Producción Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cobija / Manta de Viaje Travel Personalizada | Ecuador",
@@ -42621,7 +42627,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:44:10Z"
+    "last_ai_update": "2026-04-20T04:44:10Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13528.jpg"
   },
   {
     "id": "novedades-13529",
