@@ -17597,7 +17597,7 @@
     "name": "Vaso Triangular 250ml- Producción Nacional",
     "description": "Cotiza Vaso Triangular 250ml- Producción Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/3274.jpg"
+      "/images/products/vaso-triangular-250ml-produccion-nacional-3274.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/3274.jpg",
     "seoTitle": "Vaso Triangular Personalizado 250ml Produccion Ecuador",
@@ -40754,7 +40754,7 @@
       "Superficie para personalizar con el logo o mensaje de la empresa."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13285.jpg"
+      "/images/products/paraguas-easyroll-23-13285.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Paraguas Easyroll 23. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Paraguas Easyroll 23 Personalizado | Ecuador",
@@ -40769,7 +40769,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:35:47Z"
+    "last_ai_update": "2026-04-20T04:35:47Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13285.jpg"
   },
   {
     "id": "novedades-13233",
@@ -65086,7 +65087,7 @@
     "name": "Paraguas Trendy Poliéster 27",
     "description": "Paraguas Trendy Poliéster 27 con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/5693.jpg"
+      "/images/products/paraguas-trendy-poliester-27-5693.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5693.jpg",
     "seoTitle": "Paraguas Trendy Poliéster 27 Personalizado | Ecuador",
@@ -65289,7 +65290,7 @@
     "name": "Paraguas Trendy Poliester 27",
     "description": "Paraguas Trendy Poliester 27 personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/7764.jpg"
+      "/images/products/paraguas-trendy-poliester-27-7764.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7764.jpg",
     "seoTitle": "Paraguas Trendy Poliester 27 Personalizado Ecuador",
