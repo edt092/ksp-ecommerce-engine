@@ -226,6 +226,22 @@
       "evidence": "slug idéntico; ID proveedor 9154 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
       "localized_at": "2026-12-11"
     },
+    "bowl-plastico-con-base-produccion-nacional-8730": {
+      "local": "/images/products/bowl-plastico-con-base-produccion-nacional-8730.jpg",
+      "original_url": "https://cataprom.com/images/productos/8730.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/8730.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/bowl-plastico-con-base-produccion-nacional-8730.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/8730.jpg",
+      "sha256": "e9fc60fca649209bc0d2a261b5464a730c27830bf6be8e7d5076f6f77ef4950f",
+      "bytes": 52558,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 8730 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría hogar",
+      "localized_at": "2026-12-11"
+    },
     "bowl-plastico-produccion-nacional-7611": {
       "local": "/images/products/bowl-plastico-produccion-nacional-7611.jpg",
       "original_url": "https://cataprom.com/images/productos/7611.jpg",
@@ -434,6 +450,22 @@
       "evidence": "slug idéntico; ID proveedor 10460 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría automovil",
       "localized_at": "2026-12-11"
     },
+    "clip-portamensajes-house-oferta-4213": {
+      "local": "/images/products/clip-portamensajes-house-oferta-4213.jpg",
+      "original_url": "https://cataprom.com/images/productos/4213.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/4213.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/clip-portamensajes-house-oferta-4213.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/4213.jpg",
+      "sha256": "f510026ac0b9e370a48e4ce959fc8706d7de45276f398c25e4ed677698160c8f",
+      "bytes": 66035,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "evidence": "slug idéntico; ID proveedor 4213 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría master-line",
+      "localized_at": "2026-12-11"
+    },
     "cobija-manta-de-viaje-travel-produccion-nacional-13528": {
       "local": "/images/products/cobija-manta-de-viaje-travel-produccion-nacional-13528.jpg",
       "original_url": "https://cataprom.com/images/productos/13528.jpg",
@@ -562,6 +594,22 @@
       "evidence": "slug idéntico; ID proveedor 9468 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría antimicrobianos",
       "localized_at": "2026-12-11"
     },
+    "lampara-usb-snake-8117": {
+      "local": "/images/products/lampara-usb-snake-8117.jpg",
+      "original_url": "https://cataprom.com/images/productos/8117.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/8117.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/lampara-usb-snake-8117.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/8117.jpg",
+      "sha256": "b8cd9238db472d62d87532c05522675d17028e69573a2d2e1f278f3212fa3ae4",
+      "bytes": 56300,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 8117 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría iluminacion",
+      "localized_at": "2026-12-11"
+    },
     "libreta-milky-oferta-10108": {
       "local": "/images/products/libreta-milky-oferta-10108.jpg",
       "original_url": "https://cataprom.com/images/productos/10108.jpg",
@@ -610,6 +658,22 @@
       "evidence": "slug idéntico; ID proveedor 4808 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría bar-y-vino",
       "localized_at": "2026-12-11"
     },
+    "llavero-destapador-level-11114": {
+      "local": "/images/products/llavero-destapador-level-11114.jpg",
+      "original_url": "https://cataprom.com/images/productos/11114.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/11114.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/llavero-destapador-level-11114.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/11114.jpg",
+      "sha256": "ed20670e452ce95403230fbe3b2f6720e220ae71d4c82467bda6d6d7a99c6432",
+      "bytes": 44122,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 11114 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría herramientas",
+      "localized_at": "2026-12-11"
+    },
     "llavero-destapador-motorbike-13258": {
       "local": "/images/products/llavero-destapador-motorbike-13258.jpg",
       "original_url": "https://cataprom.com/images/productos/13258.jpg",
@@ -640,6 +704,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 6572 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría iluminacion",
+      "localized_at": "2026-12-11"
+    },
+    "llavero-metro-con-nivelador-jazzy-11113": {
+      "local": "/images/products/llavero-metro-con-nivelador-jazzy-11113.jpg",
+      "original_url": "https://cataprom.com/images/productos/11113.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/11113.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/llavero-metro-con-nivelador-jazzy-11113.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/11113.jpg",
+      "sha256": "818d3721ccef8dfaad79c29c986876550cdc859d5a9c7cfba78612368c9e20ca",
+      "bytes": 39319,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 11113 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría herramientas",
       "localized_at": "2026-12-11"
     },
     "llavero-pito-con-destapador-9132": {
@@ -706,6 +786,22 @@
       "evidence": "slug idéntico; ID proveedor 9930 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría maletines",
       "localized_at": "2026-12-11"
     },
+    "memoria-usb-hook-precio-neto-oferta-8927": {
+      "local": "/images/products/memoria-usb-hook-precio-neto-oferta-8927.jpg",
+      "original_url": "https://cataprom.com/images/productos/8927.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/8927.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/memoria-usb-hook-precio-neto-oferta-8927.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/8927.jpg",
+      "sha256": "1cb18b4d4641d470e2e5403e719f3f87b94318603175c023ac2e3cb045f4c21e",
+      "bytes": 40803,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 8927 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría memorias-usb",
+      "localized_at": "2026-12-11"
+    },
     "mini-libreta-darvi-11059": {
       "local": "/images/products/mini-libreta-darvi-11059.jpg",
       "original_url": "https://cataprom.com/images/productos/11059.jpg",
@@ -736,6 +832,54 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 13341 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría maletines",
+      "localized_at": "2026-12-11"
+    },
+    "morral-backpack-swiss-peak-buzz-13398": {
+      "local": "/images/products/morral-backpack-swiss-peak-buzz-13398.jpg",
+      "original_url": "https://cataprom.com/images/productos/13398.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13398.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/morral-backpack-swiss-peak-buzz-13398.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13398.jpg",
+      "sha256": "7d245c2d0c322c35897ee38ed983bd9e89314e5bb943a8b6b7e33359d5feb8d5",
+      "bytes": 45915,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13398 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría maletines",
+      "localized_at": "2026-12-11"
+    },
+    "mouse-pad-ergonomico-produccion-nacional-5542": {
+      "local": "/images/products/mouse-pad-ergonomico-produccion-nacional-5542.jpg",
+      "original_url": "https://cataprom.com/images/productos/5542.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/5542.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/mouse-pad-ergonomico-produccion-nacional-5542.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/5542.jpg",
+      "sha256": "389c29d7effd69e6786a1bb93ccbbead926161aa02969ff89f48abd36fc67ae1",
+      "bytes": 34759,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "evidence": "slug idéntico; ID proveedor 5542 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría medicos",
+      "localized_at": "2026-12-11"
+    },
+    "mug-metalico-vinga-eco-350-ml-13313": {
+      "local": "/images/products/mug-metalico-vinga-eco-350-ml-13313.jpg",
+      "original_url": "https://cataprom.com/images/productos/13313.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13313.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/mug-metalico-vinga-eco-350-ml-13313.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13313.jpg",
+      "sha256": "189f324aff9e7d9f448d3f13152e7294f5341e8b5fa0b23a384c524f671b0248",
+      "bytes": 43250,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13313 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría mugs",
       "localized_at": "2026-12-11"
     },
     "nolton-stylus-5756": {
@@ -802,6 +946,22 @@
       "evidence": "slug idéntico; ID proveedor 9954 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
       "localized_at": "2026-12-11"
     },
+    "porta-tarjetas-ml-307-6131": {
+      "local": "/images/products/porta-tarjetas-ml-307-6131.jpg",
+      "original_url": "https://cataprom.com/images/productos/6131.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/6131.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/porta-tarjetas-ml-307-6131.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/6131.jpg",
+      "sha256": "f20387c5247d485c82cfd70e582ab6ab22612b9e7d418a0abadae4f7f83baef7",
+      "bytes": 34252,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 6131 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
     "portacomidas-con-cubiertos-jakarta-produccion-nacional-9403": {
       "local": "/images/products/portacomidas-con-cubiertos-jakarta-produccion-nacional-9403.jpg",
       "original_url": "https://cataprom.com/images/productos/9403.jpg",
@@ -866,6 +1026,22 @@
       "evidence": "slug idéntico; ID proveedor 13369 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría hogar",
       "localized_at": "2026-12-11"
     },
+    "portalapices-cilindrico-nacional-3472": {
+      "local": "/images/products/portalapices-cilindrico-nacional-3472.jpg",
+      "original_url": "https://cataprom.com/images/productos/3472.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/3472.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/portalapices-cilindrico-nacional-3472.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/3472.jpg",
+      "sha256": "35dcdd0a412962387d7f9966e8e3ab80bb742593e530b3e8f1659abe8a07de71",
+      "bytes": 50766,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 3472 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría medicos",
+      "localized_at": "2026-12-11"
+    },
     "portaminas-jester-coffee-10021": {
       "local": "/images/products/portaminas-jester-coffee-10021.jpg",
       "original_url": "https://cataprom.com/images/productos/10021.jpg",
@@ -898,6 +1074,38 @@
       "evidence": "slug idéntico; ID proveedor 2547 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría medicos",
       "localized_at": "2026-12-11"
     },
+    "protector-en-silicona-para-cepillo-de-dientes-oferta-9529": {
+      "local": "/images/products/protector-en-silicona-para-cepillo-de-dientes-oferta-9529.jpg",
+      "original_url": "https://cataprom.com/images/productos/9529.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/9529.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/protector-en-silicona-para-cepillo-de-dientes-oferta-9529.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/9529.jpg",
+      "sha256": "666d2859f45307b2412baa06726cb8c127610ec3b7018cdd7a7b3588caf56502",
+      "bytes": 27337,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 9529 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría hogar",
+      "localized_at": "2026-12-11"
+    },
+    "protector-solar-para-carro-1442": {
+      "local": "/images/products/protector-solar-para-carro-1442.jpg",
+      "original_url": "https://cataprom.com/images/productos/1442.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/1442.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/protector-solar-para-carro-1442.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/1442.jpg",
+      "sha256": "3a640ea57eda74c3c04cee551a006ad195111e7f5ae00d1dc21cd6c94476d7e3",
+      "bytes": 28623,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "evidence": "slug idéntico; ID proveedor 1442 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría automovil",
+      "localized_at": "2026-12-11"
+    },
     "regla-flexy-pvc-30cm-produccion-nacional-6848": {
       "local": "/images/products/regla-flexy-pvc-30cm-produccion-nacional-6848.jpg",
       "original_url": "https://cataprom.com/images/productos/6848.jpg",
@@ -914,6 +1122,38 @@
       "evidence": "slug idéntico; ID proveedor 6848 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría infantil",
       "localized_at": "2026-12-11"
     },
+    "regla-pop-it-11027": {
+      "local": "/images/products/regla-pop-it-11027.jpg",
+      "original_url": "https://cataprom.com/images/productos/11027.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/11027.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/regla-pop-it-11027.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/11027.jpg",
+      "sha256": "0c35fee41c78f85b9c6c858a660f139a3ade3281cdab1264e37d41093c8d3923",
+      "bytes": 45549,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 11027 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
+    "set-bbq-novak-10065": {
+      "local": "/images/products/set-bbq-novak-10065.jpg",
+      "original_url": "https://cataprom.com/images/productos/10065.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10065.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/set-bbq-novak-10065.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10065.jpg",
+      "sha256": "98929cd7add7dbb993493efd39230b0ea5c40b73ffd8afaf9da64d9e14fb48e1",
+      "bytes": 59851,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10065 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
     "set-de-bandas-elasticas-oferta-6560": {
       "local": "/images/products/set-de-bandas-elasticas-oferta-6560.jpg",
       "original_url": "https://cataprom.com/images/productos/6560.jpg",
@@ -928,6 +1168,38 @@
       "width": 800,
       "height": 800,
       "evidence": "slug idéntico; ID proveedor 6560 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría infantil",
+      "localized_at": "2026-12-11"
+    },
+    "set-de-destornilladores-paddle-10965": {
+      "local": "/images/products/set-de-destornilladores-paddle-10965.jpg",
+      "original_url": "https://cataprom.com/images/productos/10965.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10965.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/set-de-destornilladores-paddle-10965.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10965.jpg",
+      "sha256": "128603ecbe3853350660d7463f1cf562f474aa13eb6d360a04a441d6e6d7ce52",
+      "bytes": 37556,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10965 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
+    "set-de-fondue-petra-10990": {
+      "local": "/images/products/set-de-fondue-petra-10990.jpg",
+      "original_url": "https://cataprom.com/images/productos/10990.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10990.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/set-de-fondue-petra-10990.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10990.jpg",
+      "sha256": "58e1a910afe6f4ccdb437c4d1b36280c4f6e48f8b56ea0f4199f744eb0494605",
+      "bytes": 41864,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10990 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría hogar",
       "localized_at": "2026-12-11"
     },
     "set-de-herramientas-para-bicicleta-gearx-oferta-10055": {
@@ -1010,6 +1282,22 @@
       "evidence": "slug idéntico; ID proveedor 9681 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
       "localized_at": "2026-12-11"
     },
+    "set-romain-urban-business-10992": {
+      "local": "/images/products/set-romain-urban-business-10992.jpg",
+      "original_url": "https://cataprom.com/images/productos/10992.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/10992.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/set-romain-urban-business-10992.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/10992.jpg",
+      "sha256": "d6ff3fc7991edb7b3ec5ecbe83a6a3d2702d67bdcb2ec3f5c21bd739fc9d68f0",
+      "bytes": 40379,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 10992 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría oficina",
+      "localized_at": "2026-12-11"
+    },
     "soporte-en-silicona-para-cucharas-de-cocina-10528": {
       "local": "/images/products/soporte-en-silicona-para-cucharas-de-cocina-10528.jpg",
       "original_url": "https://cataprom.com/images/productos/10528.jpg",
@@ -1040,6 +1328,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 9636 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría precio-bomba",
+      "localized_at": "2026-12-11"
+    },
+    "soporte-para-celular-magmount-eco-13397": {
+      "local": "/images/products/soporte-para-celular-magmount-eco-13397.jpg",
+      "original_url": "https://cataprom.com/images/productos/13397.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/13397.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/soporte-para-celular-magmount-eco-13397.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/13397.jpg",
+      "sha256": "679606966638571556384ce25c2c58b64361c8961af2b4e2c1b454118befbf4f",
+      "bytes": 51844,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 13397 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría tecnologia",
       "localized_at": "2026-12-11"
     },
     "speaker-bluetooth-bambino-3-1-13470": {
@@ -1216,6 +1520,22 @@
       "width": 1000,
       "height": 1000,
       "evidence": "slug idéntico; ID proveedor 10686 coincide en URL, slug y origen del candidato; nombre normalizado idéntico; categoría maletines",
+      "localized_at": "2026-12-11"
+    },
+    "sticky-set-flag-oferta-8475": {
+      "local": "/images/products/sticky-set-flag-oferta-8475.jpg",
+      "original_url": "https://cataprom.com/images/productos/8475.jpg",
+      "replaced_url": "https://cataprom.com/images/productos/8475.jpg",
+      "status": "EXACT_MATCH",
+      "source": "promogimmicks-fullstack-commerce:/img/productos/sticky-set-flag-oferta-8475.jpg",
+      "source_original_url": "https://catalogospromocionales.com/images/productos/8475.jpg",
+      "sha256": "cefd00ae272bbd5e7db2efefe446c83d212746fc6064fa4f4766a62a2c35ebb8",
+      "bytes": 46599,
+      "format": "jpeg",
+      "content_type": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "evidence": "slug idéntico; ID proveedor 8475 coincide en URL, slug y origen del candidato; nombre idéntico salvo sufijo promocional final (Oferta/Nuevo/Precio Bomba); categoría medicos",
       "localized_at": "2026-12-11"
     },
     "vaso-circular-320ml-produccion-nacional-2374": {
