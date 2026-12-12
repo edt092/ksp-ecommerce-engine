@@ -15,7 +15,7 @@
  *   - categoryId: slug de categoría → id interno usando data/categories.json;
  *     cualquier mapeo no inequívoco se rechaza. Sin excepciones por producto.
  *   - Modo por defecto: dry-run (simulación fuera del árbol real). apply exige
- *     lote APPROVED_FOR_APPLY, revisión visual CLEAN de cada imagen, árbol
+ *     lote APPROVED_FOR_LOCAL_APPLY o APPROVED_FOR_APPLY, revisión visual CLEAN de cada imagen, árbol
  *     limpio y confirmación explícita.
  *
  * Uso:
@@ -38,7 +38,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-export const TOOL_VERSION = '1.0.0';
+export const TOOL_VERSION = '1.1.0';
 export const SCHEMA_VERSION = 1;
 export const MAX_BATCH = 20;
 export const MIN_SIDE = 800;
@@ -46,7 +46,10 @@ export const TX_DIR = '.catalog-additions-tx';
 export const PRODUCTS = 'data/products.json';
 export const CATEGORIES = 'data/categories.json';
 export const IMAGE_RE = /^\/images\/products\/[a-z0-9][a-z0-9-]*\.webp$/;
-export const LOT_STATUSES = Object.freeze(['APPROVED_FOR_DRY_RUN', 'APPROVED_FOR_APPLY']);
+export const LOT_STATUSES = Object.freeze(['APPROVED_FOR_DRY_RUN', 'APPROVED_FOR_LOCAL_APPLY', 'APPROVED_FOR_APPLY']);
+// Estados que permiten apply. APPROVED_FOR_LOCAL_APPLY: apply local autorizado, sin push de productos ni PR
+// (la herramienta nunca hace push; la distinción queda registrada en el lote y en la salida).
+export const APPLY_STATUSES = Object.freeze(['APPROVED_FOR_LOCAL_APPLY', 'APPROVED_FOR_APPLY']);
 export const REVIEW_STATUSES = Object.freeze(['PENDING_VISUAL_REVIEW', 'CLEAN', 'REJECTED']);
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_REPO = path.resolve(SCRIPT_DIR, '..');
@@ -434,7 +437,7 @@ export async function runApply(opts) {
   const ctx = loadContext(opts);
   const { approved, repo } = ctx;
   if (opts.confirm !== approved.lot) ctx.errors.push({ code: 'CONFIRMATION_REQUIRED', msg: `apply exige --confirm ${approved.lot}` });
-  if (approved.status !== 'APPROVED_FOR_APPLY') ctx.errors.push({ code: 'LOT_NOT_APPROVED_FOR_APPLY', msg: `status ${approved.status}` });
+  if (!APPLY_STATUSES.includes(approved.status)) ctx.errors.push({ code: 'LOT_NOT_APPROVED_FOR_APPLY', msg: `status ${approved.status}` });
   for (const it of approved.items) if (it.imageReview.status !== 'CLEAN') ctx.errors.push({ code: 'IMAGE_REVIEW_REQUIRED', item: it.candidateId, msg: `imageReview ${it.imageReview.status}` });
   const head = revParse(repo, 'HEAD');
   if (!head || !isAncestor(repo, approved.auditedMain, head)) ctx.errors.push({ code: 'MAIN_MISMATCH', msg: 'HEAD no desciende de auditedMain' });

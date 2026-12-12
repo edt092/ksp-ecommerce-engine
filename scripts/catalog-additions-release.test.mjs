@@ -309,4 +309,11 @@ test('products.json reordenado en el destino bloquea (TARGET_DIVERGED)', async (
   fs.writeFileSync(f, json([...EXISTING].reverse()));
   assert.ok(codes(await runAudit({ repo: fx.dir, approved: approve(fx, ['producto-1-zz-1']) })).includes('TARGET_DIVERGED'));
 });
+test('APPROVED_FOR_LOCAL_APPLY permite apply local; estado desconocido se rechaza', async () => {
+  const fx = await fixture([{ product: cand(1), image: IMG1000 }]);
+  const r = await runApply({ repo: fx.dir, approved: approve(fx, ['producto-1-zz-1'], { status: 'APPROVED_FOR_LOCAL_APPLY' }), confirm: 'test-lot' });
+  assert.equal(r.applied, true, JSON.stringify(r.errors));
+  assert.equal(r.status, 'APPROVED_FOR_LOCAL_APPLY');
+  await assert.rejects(runAudit({ repo: BASE.dir, approved: approve(BASE, ['producto-1-zz-1'], { status: 'SUPERSEDED_OR_ANY' }) }), (e) => e.code === 'APPROVED_INVALID');
+});
 test('ReleaseError conserva el código', () => { const e = new ReleaseError('X', 'y'); assert.equal(e.code, 'X'); });

@@ -9,7 +9,7 @@ Sirve para incorporar a `main` altas de producto ya revisadas, **por lotes de 20
 Cada lote es un archivo `scripts/catalog-additions/releases/<lote>.json` con:
 
 **Campos del lote**
-- `status`: `APPROVED_FOR_DRY_RUN` o `APPROVED_FOR_APPLY`.
+- `status`: `APPROVED_FOR_DRY_RUN`, `APPROVED_FOR_LOCAL_APPLY` (apply local autorizado; sin push de productos ni PR) o `APPROVED_FOR_APPLY`.
 - `auditedMain`: SHA de `main` contra el que se auditó el lote.
 - `sourceDataCommit`, `verifyCommit`, `imageCommit`: los commits de origen de datos, de verificación y de imágenes.
 - `noAutomaticSubstitution: true`.
@@ -29,7 +29,7 @@ Si un producto falla, el lote se detiene. **Nunca** se sustituye por otro candid
 |---|---|---|
 | `audit` | nada | — |
 | `dry-run` (por defecto) | solo fuera del repo: `--out <dir>` y, opcionalmente, `--tree <copia exportada>` | — |
-| `apply` | `data/products.json` (append al final), los WebP del lote y el diario `.catalog-additions-tx/<lote>.json` | `APPROVED_FOR_APPLY`, todas las imágenes `CLEAN`, `--confirm <lote>`, árbol limpio, `HEAD` descendiente de `auditedMain` |
+| `apply` | `data/products.json` (append al final), los WebP del lote y el diario `.catalog-additions-tx/<lote>.json` | `APPROVED_FOR_LOCAL_APPLY` o `APPROVED_FOR_APPLY`, todas las imágenes `CLEAN`, `--confirm <lote>`, árbol limpio, `HEAD` descendiente de `auditedMain` |
 | `verify` | nada | — |
 | `rollback` | restaura `products.json` byte a byte y borra los WebP del lote | `--confirm <lote>`; el hash del archivo y los blobs deben seguir iguales a los del diario |
 
@@ -55,3 +55,7 @@ pnpm run catalog:additions -- dry-run --approved scripts/catalog-additions/relea
 ```
 
 Los commits se separan así: primero la herramienta; después, en cada lote, las imágenes y por último los datos. Las correcciones editoriales van siempre en un commit aparte.
+
+## Versiones de un lote
+
+Un lote aprobado no se reescribe. Si cambia la selección, se crea `<lote>-v2.json` con `supersedes` y `excludedFromV1` (motivo por producto); el archivo anterior se conserva como histórico. Nunca hay sustitución automática de los excluidos.
