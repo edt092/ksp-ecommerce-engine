@@ -12,17 +12,35 @@
   },
   "pushAuthorized": true,
   "prAuthorized": true,
-  "mergeAuthorized": false,
+  "mergeAuthorized": true,
   "authorization": {
-    "stage": "APPROVED_FOR_DRAFT_PR",
+    "stage": "APPROVED_FOR_MERGE",
     "approvedBy": "Dagon",
     "authorizedAt": "2026-12-12",
-    "scope": "Push de la rama release/kronosolo-altas-l1a y PR Draft contra main únicamente (TAREA46).",
+    "scope": "Marcar el PR #3 como Ready y hacer merge (merge commit) de release/kronosolo-altas-l1a en main, después de validar el nuevo Deploy Preview del HEAD con este commit (TAREA47).",
+    "note": "El propietario aprobó la revisión del Deploy Preview #3 (6b1daa2c42d0e184c07d4720, commit b6efdee) y autorizó marcar Ready y hacer merge tras validar el nuevo preview. Sin squash, rebase ni force push; la rama remota se conserva hasta aprobar la auditoría de producción.",
+    "knownExternalDebt": "Los 29 recursos externos de cataprom.com/images/productos/<n>.jpg que responden 502 (76 solicitudes observadas en el preview) son de productos existentes, fallan también en producción y son deuda preexistente fuera de este lote; se tratarán en un lote independiente de recuperación de imágenes.",
     "notAuthorized": [
-      "marcar el PR Ready",
-      "merge",
-      "despliegue a producción",
-      "modificar main"
+      "squash o rebase merge",
+      "force push",
+      "eliminar la rama remota antes de aprobar la auditoría de producción",
+      "modificar los 29 recursos externos de cataprom en este lote",
+      "avanzar L1B"
+    ],
+    "history": [
+      {
+        "stage": "APPROVED_FOR_DRAFT_PR",
+        "approvedBy": "Dagon",
+        "authorizedAt": "2026-12-12",
+        "scope": "Push de la rama release/kronosolo-altas-l1a y PR Draft contra main únicamente (TAREA46).",
+        "notAuthorized": [
+          "marcar el PR Ready",
+          "merge",
+          "despliegue a producción",
+          "modificar main"
+        ],
+        "statusNote": "El campo status se mantiene en APPROVED_FOR_LOCAL_APPLY porque catalog-additions-release.mjs 1.1.0 solo admite APPROVED_FOR_DRY_RUN, APPROVED_FOR_LOCAL_APPLY y APPROVED_FOR_APPLY; cambiarlo invalidaría el archivo (APPROVED_INVALID). La autorización vigente es la de este bloque."
+      }
     ],
     "statusNote": "El campo status se mantiene en APPROVED_FOR_LOCAL_APPLY porque catalog-additions-release.mjs 1.1.0 solo admite APPROVED_FOR_DRY_RUN, APPROVED_FOR_LOCAL_APPLY y APPROVED_FOR_APPLY; cambiarlo invalidaría el archivo (APPROVED_INVALID). La autorización vigente es la de este bloque."
   },
