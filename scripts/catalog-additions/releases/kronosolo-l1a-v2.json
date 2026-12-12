@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "lot": "kronosolo-l1a-v2",
+  "site": "kronosolo",
+  "status": "APPROVED_FOR_LOCAL_APPLY",
+  "approvedBy": "Dagon (propietario) — TAREA45: 15 productos aprobados para apply local; push de productos y PR NO autorizados",
+  "supersedes": {
+    "lot": "kronosolo-l1a",
+    "file": "scripts/catalog-additions/releases/kronosolo-l1a.json",
+    "sha256": "0d8fc48d433a4a7357d720efe020747fa390cb9852ea44f34676e55957a94308",
+    "note": "El archivo V1 (20) se conserva sin modificar como histórico."
+  },
+  "pushAuthorized": true,
+  "prAuthorized": true,
+  "mergeAuthorized": true,
+  "authorization": {
+    "stage": "APPROVED_FOR_MERGE",
+    "approvedBy": "Dagon",
+    "authorizedAt": "2026-12-12",
+    "scope": "Marcar el PR #3 como Ready y hacer merge (merge commit) de release/kronosolo-altas-l1a en main, después de validar el nuevo Deploy Preview del HEAD con este commit (TAREA47).",
+    "note": "El propietario aprobó la revisión del Deploy Preview #3 (6b1daa2c42d0e184c07d4720, commit b6efdee) y autorizó marcar Ready y hacer merge tras validar el nuevo preview. Sin squash, rebase ni force push; la rama remota se conserva hasta aprobar la auditoría de producción.",
+    "knownExternalDebt": "Los 29 recursos externos de cataprom.com/images/productos/<n>.jpg que responden 502 (76 solicitudes observadas en el preview) son de productos existentes, fallan también en producción y son deuda preexistente fuera de este lote; se tratarán en un lote independiente de recuperación de imágenes.",
+    "notAuthorized": [
+      "squash o rebase merge",
+      "force push",
+      "eliminar la rama remota antes de aprobar la auditoría de producción",
+      "modificar los 29 recursos externos de cataprom en este lote",
+      "avanzar L1B"
+    ],
+    "history": [
+      {
+        "stage": "APPROVED_FOR_DRAFT_PR",
+        "approvedBy": "Dagon",
+        "authorizedAt": "2026-12-12",
+        "scope": "Push de la rama release/kronosolo-altas-l1a y PR Draft contra main únicamente (TAREA46).",
+        "notAuthorized": [
+          "marcar el PR Ready",
+          "merge",
+          "despliegue a producción",
+          "modificar main"
+        ],
+        "statusNote": "El campo status se mantiene en APPROVED_FOR_LOCAL_APPLY porque catalog-additions-release.mjs 1.1.0 solo admite APPROVED_FOR_DRY_RUN, APPROVED_FOR_LOCAL_APPLY y APPROVED_FOR_APPLY; cambiarlo invalidaría el archivo (APPROVED_INVALID). La autorización vigente es la de este bloque."
+      }
+    ],
+    "statusNote": "El campo status se mantiene en APPROVED_FOR_LOCAL_APPLY porque catalog-additions-release.mjs 1.1.0 solo admite APPROVED_FOR_DRY_RUN, APPROVED_FOR_LOCAL_APPLY y APPROVED_FOR_APPLY; cambiarlo invalidaría el archivo (APPROVED_INVALID). La autorización vigente es la de este bloque."
+  },
+  "approvedAt": "2026-12-12",
+  "cutoffDate": "2026-12-12",
+  "auditedMain": "9564c308dbb9b2e515f137e7e4a1b62980e5e17b",
+  "sourceDataCommit": "ce2fdafacae167b97f301e629aee4a9f14cdad28",
+  "verifyCommit": "ba47cc449b2ca3b3ecfc01359f1747e5e751277b",
+  "imageCommit": "d1c0260b5c10e3a718808b2c70af560352eb95a7",
+  "noAutomaticSubstitution": true,
+  "excludedFromV1": [
+    {
+      "candidateId": "portatarjetas-ml-307",
+      "referencia": "ML-307",
+      "v1Position": 1,
+      "reason": "Tarjeta con marca y datos personales de terceros en la imagen; color blanco no confirmado."
+    },
+    {
+      "candidateId": "medidor-de-presion-atmo-he-333",
+      "referencia": "HE-333",
+      "v1Position": 2,
+      "reason": "Contradicción entre \"plástico\" (ficha) y apariencia metálica; llavero/cadena no documentados."
+    },
+    {
+      "candidateId": "toalla-para-golf-mickelson-cp-327",
+      "referencia": "CP-327",
+      "v1Position": 4,
+      "reason": "Logotipo deportivo de terceros en la imagen y riesgo del nombre \"Mickelson\"."
+    },
+    {
+      "candidateId": "soporte-para-moviles-enzo-ml-430",
+      "referencia": "ML-430",
+      "v1Position": 17,
+      "reason": "Funcionalidad descrita incorrectamente (soporte de reposacabezas), personajes de terceros en la imagen y categoría dudosa."
+    },
+    {
+      "candidateId": "botilito-metalico-bike-750-ml-mu-499",
+      "referencia": "MU-499",
+      "v1Position": 20,
+      "reason": "Keyword incorrecta \"termo\" y rótulo parcial de marca de bicicleta en la imagen."
+    }
+  ],
+  "notes": [
+    "Versión 2 del lote L1A: 15 de los 20 productos de V1, en su orden relativo original. Los 5 excluidos NO se sustituyen.",
+    "Orden posicional exacto: si un producto falla, el lote se detiene; no se sustituye por el siguiente candidato.",
+    "categoryId.before/after es constancia documental; la herramienta recalcula el mapeo con data/categories.json y rechaza discrepancias.",
+    "imageReview CLEAN registrado por decisión del propietario (TAREA45) tras la hoja de contacto de TAREA44.",
+    "APPROVED_FOR_LOCAL_APPLY: apply y commits locales autorizados; push de los commits del lote y PR NO autorizados.",
+    "Las correcciones editoriales aprobadas (TAREA45) se aplican en un commit posterior; verify contra productSha256 reportará esas diferencias como esperadas."
+  ],
+  "items": [
+    {
+      "position": 1,
+      "candidateId": "cepillo-de-bambu-hair-cp-320",
+      "referencia": "CP-320",
+      "slug": "cepillo-de-bambu-hair-cp-320",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "2baea096600a371449db9990bf73cc8f2081538cde800b972a850d2e1ab21afa",
+      "image": {
+        "path": "/images/products/cp-cp-320.webp",
+        "blob": "8484e928c62ab8fe4002a7452485bb857e8862f0"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 2,
+      "candidateId": "cepillo-en-silicona-soft-cp-331",
+      "referencia": "CP-331",
+      "slug": "cepillo-en-silicona-soft-cp-331",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "419993374ae0185fc512080f753e721a0b06aaee2788a3b0285851ed49bdfd88",
+      "image": {
+        "path": "/images/products/cp-cp-331.webp",
+        "blob": "bdace0af2eface47e256afaae627f3056e00ca2b"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 3,
+      "candidateId": "medidor-de-presion-twist-he-337",
+      "referencia": "HE-337",
+      "slug": "medidor-de-presion-twist-he-337",
+      "categoryId": {
+        "before": "automovil",
+        "after": "automovil"
+      },
+      "productSha256": "1c6ad0ef6b95f87935cdc60ff07cf0ad1eef6f0964684293f52eb57a682ddda7",
+      "image": {
+        "path": "/images/products/cp-he-337.webp",
+        "blob": "a211317a2069f5571db09821baa660e21fd07be4"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 4,
+      "candidateId": "set-de-portavasos-en-silicona-ho-418",
+      "referencia": "HO-418",
+      "slug": "set-de-portavasos-en-silicona-ho-418",
+      "categoryId": {
+        "before": "bar-y-vino",
+        "after": "bar-y-vino"
+      },
+      "productSha256": "55f6422245662df1194553564d6eda3c2f89abf828a3dc5ba54062fab8f42286",
+      "image": {
+        "path": "/images/products/cp-ho-418.webp",
+        "blob": "366e07a4f18f8a5b449d6b2f08b5504e1bbbc838"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 5,
+      "candidateId": "mini-luz-para-mascotas-il-166",
+      "referencia": "IL-166",
+      "slug": "mini-luz-para-mascotas-il-166",
+      "categoryId": {
+        "before": "iluminacion",
+        "after": "iluminacion"
+      },
+      "productSha256": "bf46d29564194cf3e75dcff4186413606081cdf4388508c8169e162a84ed4592",
+      "image": {
+        "path": "/images/products/cp-il-166.webp",
+        "blob": "cae01659965df1f7996f48317f8e462b9a3471e2"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 6,
+      "candidateId": "mini-cepillo-en-silicona-tropic-cp-332",
+      "referencia": "CP-332",
+      "slug": "mini-cepillo-en-silicona-tropic-cp-332",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "41241701bd273c332c8301c4d84ef4dbe96328a4c9cbdb3d18f64d67b9ee28c5",
+      "image": {
+        "path": "/images/products/cp-cp-332.webp",
+        "blob": "34d2009c1e921c707c70dd93f77c7c3271481cf0"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 7,
+      "candidateId": "linterna-multifuncion-belk-il-164",
+      "referencia": "IL-164",
+      "slug": "linterna-multifuncion-belk-il-164",
+      "categoryId": {
+        "before": "iluminacion",
+        "after": "iluminacion"
+      },
+      "productSha256": "889634688bb9697f84a420d191dce304e821b08cc806bb4d8d30cb9f28a030a5",
+      "image": {
+        "path": "/images/products/cp-il-164.webp",
+        "blob": "6e3bb989a1ab1e774ff10c760ea884fa08d0c201"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 8,
+      "candidateId": "pato-antiestres-va-1238",
+      "referencia": "VA-1238",
+      "slug": "pato-antiestres-va-1238",
+      "categoryId": {
+        "before": "antiestres",
+        "after": "antiestres"
+      },
+      "productSha256": "aee9732b43db2c678f633fd96afe40f952840c4f8a96e650e6da873f3a15870e",
+      "image": {
+        "path": "/images/products/cp-va-1238.webp",
+        "blob": "35711b2556387a4b56c47fe2d5f1e02ddb519c02"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 9,
+      "candidateId": "set-identificador-de-copas-12-colores-ho-419",
+      "referencia": "HO-419",
+      "slug": "set-identificador-de-copas-12-colores-ho-419",
+      "categoryId": {
+        "before": "bar-y-vino",
+        "after": "bar-y-vino"
+      },
+      "productSha256": "b0bdaf59326a0c5e4033de60c6d2773c3b94a1616258d3918fdd94fa2b3f21b0",
+      "image": {
+        "path": "/images/products/cp-ho-419.webp",
+        "blob": "c0cce4cb4bfafa7fa51a439f88bf78b2465a3df5"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 10,
+      "candidateId": "set-de-destornilladores-multy-de-14-piezas-he-332",
+      "referencia": "HE-332",
+      "slug": "set-de-destornilladores-multy-de-14-piezas-he-332",
+      "categoryId": {
+        "before": "herramientas",
+        "after": "herramientas"
+      },
+      "productSha256": "15563999a34dc4d5fafa9d3442b776afeac419a495ff5c637f886dd743680fc5",
+      "image": {
+        "path": "/images/products/cp-he-332.webp",
+        "blob": "ef0e15ad0d3a590b6d99ca234e83c8f308e06ee8"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 11,
+      "candidateId": "cepillo-para-mascotas-ii-va-1221-1",
+      "referencia": "VA-1221-1",
+      "slug": "cepillo-para-mascotas-ii-va-1221-1",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "1f8cb8b54cb25576de3a7d70c5ee667c997a251994995b641768c39f49d59130",
+      "image": {
+        "path": "/images/products/cp-va-1221-1.webp",
+        "blob": "140ff1d7bef6328495f6262f294ba0f82693693c"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 12,
+      "candidateId": "bola-antiestres-pop-eye-va-1261",
+      "referencia": "VA-1261",
+      "slug": "bola-antiestres-pop-eye-va-1261",
+      "categoryId": {
+        "before": "antiestres",
+        "after": "antiestres"
+      },
+      "productSha256": "3c8bc5f486d2f92129a7f28beea9f7ade769411162edd7302d2ee11deb3f6007",
+      "image": {
+        "path": "/images/products/cp-va-1261.webp",
+        "blob": "7b6fb6b8d0f049102ec9fb95e655cf9295a358b4"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 13,
+      "candidateId": "llavero-en-trigo-light-ll-129",
+      "referencia": "LL-129",
+      "slug": "llavero-en-trigo-light-ll-129",
+      "categoryId": {
+        "before": "llaveros-personalizados",
+        "after": "llaveros"
+      },
+      "productSha256": "188c063d00cc2c4945f13dd62f5e85db365b12f616907f63f64d1d098ec8835a",
+      "image": {
+        "path": "/images/products/cp-ll-129.webp",
+        "blob": "ad65bc5aa9574265df91232b95d8e6e9d635f749"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 14,
+      "candidateId": "llavero-ml-432",
+      "referencia": "ML-432",
+      "slug": "llavero-ml-432",
+      "categoryId": {
+        "before": "master-line",
+        "after": "master-line"
+      },
+      "productSha256": "693ca968afcfc9df03ed658c0fdce7c45b2c2782cef9ec47bb977d1dc05e1b4b",
+      "image": {
+        "path": "/images/products/cp-ml-432.webp",
+        "blob": "911e727cdf6ccadf850cf8fdc88f441663876a33"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    },
+    {
+      "position": 15,
+      "candidateId": "set-de-queso-cheese-ho-413",
+      "referencia": "HO-413",
+      "slug": "set-de-queso-cheese-ho-413",
+      "categoryId": {
+        "before": "hogar",
+        "after": "hogar"
+      },
+      "productSha256": "e647f07f3bd43d4a67bac7aeedc44d012687afaa9b1e7ddc5c5729a9c63042c4",
+      "image": {
+        "path": "/images/products/cp-ho-413.webp",
+        "blob": "71e2fdc15c1b388feb478e3acf055d5459cc0d12"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Dagon (propietario)",
+        "reviewedAt": "2026-12-12",
+        "evidence": "TAREA44-lote-l1a-propuesto.jpg; decisión TAREA45",
+        "reason": "sin sello comercial ni contenido de terceros"
+      }
+    }
+  ]
+}

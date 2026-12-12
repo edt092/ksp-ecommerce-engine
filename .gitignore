@@ -86,3 +86,4 @@ scripts/*.py
 # Caché incremental de TypeScript
 *.tsbuildinfo
 /.cplus-tx/
+/.catalog-additions-tx/

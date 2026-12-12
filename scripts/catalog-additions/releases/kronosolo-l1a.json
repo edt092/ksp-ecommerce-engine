@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "lot": "kronosolo-l1a",
+  "site": "kronosolo",
+  "status": "APPROVED_FOR_DRY_RUN",
+  "approvedBy": "Dagon (propietario) — TAREA44: lista L1A aprobada para dry-run; apply NO autorizado",
+  "approvedAt": "2026-12-12",
+  "cutoffDate": "2026-12-12",
+  "auditedMain": "9564c308dbb9b2e515f137e7e4a1b62980e5e17b",
+  "sourceDataCommit": "ce2fdafacae167b97f301e629aee4a9f14cdad28",
+  "verifyCommit": "ba47cc449b2ca3b3ecfc01359f1747e5e751277b",
+  "imageCommit": "d1c0260b5c10e3a718808b2c70af560352eb95a7",
+  "noAutomaticSubstitution": true,
+  "notes": [
+    "Orden posicional exacto: si un producto falla, el lote se detiene; no se sustituye por el siguiente candidato.",
+    "categoryId.before/after es constancia documental; la herramienta recalcula el mapeo con data/categories.json y rechaza discrepancias.",
+    "imageReview pasa a CLEAN solo tras revisión visual humana registrada (hoja de contacto TAREA44).",
+    "Para apply hace falta status APPROVED_FOR_APPLY, autorizado por el propietario."
+  ],
+  "items": [
+    {
+      "position": 1,
+      "candidateId": "portatarjetas-ml-307",
+      "referencia": "ML-307",
+      "slug": "portatarjetas-ml-307",
+      "categoryId": {
+        "before": "master-line",
+        "after": "master-line"
+      },
+      "productSha256": "cd633fdd9d466385f5abc0b9505767d3628e6241e87d47677b45a4d05da18a85",
+      "image": {
+        "path": "/images/products/cp-ml-307.webp",
+        "blob": "346baa9ae6181d3daec63e5976aad082ff997e9c"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 2,
+      "candidateId": "medidor-de-presion-atmo-he-333",
+      "referencia": "HE-333",
+      "slug": "medidor-de-presion-atmo-he-333",
+      "categoryId": {
+        "before": "automovil",
+        "after": "automovil"
+      },
+      "productSha256": "970b880ef53e8eced4feeb7367f76555980b7655311b0f8f3be9d90f344db8ba",
+      "image": {
+        "path": "/images/products/cp-he-333.webp",
+        "blob": "477f252e49fb9f70b68e5c3704e635f832d88386"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 3,
+      "candidateId": "cepillo-de-bambu-hair-cp-320",
+      "referencia": "CP-320",
+      "slug": "cepillo-de-bambu-hair-cp-320",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "2baea096600a371449db9990bf73cc8f2081538cde800b972a850d2e1ab21afa",
+      "image": {
+        "path": "/images/products/cp-cp-320.webp",
+        "blob": "8484e928c62ab8fe4002a7452485bb857e8862f0"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 4,
+      "candidateId": "toalla-para-golf-mickelson-cp-327",
+      "referencia": "CP-327",
+      "slug": "toalla-para-golf-mickelson-cp-327",
+      "categoryId": {
+        "before": "golf",
+        "after": "golf"
+      },
+      "productSha256": "668371d510921b404d5eac55c9a8386fc5a66cbc364539c06e17f3ff1b6bbce8",
+      "image": {
+        "path": "/images/products/cp-cp-327.webp",
+        "blob": "ac80aeb0e32180046108dc0d482eb0cfbd154984"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 5,
+      "candidateId": "cepillo-en-silicona-soft-cp-331",
+      "referencia": "CP-331",
+      "slug": "cepillo-en-silicona-soft-cp-331",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "419993374ae0185fc512080f753e721a0b06aaee2788a3b0285851ed49bdfd88",
+      "image": {
+        "path": "/images/products/cp-cp-331.webp",
+        "blob": "bdace0af2eface47e256afaae627f3056e00ca2b"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 6,
+      "candidateId": "medidor-de-presion-twist-he-337",
+      "referencia": "HE-337",
+      "slug": "medidor-de-presion-twist-he-337",
+      "categoryId": {
+        "before": "automovil",
+        "after": "automovil"
+      },
+      "productSha256": "1c6ad0ef6b95f87935cdc60ff07cf0ad1eef6f0964684293f52eb57a682ddda7",
+      "image": {
+        "path": "/images/products/cp-he-337.webp",
+        "blob": "a211317a2069f5571db09821baa660e21fd07be4"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 7,
+      "candidateId": "set-de-portavasos-en-silicona-ho-418",
+      "referencia": "HO-418",
+      "slug": "set-de-portavasos-en-silicona-ho-418",
+      "categoryId": {
+        "before": "bar-y-vino",
+        "after": "bar-y-vino"
+      },
+      "productSha256": "55f6422245662df1194553564d6eda3c2f89abf828a3dc5ba54062fab8f42286",
+      "image": {
+        "path": "/images/products/cp-ho-418.webp",
+        "blob": "366e07a4f18f8a5b449d6b2f08b5504e1bbbc838"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 8,
+      "candidateId": "mini-luz-para-mascotas-il-166",
+      "referencia": "IL-166",
+      "slug": "mini-luz-para-mascotas-il-166",
+      "categoryId": {
+        "before": "iluminacion",
+        "after": "iluminacion"
+      },
+      "productSha256": "bf46d29564194cf3e75dcff4186413606081cdf4388508c8169e162a84ed4592",
+      "image": {
+        "path": "/images/products/cp-il-166.webp",
+        "blob": "cae01659965df1f7996f48317f8e462b9a3471e2"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 9,
+      "candidateId": "mini-cepillo-en-silicona-tropic-cp-332",
+      "referencia": "CP-332",
+      "slug": "mini-cepillo-en-silicona-tropic-cp-332",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "41241701bd273c332c8301c4d84ef4dbe96328a4c9cbdb3d18f64d67b9ee28c5",
+      "image": {
+        "path": "/images/products/cp-cp-332.webp",
+        "blob": "34d2009c1e921c707c70dd93f77c7c3271481cf0"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 10,
+      "candidateId": "linterna-multifuncion-belk-il-164",
+      "referencia": "IL-164",
+      "slug": "linterna-multifuncion-belk-il-164",
+      "categoryId": {
+        "before": "iluminacion",
+        "after": "iluminacion"
+      },
+      "productSha256": "889634688bb9697f84a420d191dce304e821b08cc806bb4d8d30cb9f28a030a5",
+      "image": {
+        "path": "/images/products/cp-il-164.webp",
+        "blob": "6e3bb989a1ab1e774ff10c760ea884fa08d0c201"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 11,
+      "candidateId": "pato-antiestres-va-1238",
+      "referencia": "VA-1238",
+      "slug": "pato-antiestres-va-1238",
+      "categoryId": {
+        "before": "antiestres",
+        "after": "antiestres"
+      },
+      "productSha256": "aee9732b43db2c678f633fd96afe40f952840c4f8a96e650e6da873f3a15870e",
+      "image": {
+        "path": "/images/products/cp-va-1238.webp",
+        "blob": "35711b2556387a4b56c47fe2d5f1e02ddb519c02"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 12,
+      "candidateId": "set-identificador-de-copas-12-colores-ho-419",
+      "referencia": "HO-419",
+      "slug": "set-identificador-de-copas-12-colores-ho-419",
+      "categoryId": {
+        "before": "bar-y-vino",
+        "after": "bar-y-vino"
+      },
+      "productSha256": "b0bdaf59326a0c5e4033de60c6d2773c3b94a1616258d3918fdd94fa2b3f21b0",
+      "image": {
+        "path": "/images/products/cp-ho-419.webp",
+        "blob": "c0cce4cb4bfafa7fa51a439f88bf78b2465a3df5"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 13,
+      "candidateId": "set-de-destornilladores-multy-de-14-piezas-he-332",
+      "referencia": "HE-332",
+      "slug": "set-de-destornilladores-multy-de-14-piezas-he-332",
+      "categoryId": {
+        "before": "herramientas",
+        "after": "herramientas"
+      },
+      "productSha256": "15563999a34dc4d5fafa9d3442b776afeac419a495ff5c637f886dd743680fc5",
+      "image": {
+        "path": "/images/products/cp-he-332.webp",
+        "blob": "ef0e15ad0d3a590b6d99ca234e83c8f308e06ee8"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 14,
+      "candidateId": "cepillo-para-mascotas-ii-va-1221-1",
+      "referencia": "VA-1221-1",
+      "slug": "cepillo-para-mascotas-ii-va-1221-1",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "1f8cb8b54cb25576de3a7d70c5ee667c997a251994995b641768c39f49d59130",
+      "image": {
+        "path": "/images/products/cp-va-1221-1.webp",
+        "blob": "140ff1d7bef6328495f6262f294ba0f82693693c"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 15,
+      "candidateId": "bola-antiestres-pop-eye-va-1261",
+      "referencia": "VA-1261",
+      "slug": "bola-antiestres-pop-eye-va-1261",
+      "categoryId": {
+        "before": "antiestres",
+        "after": "antiestres"
+      },
+      "productSha256": "3c8bc5f486d2f92129a7f28beea9f7ade769411162edd7302d2ee11deb3f6007",
+      "image": {
+        "path": "/images/products/cp-va-1261.webp",
+        "blob": "7b6fb6b8d0f049102ec9fb95e655cf9295a358b4"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 16,
+      "candidateId": "llavero-en-trigo-light-ll-129",
+      "referencia": "LL-129",
+      "slug": "llavero-en-trigo-light-ll-129",
+      "categoryId": {
+        "before": "llaveros-personalizados",
+        "after": "llaveros"
+      },
+      "productSha256": "188c063d00cc2c4945f13dd62f5e85db365b12f616907f63f64d1d098ec8835a",
+      "image": {
+        "path": "/images/products/cp-ll-129.webp",
+        "blob": "ad65bc5aa9574265df91232b95d8e6e9d635f749"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 17,
+      "candidateId": "soporte-para-moviles-enzo-ml-430",
+      "referencia": "ML-430",
+      "slug": "soporte-para-moviles-enzo-ml-430",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "673792e2731f2476e9178fb7a6bedcf99fb1d8b149a444110f1e0db8fffad563",
+      "image": {
+        "path": "/images/products/cp-ml-430.webp",
+        "blob": "544b645617eedc2e02ca16369b98f03347bd76a1"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 18,
+      "candidateId": "llavero-ml-432",
+      "referencia": "ML-432",
+      "slug": "llavero-ml-432",
+      "categoryId": {
+        "before": "master-line",
+        "after": "master-line"
+      },
+      "productSha256": "693ca968afcfc9df03ed658c0fdce7c45b2c2782cef9ec47bb977d1dc05e1b4b",
+      "image": {
+        "path": "/images/products/cp-ml-432.webp",
+        "blob": "911e727cdf6ccadf850cf8fdc88f441663876a33"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 19,
+      "candidateId": "set-de-queso-cheese-ho-413",
+      "referencia": "HO-413",
+      "slug": "set-de-queso-cheese-ho-413",
+      "categoryId": {
+        "before": "hogar",
+        "after": "hogar"
+      },
+      "productSha256": "e647f07f3bd43d4a67bac7aeedc44d012687afaa9b1e7ddc5c5729a9c63042c4",
+      "image": {
+        "path": "/images/products/cp-ho-413.webp",
+        "blob": "71e2fdc15c1b388feb478e3acf055d5459cc0d12"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    },
+    {
+      "position": 20,
+      "candidateId": "botilito-metalico-bike-750-ml-mu-499",
+      "referencia": "MU-499",
+      "slug": "botilito-metalico-bike-750-ml-mu-499",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "eb323129cb9618a46c40b10c46a4d2472f0b39ecff63931f9e58e5ce74cabea5",
+      "image": {
+        "path": "/images/products/cp-mu-499.webp",
+        "blob": "6d9c4c337ec7f0f646123dc3b2b02f9efe7e8be3"
+      },
+      "imageReview": {
+        "status": "PENDING_VISUAL_REVIEW"
+      }
+    }
+  ]
+}
