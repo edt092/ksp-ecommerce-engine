@@ -18,7 +18,8 @@
     "images:localize": "node scripts/image-localization.mjs localize",
     "images:validate": "node scripts/image-localization.mjs validate",
     "images:cplus": "node scripts/cplus-image-migration.mjs",
-    "images:cplus:test": "node --test scripts/cplus-image-migration.test.mjs"
+    "images:cplus:test": "node --test scripts/cplus-image-migration.test.mjs",
+    "images:loader:test": "node --test scripts/netlify-image-loader.test.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.553.0",
