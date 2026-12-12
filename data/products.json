@@ -314,7 +314,7 @@
       "Múltiples opciones de personalización"
     ],
     "images": [
-      "https://cataprom.com/images/productos/10591.jpg"
+      "/images/products/speaker-bluetooth-zero-boompods-10591.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Speaker Bluetooth Zero Boompods. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Speaker Bluetooth Zero Boompods Ecuador | KS",
@@ -328,7 +328,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "imagen_original_url": "https://cataprom.com/images/productos/10591.jpg"
   },
   {
     "id": "chili-termo-metalico-calypso-chili-500ml",
@@ -2383,7 +2384,7 @@
     "name": "Vaso Doble Pared de Seguridad 450ml -prod Nacional",
     "description": "Vaso Doble Pared de Seguridad 450ml -prod Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/9618.jpg"
+      "/images/products/vaso-doble-pared-de-seguridad-450ml-prod-nacional-9618.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9618.jpg",
     "seoTitle": "Vasos Doble Pared Personalizados 450ml para Empresas Ecuador",
@@ -3187,7 +3188,7 @@
       "Material resistente y ligero, diseñado para uso frecuente en exteriores."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10923.jpg"
+      "/images/products/ventilador-spray-10923.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Ventilador Spray. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Ventilador Spray Personalizado | Ecuador",
@@ -3202,7 +3203,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:17:06Z"
+    "last_ai_update": "2026-04-20T03:17:06Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10923.jpg"
   },
   {
     "id": "todos-cinta-portacarnet-puzzle",
@@ -3529,22 +3531,21 @@
     "name": "Bolígrafo Carson 3-1",
     "description": "Bolígrafo Carson 3-1 personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/10497.jpg"
+      "/images/products/boligrafo-carson-3-1-10497.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10497.jpg",
     "seoTitle": "Bolígrafo Carson 3-1 Personalizado | Ecuador",
-    "seoDescription": "Bolígrafo Carson 3-1 personalizado para empresas. Herramienta profesional ideal para clientes y colaboradores. Cotiza ahora en Ecuador.",
+    "seoDescription": "Bolígrafo Carson 3-1 personalizado para empresas: bolígrafo, resaltador y puntero táctil. Cotiza ahora en Ecuador.",
     "seoKeywords": "bolígrafo carson 3-1, bolígrafo carson 3-1 personalizado, bolígrafo carson 3-1 promocional, bolígrafo carson 3-1 con logo, bolígrafo carson 3-1 ecuador, bolígrafo carson 3-1 corporativo, escritura, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Bolígrafo Carson 3-1 personalizado con el logo de mi empresa.",
     "categoria": "Artículos de Escritura",
     "is_ai_optimized": true,
-    "story": "En el día a día empresarial, los detalles hacen la diferencia. El Carson 3-1 no es solo un bolígrafo: es una herramienta que tus equipos usarán a diario sin pensar en ello. Cada vez que un cliente, socio o colaborador lo tome para anotar una idea, firmar un documento o marcar un punto importante, verá tu logo. Eso es exposición constante de marca, sin ser agresivo, solo práctico.\n\nLo valioso del Carson 3-1 es su versatilidad funcional. Tres herramientas en una (bolígrafo, portaminas y marcador) significan menos artículos en el escritorio, menos costo para tu presupuesto de marketing. El mecanismo de rotación está diseñado para cambiar entre funciones sin esfuerzo y el cuerpo ergonómico garantiza que sea cómodo incluso en jornadas de trabajo intensas. Para empresas en Ecuador que buscan impacto sin despilfarrar, este es el regalo que se justifica a sí mismo.\n\nCuando lo personalizas con tu logo, el Carson 3-1 se convierte en algo más que merchandising: es un recordatorio tangible de tu profesionalismo. No es ruidoso ni pretencioso. Simplemente está ahí, en la mano de quien lo necesita, reforzando tu presencia de marca de manera natural y memorable.",
-    "shortDescription": "Bolígrafo 3-1 multifuncional con logo personalizado: la herramienta práctica que tu equipo usará todos los días.",
+    "story": "En el día a día empresarial, los detalles hacen la diferencia. El Carson 3-1 no es solo un bolígrafo: es una herramienta pensada para el uso diario. Cada vez que un cliente, socio o colaborador lo tome para anotar una idea, firmar un documento o marcar un punto importante, verá tu logo.\n\nEl Carson 3-1 reúne tres herramientas en una pieza: bolígrafo, resaltador y puntero táctil. Eso significa menos artículos en el escritorio y una opción práctica para empresas en Ecuador que buscan un obsequio funcional.\n\nCuando lo personalizas con tu logo, el Carson 3-1 se convierte en un recordatorio tangible de tu marca que acompaña a quien lo usa.",
+    "shortDescription": "Bolígrafo Carson 3-1 con bolígrafo, resaltador y puntero táctil, personalizable con el logo de tu empresa.",
     "features": [
-      "Mecanismo de rotación suave que permite alternar entre bolígrafo, portaminas y marcador sin complicaciones",
-      "Cuerpo ergonómico diseñado para reducir fatiga en jornadas prolongadas de escritura y anotación",
-      "Tres funciones integradas que minimizan artículos de escritorio y optimizan costo por unidad entregada",
-      "Personalización con logo de empresa en cuerpo principal, visible cada vez que se utiliza"
+      "Combina bolígrafo, resaltador y puntero táctil en una sola pieza.",
+      "Tres funciones en un mismo artículo, lo que reduce la cantidad de artículos de escritorio a entregar.",
+      "Personalización con el logo de tu empresa en el cuerpo del bolígrafo."
     ],
     "useCases": [
       "Regalos para clientes VIP en reuniones comerciales o cierres de negociación en consultorías y servicios financieros",
@@ -5687,7 +5688,7 @@
     "name": "Nolton Stylus",
     "description": "Nolton Stylus con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/5756.jpg"
+      "/images/products/nolton-stylus-5756.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5756.jpg",
     "seoTitle": "Nolton Stylus Personalizado | Ecuador",
@@ -5847,29 +5848,28 @@
     "name": "Billy",
     "description": "Billy con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/7010.jpg"
+      "/images/products/billy-7010.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7010.jpg",
     "seoTitle": "Billy Personalizado | Ecuador",
-    "seoDescription": "Billy personalizada para tu marca. Botella con logo en Ecuador. Cotiza ahora botellas promocionales de calidad premium.",
+    "seoDescription": "Bolígrafo Billy personalizado con el logo de tu marca en Ecuador. Cotiza ahora bolígrafos promocionales.",
     "seoKeywords": "billy, billy personalizado, billy promocional, billy con logo, billy ecuador, billy corporativo, escritura, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Billy personalizado con el logo de mi empresa.",
     "categoria": "Artículos de Escritura",
     "is_ai_optimized": true,
-    "story": "Billy es más que una botella: es una herramienta de branding que viaja con tu equipo cada día. En oficinas de Quito, los colaboradores llevan botellas personalizadas a reuniones, al gimnasio, a casa. Mientras beben agua o café, tu logo está ahí, visible, generando exposición constante sin parecer invasivo. Esto es particularmente valioso en sectores como tecnología y consultoría, donde los equipos pasan largas jornadas en movimiento. Lo diferenciador de Billy es su capacidad de mantener bebidas frías o calientes durante horas, lo que incrementa su uso real, con ello, la visibilidad de tu marca. No es un regalo que termina olvidado en un cajón; es un objeto funcional que acompaña la rutina diaria de clientes y empleados. Para empresas comprometidas con sostenibilidad, Billy refuerza ese mensaje: un regalo reutilizable que reduce plástico desechable y demuestra valores corporativos. Con precios accesibles, puedes equipar a equipos completos, desde inducción de personal hasta lanzamientos de productos, sin quebrar presupuesto de marketing.",
-    "shortDescription": "Botellas personalizadas con aislamiento térmico que mantienen tu marca visible en la rutina diaria de clientes y colaboradores.",
+    "story": "Billy es un bolígrafo de acabado plateado con anillo y detalle superior de color. La fotografía muestra variantes en amarillo, azul, naranja, negro, verde y rojo. Su cuerpo ofrece espacio para personalizar con el logo de tu empresa, por lo que puede usarse como obsequio en ferias, lanzamientos, inducción de personal o entregas masivas. Consulta con un asesor los colores disponibles, la técnica de marcación y las cantidades mínimas antes de confirmar tu pedido.",
+    "shortDescription": "Bolígrafo Billy de acabado plateado con detalles de color, personalizable con el logo de tu empresa.",
     "features": [
-      "Aislamiento térmico de doble pared que mantiene bebidas frías hasta 24 horas o calientes hasta 12 horas",
-      "Personalización con logo, nombre o mensaje corporativo en múltiples técnicas de impresión",
-      "Capacidad estándar de 500-750ml, ergonómica para bolsas y portavasos de vehículos corporativos",
-      "Material reutilizable y resistente a golpes, diseñado para uso intenso en ambientes profesionales y de viaje"
+      "Bolígrafo de acabado plateado con anillo y detalle superior de color.",
+      "Personalización con logo, nombre o mensaje corporativo.",
+      "Variantes de color mostradas en la fotografía: amarillo, azul, naranja, negro, verde y rojo."
     ],
     "useCases": [
-      "Inducción de personal: equipar a nuevos colaboradores en su primer día generando pertenencia e identificación inmediata con la cultura corporativa",
-      "Eventos corporativos y lanzamientos de productos: obsequiar botellas personalizadas que se usan durante el evento y se llevan a casa, extendiendo la presencia de marca",
-      "Campañas de responsabilidad social empresarial: regalar botellas reutilizables como parte de iniciativas de sostenibilidad, alineando marca con valores ambientales"
+      "Inducción de personal: equipar a nuevos colaboradores en su primer día generando pertenencia e identificación con la cultura corporativa",
+      "Eventos corporativos y lanzamientos de productos: obsequiar bolígrafos personalizados que se usan durante el evento y se llevan a casa, extendiendo la presencia de marca",
+      "Ferias y activaciones: entregar bolígrafos con logo a visitantes y prospectos"
     ],
-    "keywords": "Billy personalizada, botella promocional, precio bomba, Quito, branding empresarial",
+    "keywords": "Billy personalizado, bolígrafo promocional, precio bomba, Quito, branding empresarial",
     "quality_score": 100,
     "last_ai_update": "2026-04-22T16:21:06Z"
   },
@@ -6008,7 +6008,7 @@
     "name": "Balmax Stylus",
     "description": "Cotiza Balmax Stylus con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/7330.jpg"
+      "/images/products/balmax-stylus-7330.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7330.jpg",
     "seoTitle": "Balmax Stylus Personalizado | Ecuador",
@@ -6136,7 +6136,7 @@
     "name": "Set Jersey Antibacteriano",
     "description": "Set Jersey Antibacteriano personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/9681.jpg"
+      "/images/products/set-jersey-antibacteriano-9681.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9681.jpg",
     "seoTitle": "Set Jersey Antibacteriano Personalizado | Ecuador",
@@ -6204,7 +6204,7 @@
     "name": "Portaminas Jester Coffee",
     "description": "Cotiza Portaminas Jester Coffee con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/10021.jpg"
+      "/images/products/portaminas-jester-coffee-10021.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10021.jpg",
     "seoTitle": "Portaminas Jester Coffee Personalizado Ecuador",
@@ -8809,7 +8809,7 @@
     "name": "Juego Portavasos en Acero Inoxidable - Produccion Nacional",
     "description": "Juego Portavasos en Acero Inoxidable - Produccion Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/7406.jpg"
+      "/images/products/provider/ho-231.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7406.jpg",
     "seoTitle": "Portavasos Acero Inoxidable Personalizado | Ecuador",
@@ -8986,7 +8986,7 @@
       "Impresión de alta calidad"
     ],
     "images": [
-      "https://cataprom.com/images/productos/7611.jpg"
+      "/images/products/bowl-plastico-produccion-nacional-7611.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Bowl Plástico - Producción Nacional. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Bowl Plástico - Producción Nacional | KS Ecuador",
@@ -9000,7 +9000,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "imagen_original_url": "https://cataprom.com/images/productos/7611.jpg"
   },
   {
     "id": "viaje-nevera-cooler-bag-picnic",
@@ -9436,7 +9437,7 @@
     "name": "Set Bbq Novak",
     "description": "Set Bbq Novak personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/10065.jpg"
+      "/images/products/set-bbq-novak-10065.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10065.jpg",
     "seoTitle": "Set BBQ Novak Personalizado | Ecuador",
@@ -9538,7 +9539,7 @@
       "Acabado profesional"
     ],
     "images": [
-      "https://cataprom.com/images/productos/9139.jpg"
+      "/images/products/set-de-queso-cajun-9139.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Set de Queso Cajun. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Set de Queso Cajun Personalizado | KS Ecuador",
@@ -9552,7 +9553,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "imagen_original_url": "https://cataprom.com/images/productos/9139.jpg"
   },
   {
     "id": "set-de-quesos-set-de-2-utensilios-para-queso-book-",
@@ -9883,7 +9885,7 @@
     "name": "Alcancia Cerdito - Produccion Nacional",
     "description": "Alcancia Cerdito - Produccion Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/5412.jpg"
+      "/images/products/alcancia-cerdito-produccion-nacional-5412.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5412.jpg",
     "seoTitle": "Alcancía Cerdito Personalizada | Regalos Corporativos Ecuador",
@@ -10021,7 +10023,7 @@
       "Gancho metálico integrado para sujeción segura a llaves o bolsos."
     ],
     "images": [
-      "https://cataprom.com/images/productos/6572.jpg"
+      "/images/products/llavero-linterna-puck-6572.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Llavero Linterna Puck. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Llavero Linterna Puck Personalizado | Ecuador",
@@ -10036,7 +10038,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:20:58Z"
+    "last_ai_update": "2026-04-20T03:20:58Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/6572.jpg"
   },
   {
     "id": "iluminacion-9133",
@@ -10245,7 +10248,7 @@
     "name": "Memoria Usb Hook Precio Neto - Oferta",
     "description": "Memoria Usb Hook Precio Neto - Oferta con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/8927.jpg"
+      "/images/products/memoria-usb-hook-precio-neto-oferta-8927.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/8927.jpg",
     "seoTitle": "Memoria USB Hook Personalizada | Ecuador",
@@ -10480,7 +10483,7 @@
       "Diseño compacto y ligero, perfecto para portabilidad y uso en espacios reducidos."
     ],
     "images": [
-      "https://cataprom.com/images/productos/8117.jpg"
+      "/images/products/lampara-usb-snake-8117.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Lampara Usb Snake. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Lámpara USB Snake Personalizable | Iluminación Ecuador",
@@ -10495,7 +10498,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:26:47Z"
+    "last_ai_update": "2026-04-20T03:26:47Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/8117.jpg"
   },
   {
     "id": "linterna-cob-power-9544",
@@ -10641,26 +10645,27 @@
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/1064.jpg",
     "seoTitle": "Libreta Con Bolígrafo Hard Top 100 Hojas Ecuador",
-    "seoDescription": "Libreta personalizada con bolígrafo Hard Top 100 hojas. Producción nacional en Ecuador. Cotiza tu pedido hoy mismo.",
+    "seoDescription": "Libreta personalizada Hard Top de 100 hojas, con tapa dura y portabolígrafo. Cotiza tu pedido hoy mismo.",
     "seoKeywords": "libreta con bolígrafo hard top 100 hojas - producción nacional, libreta con bolígrafo hard top 100 hojas - producción nacional personalizado, libreta con bolígrafo hard top 100 hojas - producción nacional promocional, libreta con bolígrafo hard top 100 hojas - producción nacional con logo, libreta con bolígrafo hard top 100 hojas - producción nacional ecuador, libreta con bolígrafo hard top 100 hojas - producción nacional corporativo, oficina, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Libreta Con Bolígrafo Hard Top 100 Hojas - Producción Nacional personalizado con el logo de mi empresa.",
     "categoria": "Oficina",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "story": "En el día a día de tu empresa, las libretas con bolígrafo son más que un accesorio: son el puente silencioso entre tu marca y los momentos importantes de tus clientes y colaboradores. Cuando entregas una libreta personalizada en una reunión estratégica, en una conferencia o como bienvenida a un nuevo empleado, no solo das una herramienta funcional, sino que creas un recordatorio tangible que vivirá en escritorios, bolsos y mesas de trabajo durante meses. El bolígrafo integrado resuelve una necesidad inmediata, mientras que las 100 hojas garantizan que el producto acompañe al usuario a lo largo de su proceso de trabajo, multiplicando las ocasiones en que tu logo estará visible.\n\nComo solución de producción nacional, estas libretas ofrecen ventajas que otros productos importados no alcanzan: entregas rápidas, costos accesibles y personalizaciones ágiles adaptadas a tu presupuesto. Ya sea que distribuas 50 unidades en un evento de networking en Quito o 500 en una capacitación corporativa en, tienes un artículo práctico que funciona para empresas de cualquier tamaño. El retorno de inversión es predecible: cada hoja utilizada es una oportunidad más para que tu marca permanezca presente en el trabajo cotidiano de tu audiencia.",
-    "shortDescription": "Libreta de 100 hojas con bolígrafo integrado, personalizada con tu logo, producida localmente para entregas rápidas y máxima rentabilidad corporativa.",
+    "story": "En el día a día de tu empresa, las libretas con bolígrafo son más que un accesorio: son el puente entre tu marca y los momentos importantes de tus clientes y colaboradores. Cuando entregas una libreta personalizada en una reunión estratégica, en una conferencia o como bienvenida a un nuevo empleado, das una herramienta funcional y un recordatorio tangible que vive en escritorios, bolsos y mesas de trabajo. La tapa dura con portabolígrafo mantiene el bolígrafo a mano, y las 100 hojas acompañan al usuario en su trabajo, multiplicando las ocasiones en que tu logo está visible.\n\nYa sea que la entregues en un evento de networking en Quito o en una capacitación corporativa, es un artículo práctico para empresas de cualquier tamaño.",
+    "shortDescription": "Libreta de 100 hojas con tapa dura y portabolígrafo, personalizada con tu logo. Incluye bolígrafo según disponibilidad.",
     "features": [
-      "100 hojas de papel de calidad que garantizan durabilidad de varios meses de uso continuo",
-      "Bolígrafo integrado de funcionamiento inmediato, eliminando la necesidad de buscar herramienta de escritura",
-      "Producción nacional que reduce tiempos de entrega a 5-7 días y permite personalizaciones en corto plazo",
-      "Tamaño compacto y peso ligero, ideal para viajes, eventos y espacios compartidos donde se conserva visible"
+      "100 hojas blancas con encuadernación de doble argolla",
+      "Tapa dura inyectada con portabolígrafo",
+      "Incluye bolígrafo según disponibilidad (no necesariamente el de la foto)",
+      "Medidas: 15,5 cm x 11 cm",
+      "Personalización del logo en tampografía, área de marca de 7 cm"
     ],
     "useCases": [
       "Regalos de bienvenida para nuevos empleados, asegurando que documenten sus primeras semanas con la identidad de la empresa siempre presente",
       "Obsequios en eventos de networking, conferencias y ferias comerciales para que contactos clave anoten información de seguimiento con tu marca a la vista",
       "Incentivos de volumen en capacitaciones corporativas, entrenamientos y reuniones con clientes estratégicos donde la toma de notas es fundamental"
     ],
-    "keywords": "libreta con bolígrafo, producción nacional, Quito, Guayaquil, promocionales personalizados",
+    "keywords": "libreta con bolígrafo, libreta tapa dura, Quito, Guayaquil, promocionales personalizados",
     "last_ai_update": "2026-04-22T00:40:33Z",
     "referencia_proveedor": "OF-121"
   },
@@ -10773,7 +10778,7 @@
     "name": "Portalápices Cilíndrico Nacional",
     "description": "Cotiza Portalápices Cilíndrico Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/3472.jpg"
+      "/images/products/portalapices-cilindrico-nacional-3472.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/3472.jpg",
     "seoTitle": "Portalápices Cilíndrico Nacional Personalizado Ecuador",
@@ -11049,7 +11054,7 @@
       "Diseño compacto"
     ],
     "images": [
-      "https://cataprom.com/images/productos/8884.jpg"
+      "/images/products/llavero-corcho-oferta-8884.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Llavero Corcho - Oferta. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Llavero Corcho - Oferta con Logo | KS Ecuador",
@@ -11063,7 +11068,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "imagen_original_url": "https://cataprom.com/images/productos/8884.jpg"
   },
   {
     "id": "antiestres-10076",
@@ -11238,7 +11244,7 @@
     "name": "Llavero Pito Con Destapador",
     "description": "Llavero Pito Con Destapador personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/9132.jpg"
+      "/images/products/llavero-pito-con-destapador-9132.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9132.jpg",
     "seoTitle": "Llavero Pito Destapador Personalizado | Ecuador",
@@ -11828,22 +11834,23 @@
     "name": "Canguro Gemini - Produccion Nacional",
     "description": "Canguro Gemini - Produccion Nacional personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/8721.jpg"
+      "/images/products/provider/va-804.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/8721.jpg",
     "seoTitle": "Canguro Gemini Personalizado | Artículos Deportivos Ecuador",
-    "seoDescription": "Canguro Gemini de producción nacional: ideal para merchandising. Personaliza tu marca en Ecuador. ¡Cotiza ahora y destaca!",
+    "seoDescription": "Canguro Gemini en lona poliéster: ideal para merchandising. Personaliza tu marca en Ecuador. ¡Cotiza ahora y destaca!",
     "seoKeywords": "canguro gemini - produccion nacional, canguro gemini - produccion nacional personalizado, canguro gemini - produccion nacional promocional, canguro gemini - produccion nacional con logo, canguro gemini - produccion nacional ecuador, canguro gemini - produccion nacional corporativo, variedades, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Canguro Gemini - Produccion Nacional personalizado con el logo de mi empresa.",
     "categoria": "Variedades",
     "is_ai_optimized": true,
-    "story": "En el dinámico mundo corporativo de Ecuador, donde la marca es el activo más valioso, el Canguro Gemini de producción nacional emerge como una herramienta estratégica para conectar con su público. Este accesorio, enmarcado en la categoría deportiva, va más allá de un simple regalo; se convierte en un símbolo de un estilo de vida activo y práctico que su empresa puede abanderar. Imagine a sus clientes o colaboradores llevando su marca consigo en cada aventura, desde una caminata por los Andes hasta un viaje de fin de semana, manteniendo lo esencial seguro y a mano. Esto genera una exposición constante y positiva, asociando su empresa con bienestar, eficiencia y un toque de dinamismo. Es el embajador móvil perfecto que transmite el mensaje de su marca en cada paso.\n\nEl Canguro Gemini es especialmente valioso para directores de marketing, gerentes de RRHH y emprendedores que buscan fortalecer su marca de forma significativa. Empresas de sectores como el fitness, tecnología, banca, e incluso startups innovadoras o marcas de consumo masivo, han encontrado en este tipo de obsequios un canal efectivo para generar lealtad y reconocimiento. Utilizado en ferias comerciales, lanzamientos de productos, eventos de team building o como incentivo para colaboradores y clientes VIP, su utilidad diaria garantiza que su marca esté presente en momentos clave. La elección de un producto de producción nacional como el Canguro Gemini, además, ofrece la ventaja de mayor flexibilidad en personalización, tiempos de entrega optimizados y el valioso respaldo a la industria local, atributos que resuenan fuertemente en el mercado latinoamericano y añaden un valor diferenciador a su estrategia de branding.",
-    "shortDescription": "El Canguro Gemini nacional es un aliado práctico y versátil para fortalecer la identidad de su marca en Ecuador.",
+    "story": "En el dinámico mundo corporativo de Ecuador, donde la marca es el activo más valioso, el Canguro Gemini emerge como una herramienta estratégica para conectar con su público. Este accesorio, enmarcado en la categoría deportiva, va más allá de un simple regalo; se convierte en un símbolo de un estilo de vida activo y práctico que su empresa puede abanderar. Imagine a sus clientes o colaboradores llevando su marca consigo en cada aventura, desde una caminata por los Andes hasta un viaje de fin de semana, con lo esencial a mano. Esto genera una exposición constante y positiva, asociando su empresa con bienestar, eficiencia y un toque de dinamismo. Es el embajador móvil perfecto que transmite el mensaje de su marca en cada paso.\n\nEl Canguro Gemini es especialmente valioso para directores de marketing, gerentes de RRHH y emprendedores que buscan fortalecer su marca de forma significativa. Utilizado en ferias comerciales, lanzamientos de productos, eventos de team building o como incentivo para colaboradores y clientes VIP, su utilidad diaria ayuda a que su marca esté presente en momentos clave.",
+    "shortDescription": "El Canguro Gemini, en lona poliéster con cierre de cremallera, es un aliado práctico y versátil para fortalecer la identidad de su marca en Ecuador.",
     "features": [
-      "Compartimento principal con cierre seguro para objetos esenciales.",
-      "Bolsillo frontal adicional para acceso rápido a pequeños artículos.",
-      "Cinturón ajustable que se adapta cómodamente a diferentes usuarios.",
-      "Material resistente y ligero ideal para actividades diarias o deportivas."
+      "En lona poliéster con cierre de cremallera.",
+      "1 bolsillo.",
+      "Reata con hebilla plástica.",
+      "Medidas: 23 cm x 14 cm x 7 cm.",
+      "Personalización del logo en serigrafía, área de marca de 10 cm."
     ],
     "useCases": [
       "Regalo corporativo para eventos de bienestar o lanzamientos de productos relacionados con estilo de vida activo.",
@@ -13517,7 +13524,7 @@
     "name": "Sporty Bag Sencilla ii Rpet",
     "description": "Sporty Bag Sencilla ii Rpet personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/10686.jpg"
+      "/images/products/sporty-bag-sencilla-ii-rpet-10686.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10686.jpg",
     "seoTitle": "Sporty Bag Sencilla ii Rpet Personalizado | Ecuador",
@@ -14309,7 +14316,7 @@
     "name": "Clip Portamensajes House Oferta",
     "description": "Cotiza Clip Portamensajes House Oferta con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/4213.jpg"
+      "/images/products/clip-portamensajes-house-oferta-4213.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/4213.jpg",
     "seoTitle": "Clip Portamensajes House Oferta Personalizado | Ecuador",
@@ -14407,7 +14414,7 @@
     "name": "Porta Tarjetas Ml-307",
     "description": "Porta Tarjetas Ml-307 con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/6131.jpg"
+      "/images/products/porta-tarjetas-ml-307-6131.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6131.jpg",
     "seoTitle": "Porta Tarjetas ML-307 Personalizado | Ecuador",
@@ -16940,22 +16947,22 @@
       "/images/products/va-220.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2869.jpg",
-    "seoTitle": "Mug Kid Personalizado - Producción Nacional Ecuador",
-    "seoDescription": "Mug Kid personalizado, producción nacional. Regala conexión genuina a colaboradores y clientes en Ecuador. Cotiza tu pedido hoy mismo.",
+    "seoTitle": "Mug Kid Personalizado | Ecuador",
+    "seoDescription": "Mug Kid personalizado en SAN con impresión de logo mediante tampografía. Medidas de 7 cm x 4,5 cm. Solicita una cotización para tu campaña.",
     "seoKeywords": "mug kid - producción nacional, mug kid - producción nacional personalizado, mug kid - producción nacional promocional, mug kid - producción nacional con logo, mug kid - producción nacional ecuador, mug kid - producción nacional corporativo, hogar, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Mug Kid - Producción Nacional personalizado con el logo de mi empresa.",
     "categoria": "Hogar",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "keywords": "mug kid personalizado, producción nacional Ecuador, tazas promocionales Quito, mugs corporativos Ecuador",
+    "keywords": "mug kid personalizado, tazas promocionales Quito, mugs corporativos Ecuador",
     "last_ai_update": "2026-04-22T15:03:53Z",
-    "story": "El Mug Kid es más que una taza: es un puente entre tu empresa y las familias de tus colaboradores y clientes. En Ecuador, donde la cercanía personal define las relaciones comerciales, regalar un mug personalizado a los hijos de tu equipo o clientes crea un momento de conexión genuina. Cada mañana, cuando esa taza acompaña el desayuno o la merienda, tu marca está presente de forma natural—sin ser invasiva, sino como parte de la rutina familiar. Las empresas de tecnología, retail y servicios financieros han comprobado que este gesto trasciende lo transaccional: refuerza la lealtad del colaborador, humaniza tu marca ante sus familias y genera un impacto emocional que perdura. Elegir producción nacional para tus Mugs Kid significa entregar más rápido, sin costos de importación inflados y con la garantía de que cada pieza cumple estándares locales. Es una decisión inteligente que además comunica tu compromiso con la economía de tu país—un valor que hoy resonar con equipos y clientes conscientes.",
+    "story": "El Mug Kid es una opción promocional compacta para campañas, eventos y obsequios corporativos. Está elaborado en SAN y puede personalizarse con el logo de la empresa mediante tampografía. Sus medidas son 7 cm de alto por 4,5 cm de diámetro.",
     "shortDescription": "Tazas personalizadas para niños que crean conexiones emocionales duraderas entre tu marca, colaboradores y sus familias.",
     "features": [
-      "Producción 100% nacional con control de calidad local, reduciendo tiempos de entrega a 7-10 días hábiles",
-      "Personalización completa del diseño: colores, ilustraciones y mensajes adaptados a la identidad de tu empresa",
-      "Material cerámico resistente con impresión de alta definición que mantiene la calidad del logo tras lavados repetidos",
-      "Capacidad de 300ml ideal para bebidas frías y calientes, diseño ergonómico seguro para manos pequeñas"
+      "Mug elaborado en SAN",
+      "Medidas: 7 cm de alto x 4,5 cm de diámetro",
+      "Personalización del logo mediante tampografía",
+      "Área de marca de 3,7 cm"
     ],
     "useCases": [
       "Día del niño o eventos familiares corporativos: regala mugs personalizados a los hijos de empleados para fortalecer la cultura empresarial que incluye a sus familias",
@@ -17007,21 +17014,19 @@
       "/images/products/mu-204.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/8714.jpg",
-    "seoTitle": "Vasos Personalizados New York 23 oz - Produccion Ecuador",
-    "seoDescription": "Vasos plasticos New York de 23 oz con tu logo. Produccion nacional rapida. Perfectos para regalos corporativos y promociones en Ecuador.",
+    "seoTitle": "Vasos Personalizados New York 23 oz | Ecuador",
+    "seoDescription": "Vasos plásticos New York de 23 oz con tapa y tu logo impreso. Perfectos para regalos corporativos y promociones en Ecuador.",
     "seoKeywords": "vaso plástico new york 23 oz - produccion nacional, vaso plástico new york 23 oz - produccion nacional personalizado, vaso plástico new york 23 oz - produccion nacional promocional, vaso plástico new york 23 oz - produccion nacional con logo, vaso plástico new york 23 oz - produccion nacional ecuador, vaso plástico new york 23 oz - produccion nacional corporativo, hogar, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Vaso Plástico New York 23 oz - Produccion Nacional personalizado con el logo de mi empresa.",
     "categoria": "Vasos Personalizados",
     "is_ai_optimized": true,
-    "story": "Personaliza vasos plasticos New York de 23 oz con la identidad de tu marca. Produccion 100% nacional garantiza entregas puntuales en Ecuador. Ideal para ferias comerciales, lanzamientos de productos y estrategias de marketing directo que generan recordacion de marca.",
-    "shortDescription": "Vaso plastico New York 23 oz con tu logo impreso. Produccion nacional rapida para promociones, eventos corporativos y regalos empresariales en Ecuador.",
+    "story": "Personaliza vasos plásticos New York de 23 oz con la identidad de tu marca. Son ideales para ferias comerciales, lanzamientos de productos y estrategias de marketing directo que generan recordación de marca.",
+    "shortDescription": "Vaso plástico New York de 23 oz en polipropileno, con tapa protectora y tu logo impreso. Para promociones, eventos corporativos y regalos empresariales en Ecuador.",
     "features": [
-      "Capacidad de 23 onzas con diseno ergonomico",
-      "Impresion directa del logo en todo el vaso",
-      "Material plastico resistente y reutilizable",
-      "Produccion local sin tiempos de importacion",
-      "Minimos de pedido accesibles para pequeñas empresas",
-      "Personalizacion en una o multiples tintas"
+      "Capacidad de 23 oz",
+      "Vaso en polipropileno con tapa protectora de cierre a presión (no es tapa de seguridad)",
+      "Medidas: 18,8 cm de alto x 6,5 cm de diámetro",
+      "Personalización del logo en tampografía, área de marca de 5,5 cm"
     ],
     "useCases": [
       "Regalos empresariales en ferias comerciales de Quito y Guayaquil",
@@ -17450,7 +17455,7 @@
     "name": "Vaso Circular 320ml - Producción Nacional",
     "description": "Cotiza Vaso Circular 320ml - Producción Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/2374.jpg"
+      "/images/products/vaso-circular-320ml-produccion-nacional-2374.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2374.jpg",
     "seoTitle": "Vasos Personalizados 320ml Produccion Nacional Ecuador",
@@ -17590,33 +17595,31 @@
     "slug": "vaso-triangular-250ml-produccion-nacional-3274",
     "categoryId": "vasos-personalizados",
     "name": "Vaso Triangular 250ml- Producción Nacional",
-    "description": "Cotiza Vaso Triangular 250ml- Producción Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
+    "description": "Vaso triangular de 250 ml personalizado con logo para empresas, eventos y campañas promocionales en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/3274.jpg"
+      "/images/products/vaso-triangular-250ml-produccion-nacional-3274.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/3274.jpg",
-    "seoTitle": "Vaso Triangular Personalizado 250ml Produccion Ecuador",
-    "seoDescription": "Vaso triangular 250ml con logo personalizado. Produccion nacional. Ideal para promociones, eventos corporativos y activaciones de marca en Ecuador.",
-    "seoKeywords": "vaso triangular 250ml- producción nacional, vaso triangular 250ml- producción nacional personalizado, vaso triangular 250ml- producción nacional promocional, vaso triangular 250ml- producción nacional con logo, vaso triangular 250ml- producción nacional ecuador, vaso triangular 250ml- producción nacional corporativo, hogar, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
+    "seoTitle": "Vaso Triangular Personalizado 250 ml | Ecuador",
+    "seoDescription": "Vaso triangular 250ml con logo personalizado. Ideal para promociones, eventos corporativos y activaciones de marca en Ecuador.",
+    "seoKeywords": "vaso triangular 250 ml, vaso triangular 250 ml personalizado, vaso triangular 250 ml promocional, vaso triangular 250 ml con logo, vaso triangular 250 ml ecuador, vaso triangular 250 ml corporativo, hogar, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Vaso Triangular 250ml- Producción Nacional personalizado con el logo de mi empresa.",
     "categoria": "Vasos Personalizados",
     "is_ai_optimized": true,
     "quality_score": 80,
-    "story": "Nuestro vaso triangular de 250ml combina un diseno geometrico unico con la capacidad de personalizar tu logo. Producido localmente en Ecuador, es la solucion perfecta para empresas que buscan impactar en sus campanas publicitarias con articulos practicos y memorables que los clientes usaran diariamente.",
-    "shortDescription": "Vaso triangular 250ml personalizado con tu logo. Produccion nacional, ideal para promocionar tu marca en eventos y activaciones comerciales.",
+    "story": "Este vaso triangular de 250 ml combina una forma geométrica con la posibilidad de personalizar tu logo mediante Tampografía Complejo. Está fabricado en poliestireno cristal y es una opción práctica para empresas que buscan artículos promocionales para campañas publicitarias, eventos y activaciones de marca.",
+    "shortDescription": "Vaso triangular de 250 ml personalizado con tu logo, ideal para promocionar tu marca en eventos y activaciones comerciales.",
     "features": [
-      "Capacidad de 250ml con forma triangular diferenciadora",
-      "Personalizacion de logo en impresion directa de alta calidad",
-      "Produccion nacional garantiza entregas rapidas en Ecuador",
-      "Material resistente apto para bebidas calientes y frias",
-      "Diseno ergonomico que facilita el agarre"
+      "Capacidad de 250 ml con forma triangular.",
+      "Fabricado en poliestireno cristal.",
+      "Personalización de logo mediante Tampografía Complejo."
     ],
     "useCases": [
       "Obsequios personalizados para convenciones empresariales y ferias comerciales",
       "Articulos promocionales en lanzamientos de productos y campanas de branding",
       "Regalos corporativos para equipos de trabajo y clientes VIP"
     ],
-    "keywords": "vaso triangular personalizado, vasos con logo Ecuador, articulos promocionales, vasos 250ml, produccion nacional",
+    "keywords": "vaso triangular personalizado, vasos con logo Ecuador, articulos promocionales, vasos 250ml",
     "last_ai_update": "2026-07-10T20:49:10.747Z"
   },
   {
@@ -17661,7 +17664,7 @@
     "name": "Vaso Con Pitillo -producción Nacional",
     "description": "Vaso Con Pitillo -producción Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/2870.jpg"
+      "/images/products/vaso-con-pitillo-produccion-nacional-2870.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/2870.jpg",
     "seoTitle": "Vasos Personalizados con Pitillo Impreso | Ecuador",
@@ -18004,7 +18007,7 @@
     "name": "Regla Flexy Pvc 30cm - Produccion Nacional",
     "description": "Regla Flexy Pvc 30cm - Produccion Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/6848.jpg"
+      "/images/products/regla-flexy-pvc-30cm-produccion-nacional-6848.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6848.jpg",
     "seoTitle": "Regla Flexy PVC 30cm Personalizada | Ecuador",
@@ -18104,7 +18107,7 @@
     "name": "Set de Bandas Elásticas - Oferta",
     "description": "Set de Bandas Elásticas - Oferta con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/6560.jpg"
+      "/images/products/set-de-bandas-elasticas-oferta-6560.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6560.jpg",
     "seoTitle": "Set Bandas Elásticas - Oferta | Promocionales Ecuador",
@@ -18833,7 +18836,7 @@
     "name": "Mouse Pad Ergonómico Producción Nacional",
     "description": "Cotiza Mouse Pad Ergonómico Producción Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/5542.jpg"
+      "/images/products/mouse-pad-ergonomico-produccion-nacional-5542.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5542.jpg",
     "seoTitle": "Mouse Pad Ergonómico Producción Nacional Personalizado | Ecuador",
@@ -19534,7 +19537,7 @@
     "name": "Estuche Plástico de Tres Cuerpos - Produccion Nacional",
     "description": "Estuche Plástico de Tres Cuerpos - Produccion Nacional con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/7613.jpg"
+      "/images/products/estuche-plastico-de-tres-cuerpos-produccion-nacional-7613.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7613.jpg",
     "seoTitle": "Estuche Plástico Tres Cuerpos Econature Personalizado | Ecuador",
@@ -19674,7 +19677,7 @@
       "Fabricado con materiales resistentes que aseguran una exposición prolongada del logo de la empresa."
     ],
     "images": [
-      "https://cataprom.com/images/productos/8475.jpg"
+      "/images/products/sticky-set-flag-oferta-8475.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Sticky Set Flag Oferta. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Sticky Set Flag Oferta Personalizado | Material Médico Ecuador",
@@ -19689,7 +19692,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:25:36Z"
+    "last_ai_update": "2026-04-20T03:25:36Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/8475.jpg"
   },
   {
     "id": "set-de-clips-smiley-faces-8866",
@@ -23145,7 +23149,7 @@
     "name": "Cargador Inalámbrico Multiorganizador",
     "description": "Cargador Inalámbrico Multiorganizador personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/8715.jpg"
+      "/images/products/cargador-inalambrico-multiorganizador-8715.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/8715.jpg",
     "seoTitle": "Cargador Inalámbrico Multiorganizador Personalizado | Ecuador",
@@ -23243,7 +23247,7 @@
     "name": "Organizador de Escritorio Bamboo Con Cargador Oferta",
     "description": "Cotiza Organizador de Escritorio Bamboo Con Cargador Oferta con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/9268.jpg"
+      "/images/products/organizador-de-escritorio-bamboo-con-cargador-oferta-9268.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9268.jpg",
     "seoTitle": "Organizador Escritorio Bamboo Cargador Oferta Personalizado | Ecuador",
@@ -23951,7 +23955,7 @@
       "Múltiples opciones de personalización"
     ],
     "images": [
-      "https://cataprom.com/images/productos/9796.jpg"
+      "/images/products/speaker-bluetooth-soundbar-9796.jpg"
     ],
     "whatsappMessage": "Hola! Me interesa el Speaker Bluetooth Soundbar. ¿Podrían enviarme más información sobre personalización y cantidades mínimas?",
     "seoTitle": "Speaker Bluetooth Soundbar Ecuador | KS",
@@ -23965,7 +23969,8 @@
     ],
     "featured": false,
     "bestseller": false,
-    "is_ai_optimized": true
+    "is_ai_optimized": true,
+    "imagen_original_url": "https://cataprom.com/images/productos/9796.jpg"
   },
   {
     "id": "speaker-y-parlantes-speaker-bluetooth-lights-eco",
@@ -24004,23 +24009,22 @@
     "name": "Speaker Bluetooth Bryson",
     "description": "Speaker Bluetooth Bryson personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/9801.jpg"
+      "/images/products/speaker-bluetooth-bryson-9801.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9801.jpg",
     "seoTitle": "Speaker Bluetooth Bryson Personalizado | Ecuador",
-    "seoDescription": "Speaker Bluetooth Bryson personalizado para empresas en Ecuador. Cotiza tu dispositivo de audio corporativo con opciones de grabado y branding.",
+    "seoDescription": "Speaker Bluetooth Bryson personalizado para empresas en Ecuador. Cotiza tu dispositivo de audio corporativo con el logo de tu marca.",
     "seoKeywords": "speaker bluetooth bryson, speaker bluetooth bryson personalizado, speaker bluetooth bryson promocional, speaker bluetooth bryson con logo, speaker bluetooth bryson ecuador, speaker bluetooth bryson corporativo, tecnologia, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Speaker Bluetooth Bryson personalizado con el logo de mi empresa.",
     "categoria": "Tecnología",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "story": "El Speaker Bluetooth Bryson es más que un dispositivo de audio: es una extensión de tu marca en cada reunión, evento y momento compartido con clientes y equipos. En el mundo corporativo actual, donde las presentaciones, videoconferencias y eventos de networking son constantes, contar con un speaker de calidad industrial que proyecte también los valores de tu empresa es decisivo. El Bryson combina durabilidad extrema con un diseño moderno que permite grabar tu logo sin perder su apariencia premium, lo que significa que tu marca viaja con cada cliente o colaborador que reciba este regalo. Es particularmente valioso para empresas tecnológicas, agencias creativas y consultorías que buscan comunicar que invierten en soluciones de calidad y sostenibilidad. Cuando regalas un Bryson, no regalas solo audio: comunicas progresismo, eficiencia energética y responsabilidad ambiental—exactamente lo que valoran los decisores millennial y Gen Z en Ecuador. El dispositivo funciona en entornos profesionales exigentes: presentaciones en salas de conferencia, reuniones remotas con múltiples participantes, eventos de lanzamiento de productos y networking donde la claridad de sonido es no negociable. Su portabilidad garantiza que tu marca permanezca visible en espacios personales y profesionales durante meses, reforzando tu presencia sin agresividad.",
-    "shortDescription": "Speaker Bluetooth portátil con sonido profesional y diseño premium personalizable que comunica compromiso con calidad y sostenibilidad en tu marca.",
+    "story": "El Speaker Bluetooth Bryson es una extensión de tu marca en reuniones, eventos y momentos compartidos con clientes y equipos. Su diseño cilíndrico, con acabado tipo bambú y tela, permite personalizarlo con tu logo, de modo que la marca viaja con cada cliente o colaborador que lo recibe. Es una opción para empresas tecnológicas, agencias creativas y consultorías en Ecuador que buscan un regalo de uso cotidiano. Puede acompañar presentaciones en salas de reunión, encuentros de networking y lanzamientos de productos, y su formato portátil mantiene la marca visible en espacios personales y profesionales.",
+    "shortDescription": "Speaker Bluetooth portátil de diseño cilíndrico con acabado tipo bambú y tela, personalizable con el logo de tu empresa.",
     "features": [
-      "Carcasa de aluminio reforzado con protección contra impactos, ideal para equipos en movimiento y entornos corporativos exigentes",
-      "Batería de larga duración (hasta 12 horas) con carga rápida USB-C, perfecta para jornadas de trabajo y eventos de múltiples horas",
-      "Conectividad Bluetooth 5.0 con rango estable de 30 metros, asegurando claridad en presentaciones y videoconferencias sin interferencias",
-      "Zona de personalización visible en la base para grabar logo empresarial sin afectar la estética premium del dispositivo"
+      "Diseño cilíndrico con acabado tipo bambú y tela, con correa.",
+      "Conectividad Bluetooth.",
+      "Personalización con el logo de tu empresa."
     ],
     "useCases": [
       "Regalos de cierre de negocios para socios y clientes clave en consultoría y servicios B2B, que usan el speaker en futuras reuniones y refuerzan la relación comercial",
@@ -24037,7 +24041,7 @@
     "name": "Speaker Bluetooth Retro Bamboo",
     "description": "Speaker Bluetooth Retro Bamboo con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/9923.jpg"
+      "/images/products/speaker-bluetooth-retro-bamboo-9923.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/9923.jpg",
     "seoTitle": "Speaker Bluetooth Retro Bamboo Personalizado Ecuador",
@@ -24047,18 +24051,17 @@
     "categoria": "Tecnología",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "story": "El Speaker Bluetooth Retro Bamboo es más que un dispositivo de audio. Es una pieza que funciona como embajador silencioso de tu marca en espacios donde vive tu audiencia: escritorios, salas de reuniones, hogares de clientes clave. Empresas de tecnología, agencias creativas y startups lo regalan en lanzamientos de productos y reconocimientos a empleados porque combina algo que se usa a diario con un diseño que invita a la conversación. El bamboo no es casualidad: los materiales ecológicos hablan de los valores de tu empresa sin necesidad de un discurso. Cuando alguien lo ve en una oficina o en casa, percibe una marca que piensa en sostenibilidad y buen gusto. Lo estratégico del acabado retro es que crea un efecto de pieza coleccionable, algo que la gente quiere tener visible. A diferencia de un bolígrafo que desaparece en un cajón, este speaker permanece en el escritorio, transmitiendo tu logo cada vez que alguien lo enciende. Con precio accesible en la categoría premium, ofrece un retorno de inversión real: máxima exposición de marca sin romper el presupuesto corporativo. Directores de marketing en Ecuador lo eligen porque funciona en fin de año, en motivación de equipos, en obsequios a socios clave.",
-    "shortDescription": "Speaker Bluetooth con cuerpo de bamboo, diseño retro y sonido nítido. Personaliza tu logo y regala funcionalidad que dura todo el año.",
+    "story": "El Speaker Bluetooth Retro Bamboo funciona como embajador de tu marca en escritorios, salas de reuniones y hogares de clientes. Empresas de tecnología, agencias creativas y startups pueden regalarlo en lanzamientos de productos y reconocimientos a empleados, porque combina un uso diario con un diseño que invita a la conversación. Su acabado tipo madera y su estilo retro lo convierten en un objeto que suele quedarse a la vista sobre el escritorio, mostrando tu logo cada vez que alguien lo usa. Es una opción para fin de año, motivación de equipos u obsequios a socios en Ecuador.",
+    "shortDescription": "Speaker Bluetooth Retro Bamboo con acabado tipo madera y diseño retro, personalizable con tu logo.",
     "features": [
-      "Cuerpo en bamboo natural con acabado retro que incrementa la visibilidad del logo en espacios de trabajo y hogares de clientes",
-      "Conectividad Bluetooth 5.0 con rango de hasta 10 metros y batería de hasta 8 horas de reproducción continua",
-      "Personalización de logo en área estratégica del dispositivo, visible desde cualquier ángulo de la oficina o escritorio",
-      "Certificación de sostenibilidad: material ecológico 100% biodegradable que alinea tu marca con valores ambientales"
+      "Acabado tipo madera con diseño retro.",
+      "Conectividad Bluetooth.",
+      "Personalización de logo en un área visible del dispositivo."
     ],
     "useCases": [
-      "Obsequio corporativo en lanzamientos de productos de startups y empresas tech, generando buzz visual en eventos y entre primeros adoptantes",
-      "Reconocimiento a empleados clave o celebración de fin de año, dejando un recuerdo tangible que permanece visible en espacios personales",
-      "Regalo estratégico a socios comerciales y clientes VIP en Ecuador, reforzando la relación sin parecer transaccional"
+      "Obsequio corporativo en lanzamientos de productos de startups y empresas tech",
+      "Reconocimiento a empleados clave o celebración de fin de año, dejando un recuerdo visible en espacios personales",
+      "Regalo a socios comerciales y clientes VIP en Ecuador"
     ],
     "keywords": "Speaker Bluetooth Retro Bamboo, regalo corporativo, Quito, parlante promocional, precio bomba",
     "last_ai_update": "2026-04-22T02:03:19Z"
@@ -25444,7 +25447,7 @@
     "name": "Aplausometro Manos - Produccion Nacional",
     "description": "Cotiza Aplausometro Manos - Produccion Nacional con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/6034.jpg"
+      "/images/products/aplausometro-manos-produccion-nacional-6034.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6034.jpg",
     "seoTitle": "Aplausometro Manos Personalizado | Ecuador",
@@ -26967,7 +26970,7 @@
       "Estuche de transporte para higiene y conveniencia."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9954.jpg"
+      "/images/products/pitillo-reutilizable-metalico-bamboo-9954.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Pitillo Reutilizable Metálico Bamboo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Pitillo Reutilizable Metálico Bamboo Personalizado | Ecuador",
@@ -26982,7 +26985,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:09:13Z"
+    "last_ai_update": "2026-04-20T03:09:13Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9954.jpg"
   },
   {
     "id": "econature-9252",
@@ -27157,7 +27161,7 @@
       "Superficie personalizable ideal para la impresión del logo o mensaje de su empresa."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10965.jpg"
+      "/images/products/set-de-destornilladores-paddle-10965.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Set de Destornilladores Paddle. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Set Destornilladores Paddle Personalizado | Ecuador",
@@ -27172,7 +27176,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:09:47Z"
+    "last_ai_update": "2026-04-20T03:09:47Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10965.jpg"
   },
   {
     "id": "precio-bomba-11052",
@@ -27443,7 +27448,7 @@
       "Superficie lisa óptima para la aplicación de logos o mensajes personalizados."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10528.jpg"
+      "/images/products/provider/ho-365.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Soporte en Silicona Para Cucharas de Cocina. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Soporte Silicona para Cucharas Cocina Personalizado | Ecuador",
@@ -27458,7 +27463,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:10:32Z"
+    "last_ai_update": "2026-04-20T03:10:32Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10528.jpg"
   },
   {
     "id": "precio-bomba-11049",
@@ -27474,7 +27480,7 @@
       "Connotación 'eco' que se alinea con prácticas empresariales sostenibles."
     ],
     "images": [
-      "https://cataprom.com/images/productos/11049.jpg"
+      "/images/products/destapador-con-navaja-eco-11049.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Destapador Con Navaja Eco. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Destapador Con Navaja Eco Personalizado | Ecuador",
@@ -27489,7 +27495,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:10:41Z"
+    "last_ai_update": "2026-04-20T03:10:41Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/11049.jpg"
   },
   {
     "id": "precio-bomba-10245",
@@ -27568,7 +27575,7 @@
       "Diseño ergonómico y ligero, ideal para uso prolongado."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10019.jpg"
+      "/images/products/boligrafo-jester-coffee-10019.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Jester Coffee. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Jester Coffee Personalizado | Ecuador",
@@ -27583,7 +27590,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:11:12Z"
+    "last_ai_update": "2026-04-20T03:11:12Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10019.jpg"
   },
   {
     "id": "juegos-10484",
@@ -27663,7 +27671,7 @@
       "Mecanismo retráctil de pulsador para uso cómodo y duradero."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9946.jpg"
+      "/images/products/boligrafo-maze-9946.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Maze. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Maze Personalizado | Regalo Promocional Ecuador",
@@ -27678,7 +27686,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:11:30Z"
+    "last_ai_update": "2026-04-20T03:11:30Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9946.jpg"
   },
   {
     "id": "precio-bomba-8052",
@@ -28247,7 +28256,7 @@
       "Superficie óptima para personalización con logos o mensajes mediante tampografía o serigrafía."
     ],
     "images": [
-      "https://cataprom.com/images/productos/11027.jpg"
+      "/images/products/regla-pop-it-11027.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Regla Pop it. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Regla Pop it Promocional Personalizada | Ecuador",
@@ -28262,7 +28271,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:37:58Z"
+    "last_ai_update": "2026-04-20T03:37:58Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/11027.jpg"
   },
   {
     "id": "precio-bomba-11058",
@@ -28310,7 +28320,7 @@
       "Tamaño optimizado (8.5 x 11.5 cm) para uso en eventos masivos."
     ],
     "images": [
-      "https://cataprom.com/images/productos/11059.jpg"
+      "/images/products/mini-libreta-darvi-11059.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Mini Libreta Darvi. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Mini Libreta Darvi Personalizada | Promocionales Ecuador",
@@ -28325,7 +28335,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:38:16Z"
+    "last_ai_update": "2026-04-20T03:38:16Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/11059.jpg"
   },
   {
     "id": "precio-bomba-11022",
@@ -28341,7 +28352,7 @@
       "Superficie apta para personalización con logo o mensaje empresarial."
     ],
     "images": [
-      "https://cataprom.com/images/productos/11022.jpg"
+      "/images/products/boligrafo-pebble-11022.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Pebble. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Pebble Personalizado | Ecuador",
@@ -28356,7 +28367,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:38:25Z"
+    "last_ai_update": "2026-04-20T03:38:25Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/11022.jpg"
   },
   {
     "id": "econature-10031",
@@ -28403,7 +28415,7 @@
       "Objeto práctico de uso diario para exposición constante de la marca."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10034.jpg"
+      "/images/products/boligrafo-rush-neon-10034.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolígrafo Rush Neón. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Rush Neón Personalizado | Promocionales Ecuador",
@@ -28418,7 +28430,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:38:42Z"
+    "last_ai_update": "2026-04-20T03:38:42Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10034.jpg"
   },
   {
     "id": "precio-bomba-8910",
@@ -28562,7 +28575,7 @@
       "Base adaptable para uso en escritorio o superficies metálicas."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9636.jpg"
+      "/images/products/soporte-magnetico-para-moviles-aluminio-9636.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Soporte Magnético Para Móviles Aluminio. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Soporte Magnético Móviles Aluminio Personalizado | Ecuador",
@@ -28577,7 +28590,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:39:25Z"
+    "last_ai_update": "2026-04-20T03:39:25Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9636.jpg"
   },
   {
     "id": "precio-bomba-9662",
@@ -29100,15 +29114,14 @@
     "slug": "speaker-bluetooth-tanner-rpet-10491",
     "categoryId": "precio-bomba",
     "shortDescription": "Altavoz Bluetooth moderno y sostenible, ideal para fortalecer conexiones y proyectar una imagen de marca consciente en Ecuador.",
-    "story": "En el competitivo mercado actual, fortalecer la conexión con clientes y reconocer el esfuerzo de su equipo es clave para el éxito de su empresa en Ecuador. Imagine un regalo corporativo que no solo sea práctico y moderno, sino que también refleje los valores de su marca. El Speaker Bluetooth Tanner Rpet es esa solución. Su diseño contemporáneo y su calidad de sonido envolvente lo convierten en el compañero ideal para el día a día, asegurando que su logo o mensaje esté presente en momentos de disfrute y productividad. Es más que un simple altavoz; es un recordatorio constante de la consideración y el aprecio que su empresa tiene por sus audiencias.\n\nEste altavoz promocional va un paso más allá al integrar la sostenibilidad en su ADN. Fabricado con plástico reciclado (Rpet), el Speaker Tanner Rpet le permite a su marca comunicar un compromiso tangible con el medio ambiente, una diferenciación cada vez más valorada por consumidores y colaboradores. Desde el cierre de un negocio importante hasta un kit de bienvenida para un nuevo talento, este speaker se adapta a diversas estrategias, generando visibilidad de marca y un impacto positivo. Empresas de tecnología, startups, retailers o agencias de marketing ya lo eligen para lanzamientos de productos o regalos de fin de año, proyectando una imagen consciente e innovadora.\n\nSu portabilidad y durabilidad garantizan que la exposición de su marca sea prolongada y positiva. Cada vez que alguien disfrute de su música o un podcast con el Speaker Tanner Rpet, su empresa estará generando una experiencia memorable y consolidando la preferencia de marca. Es un regalo que no solo se usa, sino que se valora por su funcionalidad moderna y el potente mensaje de sostenibilidad que su empresa comparte.",
+    "story": "En el mercado actual, fortalecer la conexión con clientes y reconocer el esfuerzo de su equipo es clave para su empresa en Ecuador. El Speaker Bluetooth Tanner Rpet es un regalo corporativo práctico y de diseño contemporáneo, que mantiene su logo o mensaje presente en momentos de disfrute y productividad.\n\nEste altavoz promocional incorpora material reciclado RPET, lo que permite a su marca comunicar un compromiso con el medio ambiente. Desde el cierre de un negocio hasta un kit de bienvenida para un nuevo talento, se adapta a diversas estrategias de visibilidad de marca. Empresas de tecnología, startups, retailers o agencias de marketing pueden elegirlo para lanzamientos de productos o regalos de fin de año.\n\nSu formato compacto y portátil ayuda a que la marca permanezca a la vista cada vez que alguien escucha música o un podcast.",
     "features": [
-      "Fabricado con plástico Rpet (reciclado), comunicando un compromiso ambiental.",
-      "Conectividad Bluetooth 5.0 para una transmisión de audio estable y eficiente.",
-      "Batería recargable de larga duración para horas de reproducción ininterrumpida.",
-      "Tamaño compacto y diseño ligero para una máxima portabilidad."
+      "Incorpora material reciclado RPET.",
+      "Conectividad Bluetooth.",
+      "Tamaño compacto para facilitar su transporte."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10491.jpg"
+      "/images/products/speaker-bluetooth-tanner-rpet-10491.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Speaker Bluetooth Tanner Rpet. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Speaker Bluetooth Tanner Rpet | Regalos Corporativos Ecuador",
@@ -29123,7 +29136,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:41:52Z"
+    "last_ai_update": "2026-04-20T03:41:52Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10491.jpg"
   },
   {
     "id": "precio-bomba-10495",
@@ -29716,7 +29730,7 @@
       "Superficie personalizable que asegura que el mensaje de su empresa destaque con brillo."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9154.jpg"
+      "/images/products/bolsa-metalizada-hologram-9154.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bolsa Metalizada Hologram. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolsa Metalizada Hologram Personalizada | KS Promocionales",
@@ -29731,7 +29745,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:44:47Z"
+    "last_ai_update": "2026-04-20T03:44:47Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9154.jpg"
   },
   {
     "id": "precio-bomba-9816",
@@ -29907,7 +29922,7 @@
       "Superficie personalizable para una exposición continua del logo de tu empresa."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9468.jpg"
+      "/images/products/klean-antibacteriano-oferta-9468.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Klean Antibacteriano Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Klean Antibacteriano Oferta Personalizado | Ecuador",
@@ -29922,7 +29937,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:45:37Z"
+    "last_ai_update": "2026-04-20T03:45:37Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9468.jpg"
   },
   {
     "id": "econature-9855",
@@ -29970,7 +29986,7 @@
       "Área de personalización amplia en el cuerpo para el logo o mensaje de la empresa."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9482.jpg"
+      "/images/products/boligrafo-ventura-spray-antibacteriano-oferta-9482.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Boligrafo Ventura Spray Antibacteriano Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bolígrafo Ventura Spray Antibacteriano Oferta | Ecuador",
@@ -29985,7 +30001,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:45:53Z"
+    "last_ai_update": "2026-04-20T03:45:53Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9482.jpg"
   },
   {
     "id": "antimicrobianos-9611",
@@ -30706,7 +30723,7 @@
       "Diseño compacto y ligero, con estuche resistente para fácil transporte."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10055.jpg"
+      "/images/products/set-de-herramientas-para-bicicleta-gearx-oferta-10055.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Set de Herramientas Para Bicicleta Gearx Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Set Herramientas Bicicleta Gearx Oferta | Ecuador",
@@ -30721,7 +30738,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:49:13Z"
+    "last_ai_update": "2026-04-20T03:49:13Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10055.jpg"
   },
   {
     "id": "iluminacion-10197",
@@ -31110,21 +31128,20 @@
     "name": "Botilito Plástico Galaxy 900ml - Producción Nacional",
     "slug": "botilito-plastico-galaxy-900ml-produccion-nacional-7890",
     "categoryId": "tomatodos-botilitos",
-    "shortDescription": "Botilito Galaxy 900ml fabricado en Ecuador con capacidad ideal para deportistas. Personaliza con tu logo y fortalece la identidad de tu marca.",
-    "story": "El Botilito Plástico Galaxy de 900ml es la solución perfecta para empresas ecuatorianas que buscan promocionar su marca. Con producción nacional garantizada, permite grabar tu logo y crear una herramienta de hidratacion que acompañe a tus clientes en actividades diarias. Ideal para regalos corporativos que generan recordacion.",
+    "shortDescription": "Botilito Galaxy de 900 ml en PVC atóxico, con capacidad ideal para deportistas. Personaliza con tu logo y fortalece la identidad de tu marca.",
+    "story": "El Botilito Plástico Galaxy de 900 ml es una solución para empresas que buscan promocionar su marca. Permite imprimir tu logo en tampografía y crear una herramienta de hidratación que acompañe a tus clientes en sus actividades diarias. Ideal para regalos corporativos que generan recordación.",
     "features": [
-      "Capacidad de 900ml optimizada para hidratacion diaria",
-      "Produccion 100% nacional con control de calidad Ecuador",
-      "Personalizacion de logo con tecnicas de serigrafía y grabado",
-      "Material plastico resistente a uso intenso y clima tropical",
-      "Diseño ergonomico Galaxy con colores atractivos"
+      "Capacidad de 900 ml",
+      "Botilito en PVC atóxico",
+      "Medidas: 23 cm de alto x 7,8 cm de diámetro",
+      "Personalización del logo en tampografía, área de marca de 4 cm"
     ],
     "images": [
       "/images/products/mu-144.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Plástico Galaxy 900ml - Producción Nacional. ¿Podrían enviarme información sobre personalización y precios?",
-    "seoTitle": "Botilito Galaxy 900ml Personalizado - Produccion Ecuador",
-    "seoDescription": "Botilito plastico 900ml de produccion nacional. Personaliza con tu logo para promociones corporativas en Ecuador. Ideal para fortalecer marca.",
+    "seoTitle": "Botilito Galaxy 900ml Personalizado | Ecuador",
+    "seoDescription": "Botilito plástico Galaxy de 900 ml en PVC atóxico. Personaliza con tu logo para promociones corporativas en Ecuador. Ideal para fortalecer marca.",
     "keywords": "botilito personalizado Ecuador, botilito plastico 900ml, tomatodos con logo, productos promocionales corporativos, hidratacion personalizada",
     "useCases": [
       "Regalos corporativos para empresas ecuatorianas que buscan fortalecer presencia de marca",
@@ -31313,24 +31330,24 @@
     "name": "Botilito en Pet Tiffany 680ml -produccion Nacional",
     "slug": "botilito-en-pet-tiffany-680ml-produccion-nacional-9354",
     "categoryId": "tomatodos-botilitos",
-    "shortDescription": "Botilito PET 680ml de fabricacion ecuatoriana con personalizacion de marca para empresas que buscan posicionar su identidad corporativa.",
+    "shortDescription": "Botilito Tiffany de 680 ml en PET libre de BPA, con personalización de marca para empresas que buscan posicionar su identidad corporativa.",
     "story": "Fortalece la presencia de tu marca ecuatoriana con botilitos de 680ml personalizados en PET. Ideal para empresas que desean entregar obsequios corporativos funcionales a empleados y clientes, promoviendo hidratacion diaria y visibilidad de logo en todo momento.",
     "features": [
-      "Capacidad de 680ml optimizada para uso diario",
-      "Material PET resistente y transparente de produccion nacional",
-      "Personalizacion de logo y diseño empresarial en toda la superficie",
-      "Tapa segura y ergonomica para llevar a cualquier lugar",
-      "Reutilizable y amigable con el ambiente corporativo"
+      "Capacidad de 680 ml",
+      "PET libre de BPA, atóxico, reciclable y reutilizable",
+      "Apto solo para bebidas frías; no lavar con agua caliente",
+      "Medidas: 20,5 cm de alto x 6 cm de diámetro",
+      "Personalización del logo en tampografía, área de marca de 5 cm"
     ],
     "images": [
       "/images/products/mu-246.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito en Pet Tiffany 680ml -produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
-    "seoTitle": "Botilito PET 680ml Personalizado | Produccion Nacional Ecuador",
-    "seoDescription": "Botilito 680ml en PET con personalizacion de marca. Fabricado en Ecuador. Perfecto como obsequio corporativo y promocional para empresas.",
+    "seoTitle": "Botilito PET Tiffany 680ml Personalizado | Ecuador",
+    "seoDescription": "Botilito Tiffany de 680 ml en PET libre de BPA, con personalización de marca. Perfecto como obsequio corporativo y promocional para empresas.",
     "keywords": "botilito personalizado Ecuador, tomatodos PET 680ml, obsequios corporativos, botellas con logo, productos promocionales Quito",
     "useCases": [
-      "Empresas ecuatorianas que necesitan obsequios corporativos duraderos con marca impresa",
+      "Empresas ecuatorianas que necesitan obsequios corporativos con marca impresa",
       "Equipos deportivos y fitness que desean hidratacion con identidad visual propia",
       "Negocios locales que buscan fortalecer lealtad de clientes mediante articulos utiles y reutilizables"
     ],
@@ -31347,22 +31364,22 @@
     "name": "Botilito en Pet Capri 750ml - Produccion Nacional",
     "slug": "botilito-en-pet-capri-750ml-produccion-nacional-9356",
     "categoryId": "tomatodos-botilitos",
-    "shortDescription": "Botilito Pet Capri 750ml fabricado en Ecuador. Hidratacion diaria con personalizacion de marca. Ideal para empresas que refuerzan identidad corporativa.",
-    "story": "Fortalece la presencia de tu marca en Ecuador con nuestro botilito de 750ml producido nacionalmente. Personaliza con tu logo y distribuye entre clientes y empleados. Calidad premium con produccion local que respalda negocios ecuatorianos.",
+    "shortDescription": "Botilito Capri de 750 ml en PET libre de BPA, para bebidas frías. Personalizable con tu logo; ideal para empresas que refuerzan su identidad corporativa.",
+    "story": "Fortalece la presencia de tu marca con este botilito de 750 ml en PET. Personalízalo con tu logo y distribúyelo entre clientes y empleados. Es reutilizable y reciclable, y está indicado solo para bebidas frías.",
     "features": [
-      "Capacidad de 750ml optimizada para hidratacion diaria",
-      "Fabricacion nacional con materiales Pet de alta durabilidad",
-      "Personalizacion de logo y diseno segun identidad corporativa",
-      "Botellas reutilizables que refuerzan compromiso ambiental de marca",
-      "Minimos accesibles para pequenas y medianas empresas Ecuador"
+      "Capacidad de 750 ml",
+      "PET libre de BPA, atóxico, reciclable y reutilizable",
+      "Apto solo para bebidas frías; no lavar con agua caliente",
+      "Medidas: 22 cm de alto x 7 cm de diámetro",
+      "Personalización del logo en tampografía, área de marca de 5 cm"
     ],
     "images": [
       "/images/products/mu-248.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito en Pet Capri 750ml - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Botilito Pet Capri 750ml Personalizado Ecuador - Hidratacion Corporativa",
-    "seoDescription": "Botilito 750ml producido en Ecuador con personalizacion de logo. Ideal para gifting corporativo, hidratacion diaria y fortalecer marca en mercado local.",
-    "keywords": "botilito personalizado Ecuador, tomatodos 750ml, botellas corporativas, hidratacion marca, produccion nacional",
+    "seoDescription": "Botilito Capri de 750 ml en PET libre de BPA, personalizado con tu logo. Ideal para regalos corporativos y para fortalecer tu marca.",
+    "keywords": "botilito personalizado Ecuador, tomatodos 750ml, botellas corporativas, hidratacion marca",
     "useCases": [
       "Regalos corporativos para clientes en eventos empresariales Ecuador",
       "Merchandising personalizado para equipos de trabajo y empleados",
@@ -31716,7 +31733,7 @@
       "Área estratégica para la personalización del logo, asegurando visibilidad constante de la marca."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13291.jpg"
+      "/images/products/maletin-compacto-soccer-cup-13291.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Maletin Compacto Soccer Cup. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Maletín Compacto Soccer Cup Personalizado | Ecuador",
@@ -31731,7 +31748,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T03:53:46Z"
+    "last_ai_update": "2026-04-20T03:53:46Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13291.jpg"
   },
   {
     "id": "juegos-13435",
@@ -33120,7 +33138,7 @@
       "Diseño compacto y moderno que optimiza el espacio de trabajo."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10467.jpg"
+      "/images/products/cargador-inalambrico-con-lampara-flex-oferta-10467.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cargador Inalámbrico Con Lámpara Flex - Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cargador Inalámbrico Con Lámpara Flex - Oferta Ecuador",
@@ -33135,7 +33153,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:00:11Z"
+    "last_ai_update": "2026-04-20T04:00:11Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10467.jpg"
   },
   {
     "id": "iluminacion-10374",
@@ -33917,20 +33936,21 @@
     "name": "Vaso Pitillo Balon 720ml-produccion Nacional",
     "slug": "vaso-pitillo-balon-720ml-produccion-nacional-4094",
     "categoryId": "vasos-personalizados",
-    "shortDescription": "Vaso Pitillo Balon 720ml fabricado en Ecuador. Personaliza con tu logo y fortalece la identidad de tu marca con cada sorbo.",
-    "story": "Conecta emocionalmente con tu audiencia ecuatoriana mediante vasos personalizados con diseño balón. Este vaso de 720ml combina producción nacional con alta funcionalidad, permitiendo que tu marca viaje en manos de clientes satisfechos. Ideal para campañas promocionales que generan impacto duradero.",
+    "shortDescription": "Vaso Pitillo Balón de 720 ml en polietileno, con tapa y pitillo de polipropileno. Personaliza con tu logo y fortalece la identidad de tu marca.",
+    "story": "Conecta con tu audiencia mediante vasos personalizados con diseño balón. Este vaso de 720 ml con tapa y pitillo permite que tu marca viaje en manos de tus clientes. Ideal para campañas promocionales.",
     "features": [
-      "Capacidad de 720ml optimizada para bebidas frías y calientes",
-      "Diseño balón ergonomico con area personalizable para logos empresariales",
-      "Fabricacion 100 por ciento nacional con estandares de calidad Ecuador"
+      "Capacidad de 720 ml",
+      "Recipiente en polietileno con tapa y pitillo de polipropileno",
+      "Medidas: 20 cm de alto x 6,5 cm de diámetro",
+      "Personalización del logo en tampografía, área de marca de 4 cm"
     ],
     "images": [
       "/images/products/va-136..jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Vaso Pitillo Balon 720ml-produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
-    "seoTitle": "Vasos Pitillo Balon 720ml Personalizados - Produccion Ecuador",
-    "seoDescription": "Vasos balón 720ml personalizados con tu logo. Fabricacion nacional ecuatoriana ideal para promocionar tu marca con funcionalidad.",
-    "keywords": "vasos personalizados Ecuador, vasos balon 720ml, vasos con logo Ecuador, promocionales nacionales, vasos ergonomicos",
+    "seoTitle": "Vasos Pitillo Balón 720ml Personalizados | Ecuador",
+    "seoDescription": "Vasos balón de 720 ml con tapa, pitillo y tu logo personalizado. Ideales para promocionar tu marca en eventos y campañas.",
+    "keywords": "vasos personalizados Ecuador, vasos balon 720ml, vasos con logo Ecuador, vasos con pitillo",
     "useCases": [
       "Regalos corporativos personalizados para empresas ecuatorianas",
       "Merchandising de eventos deportivos y festivales locales",
@@ -35871,7 +35891,7 @@
       "Fabricación nacional que asegura tiempos de entrega rápidos y logística eficiente."
     ],
     "images": [
-      "https://cataprom.com/images/productos/2547.jpg"
+      "/images/products/portatacos-frost-con-portatarjetas-produccion-nacional-2547.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Portatacos Frost Con Portatarjetas - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Portatacos Frost Con Portatarjetas Personalizado | Ecuador",
@@ -35886,7 +35906,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:13:31Z"
+    "last_ai_update": "2026-04-20T04:13:31Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/2547.jpg"
   },
   {
     "id": "medicos-7491",
@@ -36927,15 +36948,14 @@
     "slug": "speaker-bluetooth-soccer-man-nuevo-13389",
     "categoryId": "tecnologia",
     "shortDescription": "Altavoz Bluetooth con diseño de futbolista que conecta la pasión por el fútbol con la tecnología, ideal para fortalecer lazos en Ecuador.",
-    "story": "En el dinámico mundo empresarial de Ecuador, donde la lealtad y el reconocimiento son pilares fundamentales, el Speaker Bluetooth Soccer Man Nuevo se erige como un obsequio promocional con un encanto único. Su diseño lúdico, inspirado en la innegable pasión por el fútbol que une a nuestras regiones, lo convierte en una herramienta excepcional para fortalecer lazos y agradecer la fidelidad de clientes y empleados. Imagínelo como un incentivo estrella en campañas de marketing, un detalle distintivo en eventos deportivos corporativos o el regalo perfecto para celebrar el cierre de un negocio exitoso. Su integración en el ecosistema corporativo es fluida, funcionando como un recordatorio constante de su marca en el día a día de quienes lo reciben, fusionando la funcionalidad tecnológica con un elemento cultural profundamente arraigado.\n\nEmpresas de diversos sectores, desde las tecnológicas y de servicios hasta bancos y aseguradoras, buscan constantemente maneras de conectar emocionalmente con su público. Este altavoz portátil, con su potencia de sonido sorprendente para su tamaño, logra justamente eso. Es ideal para animar cualquier reunión informal, llevar la música a cualquier rincón de la oficina o incluso el hogar, asegurando que su marca permanezca presente de manera constante y positiva. Al elegir el Speaker Bluetooth Soccer Man Nuevo, su empresa no solo entrega un artículo de calidad y funcionalidad tecnológica, sino también un trozo de nuestra identidad cultural, garantizando que el obsequio sea valorado, exhibido y, lo más importante, utilizado. Es la estrategia perfecta para mantener su marca en la mente de sus colaboradores y clientes de una forma memorable y efectiva.",
+    "story": "En el mundo empresarial de Ecuador, donde la lealtad y el reconocimiento son importantes, el Speaker Bluetooth Soccer Man Nuevo es un obsequio promocional con diseño de futbolista. Su estilo lúdico, inspirado en la pasión por el fútbol, lo convierte en una opción para agradecer a clientes y colaboradores, como incentivo en campañas de marketing, como detalle en eventos deportivos corporativos o para celebrar el cierre de un negocio.\n\nEmpresas de tecnología, servicios, bancos y aseguradoras buscan maneras de conectar emocionalmente con su público. Este altavoz portátil puede animar reuniones informales o acompañar la música en la oficina o en casa, manteniendo su marca presente. Con el Speaker Bluetooth Soccer Man Nuevo, su empresa entrega un artículo funcional y un guiño a la afición futbolera.",
     "features": [
-      "Diseño temático de futbolista de PVC",
-      "Conectividad Bluetooth 5.0 para emparejamiento rápido",
-      "Batería recargable de larga duración (hasta 4 horas de reproducción)",
-      "Sonido potente y claro para un tamaño compacto"
+      "Diseño temático de futbolista.",
+      "Conectividad Bluetooth.",
+      "Formato compacto."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13389.jpg"
+      "/images/products/speaker-bluetooth-soccer-man-nuevo-13389.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Speaker Bluetooth Soccer Man Nuevo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Speaker Bluetooth Soccer Man Nuevo Personalizado | Ecuador",
@@ -36950,7 +36970,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:18:31Z"
+    "last_ai_update": "2026-04-20T04:18:31Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13389.jpg"
   },
   {
     "id": "novedades-6313",
@@ -37033,7 +37054,7 @@
       "Compatibilidad universal con smartphones habilitados para carga Qi."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13541.jpg"
+      "/images/products/cargador-inalambrico-element-nuevo-13541.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cargador Inalámbrico Element Nuevo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cargador Inalámbrico Element Nuevo Personalizado | Ecuador",
@@ -37048,7 +37069,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:18:57Z"
+    "last_ai_update": "2026-04-20T04:18:57Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13541.jpg"
   },
   {
     "id": "novedades-13542",
@@ -37194,7 +37216,7 @@
       "Batería recargable de larga duración para horas de entretenimiento ininterrumpido."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13276.jpg"
+      "/images/products/speaker-bluetooth-soccer-ball-13276.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Speaker Bluetooth Soccer Ball. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Speaker Bluetooth Soccer Ball Personalizado | Ecuador",
@@ -37211,7 +37233,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:19:48Z"
+    "last_ai_update": "2026-04-20T04:19:48Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13276.jpg"
   },
   {
     "id": "novedades-13277",
@@ -37291,7 +37314,7 @@
       "Mantiene la temperatura de las bebidas por más tiempo."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13313.jpg"
+      "/images/products/mug-metalico-vinga-eco-350-ml-13313.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Mug Metálico Vinga Eco 350 ml. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Mug Metálico Vinga Eco 350 ml Personalizado | Ecuador",
@@ -37306,7 +37329,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:20:13Z"
+    "last_ai_update": "2026-04-20T04:20:13Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13313.jpg"
   },
   {
     "id": "novedades-13314",
@@ -37485,7 +37509,7 @@
       "Puerto USB-C para una conexión de energía moderna y reversible."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13328.jpg"
+      "/images/products/cargador-inalambrico-heston-13328.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cargador Inalambrico Heston. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cargador Inalámbrico Heston Personalizado | Ecuador",
@@ -37500,7 +37524,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:21:02Z"
+    "last_ai_update": "2026-04-20T04:21:02Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13328.jpg"
   },
   {
     "id": "novedades-13329",
@@ -37969,7 +37994,7 @@
       "Superficie apta para marcaje preciso del logo, manteniendo su visibilidad por más tiempo."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13258.jpg"
+      "/images/products/llavero-destapador-motorbike-13258.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Llavero Destapador Motorbike. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Llavero Destapador Motorbike Personalizado | Ecuador",
@@ -37984,7 +38009,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:23:11Z"
+    "last_ai_update": "2026-04-20T04:23:11Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13258.jpg"
   },
   {
     "id": "novedades-13259",
@@ -38561,7 +38587,7 @@
       "Construcción duradera para uso diario intensivo."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13390.jpg"
+      "/images/products/cable-multicargador-spectra-13390.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cable Multicargador Spectra. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cable Multicargador Spectra Personalizado | Ecuador",
@@ -38576,7 +38602,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:25:50Z"
+    "last_ai_update": "2026-04-20T04:25:50Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13390.jpg"
   },
   {
     "id": "novedades-13391",
@@ -38688,7 +38715,7 @@
       "Permite múltiples ángulos de visión para videollamadas y consumo de contenido."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13397.jpg"
+      "/images/products/soporte-para-celular-magmount-eco-13397.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Soporte Para Celular Magmount Eco. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Soporte Para Celular Magmount Eco Personalizado | Ecuador",
@@ -38704,7 +38731,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:26:24Z"
+    "last_ai_update": "2026-04-20T04:26:24Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13397.jpg"
   },
   {
     "id": "novedades-13388",
@@ -38847,7 +38875,7 @@
       "Cierre seguro que previene derrames."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13368.jpg"
+      "/images/products/portacomidas-novus-13368.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Portacomidas Novus. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Portacomidas Novus Personalizado | Regalos Corporativos Ecuador",
@@ -38862,7 +38890,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:27:19Z"
+    "last_ai_update": "2026-04-20T04:27:19Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13368.jpg"
   },
   {
     "id": "novedades-13369",
@@ -38878,7 +38907,7 @@
       "Superficie personalizable, perfecta para exhibir el logo o mensaje de tu empresa de forma duradera."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13369.jpg"
+      "/images/products/portacomidas-triton-13369.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Portacomidas Triton. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Portacomidas Triton Promocional | Ecuador",
@@ -38893,7 +38922,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:27:28Z"
+    "last_ai_update": "2026-04-20T04:27:28Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13369.jpg"
   },
   {
     "id": "novedades-13370",
@@ -38909,7 +38939,7 @@
       "Compartimento principal amplio para diversas preparaciones."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13370.jpg"
+      "/images/products/portacomidas-jolt-13370.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Portacomidas Jolt. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Portacomidas Jolt Personalizado | Regalos Corporativos Ecuador",
@@ -38924,7 +38954,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:27:36Z"
+    "last_ai_update": "2026-04-20T04:27:36Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13370.jpg"
   },
   {
     "id": "novedades-13371",
@@ -39133,7 +39164,7 @@
       "Controles integrados para gestión de música y llamadas."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13385.jpg"
+      "/images/products/audifonos-bluetooth-soccer-ball-13385.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Audífonos Bluetooth Soccer Ball. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Audífonos Bluetooth Soccer Ball Personalizados | Ecuador",
@@ -39148,7 +39179,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:28:34Z"
+    "last_ai_update": "2026-04-20T04:28:34Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13385.jpg"
   },
   {
     "id": "novedades-13404",
@@ -39899,31 +39931,31 @@
     "name": "Speaker Bluetooth Bambino 3-1",
     "slug": "speaker-bluetooth-bambino-3-1-13470",
     "categoryId": "tecnologia",
-    "shortDescription": "El Speaker Bambino 3-1, con su diseño de bambú, es un regalo tecnológico que combina audio, carga inalámbrica y soporte, ideal para impulsar su marca.",
-    "story": "En el dinámico entorno empresarial de Ecuador, donde la distinción es clave, los regalos corporativos trascienden el simple obsequio para convertirse en poderosas herramientas de conexión. El Speaker Bluetooth Bambino 3-1 emerge como una solución innovadora que va más allá de lo convencional, proyectando modernidad y aprecio. Imaginen a sus directores de marketing, gerentes de RRHH o emprendedores entregando un detalle que no solo es funcional, sino que también comunica una conciencia de marca sofisticada. Este dispositivo, con su diseño de bambú natural, se desmarca de los gadgets promocionales genéricos, ofreciendo un toque de sostenibilidad y diseño que resuena con los valores de las empresas actuales, desde startups tecnológicas en Cuenca hasta corporaciones tradicionales en Guayaquil.\n\nSu verdadera magia reside en su versatilidad. Este Speaker 3-1 no es solo un altavoz que ambienta reuniones o espacios de trabajo; es también un cargador inalámbrico que mantiene los dispositivos listos y un soporte para teléfono que facilita videollamadas y consumo de contenido. Esta triple funcionalidad lo convierte en un compañero indispensable en el día a día, garantizando que el logo de su empresa, grabado con precisión, esté siempre presente en la mente de sus clientes y colaboradores. Ya sea en un evento de lanzamiento de producto en, una feria comercial en Quito o como un incentivo en un programa de reconocimiento, el Speaker Bambino 3-1 se integra perfectamente, generando un impacto duradero y positivo. Es la elección perfecta para empresas que buscan fortalecer su marca a través de regalos de calidad que reflejen innovación y una conexión genuina.",
+    "shortDescription": "El Speaker Bambino 3-1, con acabado de bambú, combina altavoz Bluetooth, cargador inalámbrico y pantalla con la hora.",
+    "story": "En el entorno empresarial de Ecuador, los regalos corporativos pueden convertirse en herramientas de conexión. El Speaker Bluetooth Bambino 3-1 se aparta de los gadgets promocionales genéricos con su acabado de bambú y un diseño para escritorio o mesa de noche, desde startups tecnológicas en Cuenca hasta corporaciones en Guayaquil.\n\nAdemás de altavoz Bluetooth, incorpora un cargador inalámbrico y una pantalla que muestra la hora. Con el logo de su empresa, el Speaker Bambino 3-1 encaja en eventos de lanzamiento, ferias comerciales en Quito o programas de reconocimiento.",
     "features": [
-      "Diseño con acabado en bambú natural para una estética moderna y sostenible.",
-      "Función 3 en 1: altavoz Bluetooth, cargador inalámbrico y soporte para teléfono.",
-      "Conectividad Bluetooth 5.0 para una transmisión de audio estable y de calidad.",
-      "Batería de larga duración integrada, permitiendo horas de reproducción continua."
+      "Acabado en bambú.",
+      "Función 3 en 1: altavoz Bluetooth, cargador inalámbrico y pantalla con la hora.",
+      "Conectividad Bluetooth."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13470.jpg"
+      "/images/products/speaker-bluetooth-bambino-3-1-13470.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Speaker Bluetooth Bambino 3-1. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Speaker Bluetooth Bambino 3-1 Personalizado | Ecuador",
-    "seoDescription": "Personaliza tu Speaker Bambino 3-1 en Ecuador. Regalos corporativos únicos y funcionales para impactar a tus clientes. ¡Cotiza ahora!",
+    "seoDescription": "Personaliza tu Speaker Bambino 3-1 en Ecuador. Regalo corporativo funcional con altavoz Bluetooth y cargador inalámbrico. ¡Cotiza ahora!",
     "keywords": "Speaker Bluetooth Bambino 3-1, novedades, regalos corporativos, Quito, speakers bluetooth",
     "useCases": [
-      "Obsequio de fin de año para clientes estratégicos, reforzando la lealtad y visibilidad de marca.",
-      "Incentivo en programas de reconocimiento para colaboradores, fomentando el compromiso y la productividad.",
-      "Regalo corporativo en ferias comerciales o eventos de lanzamiento de producto, captando la atención y generando leads calificados."
+      "Obsequio de fin de año para clientes estratégicos",
+      "Incentivo en programas de reconocimiento para colaboradores",
+      "Regalo corporativo en ferias comerciales o eventos de lanzamiento de producto"
     ],
     "featured": false,
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:32:10Z"
+    "last_ai_update": "2026-04-20T04:32:10Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13470.jpg"
   },
   {
     "id": "novedades-13471",
@@ -40070,7 +40102,7 @@
       "Permite cargar varios equipos simultáneamente desde una única fuente."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13476.jpg"
+      "/images/products/cable-multicargador-voss-13476.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cable Multicargador Voss. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cable Multicargador Voss Personalizado | Ecuador",
@@ -40086,7 +40118,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:32:53Z"
+    "last_ai_update": "2026-04-20T04:32:53Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13476.jpg"
   },
   {
     "id": "novedades-13478",
@@ -40711,16 +40744,19 @@
     "name": "Paraguas Easyroll 23",
     "slug": "paraguas-easyroll-23-13285",
     "categoryId": "paraguas",
-    "shortDescription": "El Easyroll 23 es el paraguas corporativo que protege del clima y expone tu marca de forma ingeniosa y constante.",
-    "story": "En ciudades con un clima tan cambiante como Quito, Guayaquil, un paraguas no es solo un objeto, es una necesidad. Y precisamente por eso, el paraguas Easyroll 23 se convierte en una herramienta de marketing B2B excepcionalmente efectiva. Imagina a tus clientes, socios o colaboradores, protegidos de una lluvia inesperada mientras tu logo se exhibe discretamente, pero de forma constante. Este producto no solo ofrece resguardo; brinda una solución práctica que se integra naturalmente en el día a día de tus stakeholders, fortaleciendo el recuerdo de tu marca con cada uso. Es un regalo que demuestra consideración y utilidad, elementos clave para construir relaciones empresariales duraderas.\n\nEl verdadero valor del Easyroll 23 radica en su capacidad para generar visibilidad a largo plazo y proyectar una imagen moderna y atenta a los detalles. Su diseño innovador, con un sistema de cierre que evita mojar el entorno al guardarlo, es un diferenciador que sorprende positivamente al usuario. Piensa en el impacto en un evento corporativo, una feria o un lanzamiento de producto: no solo estás entregando un obsequio, estás ofreciendo una experiencia de uso superior. Este paraguas no se queda guardado; se usa, se aprecia, con cada apertura, mantiene tu marca presente y valorada, convirtiéndose en un embajador silencioso de tu negocio en las calles de Ecuador.",
+    "shortDescription": "El Easyroll 23 es un paraguas plegable de apertura y cierre automático, personalizable con el logo de tu empresa.",
+    "story": "En ciudades con un clima tan cambiante como Quito y Guayaquil, un paraguas es un objeto de uso frecuente. Por eso el paraguas Easyroll 23 funciona como herramienta de marketing B2B: tus clientes, socios o colaboradores se protegen de una lluvia inesperada mientras tu logo queda a la vista. Es un regalo práctico que se integra en el día a día de quien lo recibe y refuerza el recuerdo de tu marca.\n\nEl Easyroll 23 es un paraguas plegable de 23 pulgadas en poliéster pongee, con apertura y cierre automático, herraje metálico y fibra de vidrio, sistema antibrisa y mango plástico. Incluye un velcro ajustable en lycra que permite enrollarlo con facilidad. Se personaliza mediante técnica Screen para paraguas y es una opción para eventos corporativos, ferias o lanzamientos de producto en Ecuador.",
     "features": [
-      "Sistema de cierre invertido que minimiza el goteo al guardarlo.",
-      "Diseño compacto ideal para transportar en entornos urbanos.",
-      "Amplia superficie de marcaje para el logo o mensaje de la empresa.",
-      "Estructura resistente al viento para mayor durabilidad."
+      "Medida de 23 pulgadas.",
+      "Paraguas plegable en poliéster pongee.",
+      "Apertura y cierre automático.",
+      "Herraje metálico y fibra de vidrio, con sistema antibrisa.",
+      "Velcro ajustable en lycra que permite enrollarlo con facilidad.",
+      "Mango plástico.",
+      "Personalización mediante técnica Screen para paraguas."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13285.jpg"
+      "/images/products/paraguas-easyroll-23-13285.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Paraguas Easyroll 23. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Paraguas Easyroll 23 Personalizado | Ecuador",
@@ -40735,7 +40771,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:35:47Z"
+    "last_ai_update": "2026-04-20T04:35:47Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13285.jpg"
   },
   {
     "id": "novedades-13233",
@@ -41487,7 +41524,7 @@
       "Materiales resistentes y duraderos que transmiten calidad y elegancia en cada uso."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13341.jpg"
+      "/images/products/morral-backpack-circuit-urban-travel-13341.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Morral Backpack Circuit Urban Travel. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Morral Backpack Circuit Urban Travel Personalizado | Ecuador",
@@ -41502,7 +41539,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:39:12Z"
+    "last_ai_update": "2026-04-20T04:39:12Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13341.jpg"
   },
   {
     "id": "novedades-13342",
@@ -42543,7 +42581,7 @@
       "Múltiples compartimentos organizadores para accesorios, documentos y objetos personales, facilitando la productividad."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13398.jpg"
+      "/images/products/morral-backpack-swiss-peak-buzz-13398.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Morral Backpack Swiss Peak Buzz. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Morral Backpack Swiss Peak Buzz | Artículos Promocionales Ecuador",
@@ -42558,7 +42596,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:43:53Z"
+    "last_ai_update": "2026-04-20T04:43:53Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13398.jpg"
   },
   {
     "id": "novedades-13399",
@@ -42606,7 +42645,7 @@
       "Amplia superficie para personalización con logos o mensajes de marca."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13528.jpg"
+      "/images/products/cobija-manta-de-viaje-travel-produccion-nacional-13528.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cobija / Manta de Viaje Travel - Producción Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cobija / Manta de Viaje Travel Personalizada | Ecuador",
@@ -42621,7 +42660,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:44:10Z"
+    "last_ai_update": "2026-04-20T04:44:10Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13528.jpg"
   },
   {
     "id": "novedades-13529",
@@ -42629,15 +42669,15 @@
     "slug": "organizador-de-escritorio-crunch-produccion-nacional-13529",
     "categoryId": "oficina",
     "shortDescription": "Optimiza espacios y proyecta eficiencia con este organizador de escritorio funcional, ideal para empresas en Ecuador.",
-    "story": "En el dinámico entorno empresarial de hoy, la productividad y la organización son claves para el éxito. El Organizador de Escritorio Crunch, de producción nacional, emerge como una solución práctica y de gran valor para empresas en Ecuador que buscan fortalecer su imagen de marca a través de regalos corporativos inteligentes. Imagina un espacio de trabajo donde cada bolígrafo, cada nota adhesiva y cada dispositivo móvil tiene su lugar, eliminando distracciones y optimizando el tiempo. Este organizador no solo cumple esa función, sino que eleva la experiencia, transformando un escritorio desordenado en un centro de eficiencia. Su diseño versátil se adapta a cualquier estilo de oficina, desde el minimalista de una startup tecnológica hasta el más tradicional de una institución financiera, asegurando que su marca esté presente de forma armoniosa y constante.\n\nElegir el Organizador Crunch es más que optar por un objeto funcional; es una declaración. Es apoyar la industria local, beneficiándose de una logística ágil para envíos en ciudades clave como Quito, Guayaquil, Cuenca. Es ofrecer un regalo que no solo se usa a diario, manteniendo la marca visible, sino que también transmite un mensaje de orden y confiabilidad. Este organizador se convierte en un aliado silencioso en la jornada laboral, facilitando la concentración y reduciendo el estrés, factores esenciales para la productividad. Desde dar la bienvenida a un nuevo empleado con un kit de integración pensado hasta ser un giveaway útil en ferias comerciales, el Organizador Crunch es la herramienta perfecta para fortalecer la cultura empresarial y dejar una impresión duradera.",
+    "story": "En el dinámico entorno empresarial de hoy, la productividad y la organización son claves para el éxito. El Organizador de Escritorio Crunch emerge como una solución práctica y de gran valor para empresas en Ecuador que buscan fortalecer su imagen de marca a través de regalos corporativos inteligentes. Imagina un espacio de trabajo donde los bolígrafos, las notas y el celular tienen su lugar. Su diseño versátil se adapta a cualquier estilo de oficina, desde el minimalista de una startup tecnológica hasta el más tradicional de una institución financiera, asegurando que su marca esté presente de forma armoniosa y constante.\n\nElegir el Organizador Crunch es más que optar por un objeto funcional; es una declaración. Es ofrecer un regalo que no solo se usa a diario, manteniendo la marca visible, sino que también transmite un mensaje de orden y confiabilidad. Desde dar la bienvenida a un nuevo empleado con un kit de integración pensado hasta ser un giveaway útil en ferias comerciales, el Organizador Crunch es la herramienta perfecta para fortalecer la cultura empresarial y dejar una impresión duradera.",
     "features": [
-      "Diseño compacto para organizar bolígrafos, clips, notas y dispositivos móviles.",
-      "Fabricación nacional que asegura agilidad en la entrega y soporte a la industria local.",
-      "Acabado versátil que se integra a diversos estilos de oficina, desde modernos hasta clásicos.",
-      "Superficie personalizable con el logo o mensaje de tu empresa para una marca presente."
+      "Organizador de escritorio plástico con espacios para bolígrafos, clips, notas y celular.",
+      "Incluye taco de papel de 100 hojas.",
+      "Medidas: 18 cm x 12 cm x 8,8 cm.",
+      "Personalización del logo en tampografía, área de marca de 4 cm."
     ],
     "images": [
-      "https://cataprom.com/images/productos/13529.jpg"
+      "/images/products/provider/of-686.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Organizador de Escritorio Crunch - Producción Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Organizador Escritorio Crunch Personalizado | Ecuador",
@@ -42652,7 +42692,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T04:44:19Z"
+    "last_ai_update": "2026-04-20T04:44:19Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/13529.jpg"
   },
   {
     "id": "novedades-13526",
@@ -46449,7 +46490,7 @@
       "Resistencia natural del bambú que asegura una larga vida útil del producto."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9737.jpg"
+      "/images/products/espejo-bamboo-9737.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Espejo Bamboo. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Espejo Bamboo Personalizado | Promocionales Ecuador",
@@ -46464,7 +46505,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:02:48Z"
+    "last_ai_update": "2026-04-20T05:02:48Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9737.jpg"
   },
   {
     "id": "ecologia-10048",
@@ -46704,7 +46746,7 @@
       "Indicador LED discreto que muestra el estado de carga del dispositivo."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9979.jpg"
+      "/images/products/cargador-inalambrico-bamboo-square-oferta-9979.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Cargador Inalambrico Bamboo Square Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Cargador Inalambrico Bamboo Square Oferta | Ecuador",
@@ -46719,23 +46761,23 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:04:02Z"
+    "last_ai_update": "2026-04-20T05:04:02Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9979.jpg"
   },
   {
     "id": "ecologia-10135",
     "name": "Speaker Bluetooth Onyx - Oferta",
     "slug": "speaker-bluetooth-onyx-oferta-10135",
     "categoryId": "ecologia",
-    "shortDescription": "El Speaker Bluetooth Onyx es el obsequio ecológico ideal para mantener tu marca resonando en la vida diaria de clientes y colaboradores en Ecuador.",
-    "story": "En el competitivo panorama empresarial actual, fortalecer la marca y el relacionamiento va más allá de la publicidad tradicional. Imagínese a sus clientes o colaboradores disfrutando de su música favorita con un speaker moderno, duradero, lo más importante, con su logo visible. El Speaker Bluetooth Onyx, un artículo de categoría ecológica, se convierte en ese embajador silencioso de su empresa. Empresas de tecnología, startups innovadoras, instituciones financieras y agencias de marketing en Ecuador están buscando precisamente ese tipo de obsequio que, además de útil, refleje sus valores.\n\nEste parlante no es solo un dispositivo de audio; es una herramienta estratégica. Su diseño moderno y funcionalidad intuitiva lo integran fácilmente en el día a día de quien lo recibe, garantizando una presencia constante de su marca. Imagine la lealtad que genera un regalo de bienvenida en un evento corporativo o la motivación que infunde en sus equipos de trabajo durante un programa de reconocimiento. Al optar por el Speaker Onyx, no solo está dando un obsequio de alta calidad, sino que también está comunicando el compromiso de su empresa con la sostenibilidad, un valor cada vez más apreciado en la región. Su batería de hasta 6 horas de reproducción continua asegura que la experiencia de uso sea prolongada y satisfactoria, reforzando la percepción de fiabilidad y atención al detalle de su marca.\n\nEl Speaker Onyx es la elección ideal para lanzamientos de producto, regalos navideños o como un distintivo en ferias, manteniendo su marca activa y resonando en la mente de sus stakeholders. Es una inversión inteligente para empresas en Quito, Guayaquil, Cuenca y que desean dejar una huella duradera.",
+    "shortDescription": "El Speaker Bluetooth Onyx es un parlante compacto con acabado tipo madera y correa, para mantener tu marca presente en la vida diaria de clientes y colaboradores en Ecuador.",
+    "story": "En el panorama empresarial actual, fortalecer la marca y el relacionamiento va más allá de la publicidad tradicional. Imagínese a sus clientes o colaboradores escuchando su música favorita en un speaker compacto con su logo visible. El Speaker Bluetooth Onyx puede ser un embajador silencioso de su empresa para compañías de tecnología, startups, instituciones financieras y agencias de marketing en Ecuador.\n\nSu diseño compacto, con acabado tipo madera y correa, lo integra en el día a día de quien lo recibe. Funciona como regalo de bienvenida en eventos corporativos o como reconocimiento en programas internos.\n\nEl Speaker Onyx es una opción para lanzamientos de producto, regalos navideños o ferias en Quito, Guayaquil, Cuenca y otras ciudades.",
     "features": [
-      "Fabricado con materiales de categoría ecológica para una imagen de marca responsable.",
-      "Batería de larga duración con hasta 6 horas de reproducción continua.",
-      "Conectividad Bluetooth fiable para una experiencia de audio sin interrupciones.",
-      "Diseño moderno y compacto, ideal para uso diario en oficinas y hogares."
+      "Acabado tipo madera con correa.",
+      "Conectividad Bluetooth.",
+      "Diseño compacto para uso diario en oficinas y hogares."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10135.jpg"
+      "/images/products/speaker-bluetooth-onyx-oferta-10135.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Speaker Bluetooth Onyx - Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Speaker Bluetooth Onyx - Oferta Personalizado | Ecuador",
@@ -46751,7 +46793,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:04:11Z"
+    "last_ai_update": "2026-04-20T05:04:11Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10135.jpg"
   },
   {
     "id": "ecologia-10137",
@@ -48068,19 +48111,19 @@
     "slug": "bowl-plastico-con-base-produccion-nacional-8730",
     "categoryId": "hogar",
     "shortDescription": "Un bowl práctico y estable, ideal para fortalecer su marca con visibilidad constante en hogares de Ecuador.",
-    "story": "En el competitivo panorama empresarial de Ecuador, sabemos que busca soluciones creativas y prácticas para fortalecer su marca. El Bowl Plástico con Base, a primera vista simple, se revela como una herramienta promocional extraordinariamente versátil y efectiva. Imagine un kit de bienvenida para sus nuevos colaboradores, donde este bowl, personalizado con el logo de su empresa, los reciba con un mensaje de aprecio y utilidad. O piense en ese evento interno, esa campaña de bienestar donde sus empleados reciben un obsequio que no solo es funcional, sino que también refuerza el sentido de pertenencia y el cuidado que su empresa les brinda. Este bowl, lejos de ser un objeto más, se convierte en un embajador silencioso de su marca.\n\nSu verdadero valor reside en su capacidad para integrarse en la rutina diaria de sus clientes y colaboradores. Al ser un artículo de uso constante en la cocina o el comedor, el logo de su empresa se mantiene visible, generando una exposición repetida y duradera. No es un objeto que termina guardado en un cajón; es una pieza activa en el hogar, recordándoles su marca cada vez que preparan una comida o disfrutan de un snack. Además, su producción nacional es un diferenciador clave para empresas en Quito, Guayaquil, Cuenca y que valoran apoyar la industria local y buscan la eficiencia en los tiempos de entrega sin sacrificar la calidad. La estabilidad que le confiere su base no solo mejora su funcionalidad, sino que eleva la percepción de valor, haciendo que su marca sea asociada con productos pensados y duraderos.\n\nEste bowl es más que un simple recipiente; es una estrategia de branding que opera desde la cotidianidad. Desde empresas del sector alimenticio que buscan una conexión directa con sus consumidores, hasta negocios de delivery que desean extender su experiencia de marca más allá de la entrega o incluso empresas de tecnología que buscan humanizar sus campañas con un toque hogareño. Participar en ferias comerciales, celebrar aniversarios corporativos o equipar a sus teletrabajadores con un artículo práctico y personalizado, son solo algunas de las situaciones donde este bowl se convierte en un aliado estratégico para fortalecer la presencia y el recuerdo de su marca en el mercado ecuatoriano.",
+    "story": "En el competitivo panorama empresarial de Ecuador, sabemos que busca soluciones creativas y prácticas para fortalecer su marca. El Bowl Plástico con Base, a primera vista simple, se revela como una herramienta promocional extraordinariamente versátil y efectiva. Imagine un kit de bienvenida para sus nuevos colaboradores, donde este bowl, personalizado con el logo de su empresa, los reciba con un mensaje de aprecio y utilidad. O piense en ese evento interno, esa campaña de bienestar donde sus empleados reciben un obsequio que no solo es funcional, sino que también refuerza el sentido de pertenencia y el cuidado que su empresa les brinda. Este bowl, lejos de ser un objeto más, se convierte en un embajador silencioso de su marca.\n\nSu verdadero valor reside en su capacidad para integrarse en la rutina diaria de sus clientes y colaboradores. Al ser un artículo visible en la cocina, el comedor o el escritorio, el logo de su empresa se mantiene a la vista. No es un objeto que termina guardado en un cajón; es una pieza activa en el hogar. Su diseño de balón con soporte en forma de guayos lo hace llamativo y fácil de recordar.\n\nEste bowl es más que un simple recipiente; es una estrategia de branding que opera desde la cotidianidad. Desde empresas del sector alimenticio que buscan una conexión directa con sus consumidores, hasta negocios de delivery que desean extender su experiencia de marca más allá de la entrega o incluso empresas de tecnología que buscan humanizar sus campañas con un toque hogareño. Participar en ferias comerciales, celebrar aniversarios corporativos o equipar a sus teletrabajadores con un artículo práctico y personalizado, son solo algunas de las situaciones donde este bowl se convierte en un aliado estratégico para fortalecer la presencia y el recuerdo de su marca en el mercado ecuatoriano.",
     "features": [
-      "Fabricado en plástico duradero para uso diario.",
-      "Base antideslizante que proporciona estabilidad adicional.",
-      "Diseño compacto y apilable para fácil almacenamiento.",
-      "Capacidad de personalización con logo o mensaje de la empresa."
+      "Bowl en polipropileno con diseño de balón.",
+      "Soporte en forma de guayos.",
+      "Medidas: 13,5 cm x 20 cm de diámetro superior.",
+      "Personalización del logo en tampografía, área de marca de 5 cm."
     ],
     "images": [
-      "https://cataprom.com/images/productos/8730.jpg"
+      "/images/products/provider/va-805.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Bowl Plástico Con Base - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Bowl Plástico Con Base Personalizado | Ecuador",
-    "seoDescription": "Impulsa tu marca con bowls plásticos personalizados para tu hogar o empresa. Calidad nacional en Ecuador. ¡Cotiza tu pedido hoy!",
+    "seoDescription": "Impulsa tu marca con bowls plásticos personalizados con diseño de balón para tu hogar o empresa en Ecuador. ¡Cotiza tu pedido hoy!",
     "keywords": "bowl plástico, hogar, productos promocionales, Quito, Guayaquil",
     "useCases": [
       "Componente práctico en kits de bienvenida para nuevos colaboradores.",
@@ -48091,7 +48134,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:10:35Z"
+    "last_ai_update": "2026-04-20T05:10:35Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/8730.jpg"
   },
   {
     "id": "hogar-8372",
@@ -48171,7 +48215,7 @@
       "Rotación fluida del globo para exploración interactiva."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9144.jpg"
+      "/images/products/globo-terraqueo-antique-oferta-9144.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Globo Terraqueo Antique - Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Globo Terráqueo Antique Oferta | Ecuador",
@@ -48186,7 +48230,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:11:02Z"
+    "last_ai_update": "2026-04-20T05:11:02Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9144.jpg"
   },
   {
     "id": "hogar-9116",
@@ -48651,7 +48696,7 @@
       "Bolsa organizadora compacta para fácil transporte."
     ],
     "images": [
-      "https://cataprom.com/images/productos/8722.jpg"
+      "/images/products/set-de-viaje-pillow-produccion-nacional-8722.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Set de Viaje Pillow - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Set de Viaje Pillow Personalizado | Ecuador",
@@ -48667,7 +48712,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:13:12Z"
+    "last_ai_update": "2026-04-20T05:13:12Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/8722.jpg"
   },
   {
     "id": "hogar-8787",
@@ -48779,7 +48825,7 @@
       "Producto de producción nacional, apoyando la economía local y reduciendo huella de carbono."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9403.jpg"
+      "/images/products/portacomidas-con-cubiertos-jakarta-produccion-nacional-9403.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Portacomidas Con Cubiertos Jakarta - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Portacomidas Con Cubiertos Jakarta - Personalizado Ecuador",
@@ -48795,7 +48841,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:13:47Z"
+    "last_ai_update": "2026-04-20T05:13:47Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9403.jpg"
   },
   {
     "id": "hogar-9529",
@@ -48811,7 +48858,7 @@
       "Larga vida útil y resistencia al uso diario."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9529.jpg"
+      "/images/products/protector-en-silicona-para-cepillo-de-dientes-oferta-9529.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Protector en Silicona Para Cepillo de Dientes - Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Protector Silicona Cepillo Dientes Personalizado | Ecuador",
@@ -48826,7 +48873,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:13:55Z"
+    "last_ai_update": "2026-04-20T05:13:55Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9529.jpg"
   },
   {
     "id": "hogar-9608",
@@ -49452,7 +49500,7 @@
       "Fabricado con materiales resistentes para uso diario."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9930.jpg"
+      "/images/products/maletin-deportivo-soccer-oferta-9930.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Maletín Deportivo Soccer Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Maletín Deportivo Soccer Personalizado | Ecuador",
@@ -49467,7 +49515,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:16:54Z"
+    "last_ai_update": "2026-04-20T05:16:54Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9930.jpg"
   },
   {
     "id": "maletines-10550",
@@ -49927,21 +49976,20 @@
     "name": "Botilito Astron 800ml - Vaso - Producción Nacional",
     "slug": "botilito-astron-800ml-vaso-produccion-nacional-2380",
     "categoryId": "tomatodos-botilitos",
-    "shortDescription": "Botilito Astron 800ml de fabricación ecuatoriana, ideal para empresas que buscan potenciar su marca con merchandise funcional y personalizado.",
-    "story": "Personaliza tu botilito Astron 800ml con el logo de tu empresa y convierte cada hidratación en una oportunidad de marketing. Producción nacional garantizada con diseños exclusivos para fortalecer la identidad corporativa de tu negocio en Ecuador.",
+    "shortDescription": "Botilito Astron de 800 ml en polietileno, ideal para empresas que buscan potenciar su marca con merchandise funcional y personalizado.",
+    "story": "Personaliza tu botilito Astron de 800 ml con el logo de tu empresa y convierte cada hidratación en una oportunidad de marketing. La marca se imprime en tampografía, en un área de 5 cm.",
     "features": [
-      "Capacidad de 800ml optimizada para uso diario",
-      "Produccion ecuatoriana con altos estandares de calidad",
-      "Personalizacion de logo con tecnicas de serigrafía y grabado",
-      "Material duradero resistente a caidas y uso continuo",
-      "Diseño ergonomico con asas comodas para transporte"
+      "Capacidad de 800 ml",
+      "Botilito en polietileno",
+      "Medidas: 25 cm de alto x 7 cm de diámetro",
+      "Personalización del logo en tampografía, área de marca de 5 cm"
     ],
     "images": [
       "/images/products/va-137v.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Astron 800ml - Vaso - Producción Nacional. ¿Podrían enviarme información sobre personalización y precios?",
-    "seoTitle": "Botilito Astron 800ml Personalizado - Producción Ecuador",
-    "seoDescription": "Botilito 800ml con logo personalizado fabricado en Ecuador. Ideal para promociones corporativas, eventos y obsequios empresariales con visibilidad de marca.",
+    "seoTitle": "Botilito Astron 800ml Personalizado | Ecuador",
+    "seoDescription": "Botilito Astron de 800 ml con logo personalizado. Ideal para promociones corporativas, eventos y obsequios empresariales con visibilidad de marca.",
     "keywords": "botilito personalizado Ecuador, vaso promocional 800ml, merchandise corporativo, hidratacion marca, regalo empresarial Ecuador",
     "useCases": [
       "Obsequios corporativos para empresas tecnologicas y startups en Quito",
@@ -49963,20 +50011,21 @@
     "slug": "botilito-maxi-supra-pet-890ml-produccion-nacional-10616",
     "categoryId": "tomatodos-botilitos",
     "shortDescription": "Botilito Maxi Supra Pet 890ml con capacidad amplia para hidratacion corporativa. Personalizacion de logo en Ecuador con excelente visibilidad de marca.",
-    "story": "Diseña tu botilito de 890ml con logo personalizado para equipos de trabajo, eventos deportivos y campañas promocionales en Ecuador. Material Pet resistente que destaca tu marca mientras mantiene bebidas frias durante todo el dia laboral o actividad.",
+    "story": "Diseña tu botilito de 890 ml con logo personalizado para equipos de trabajo, eventos deportivos y campañas promocionales en Ecuador. Es de PET libre de BPA, reutilizable y apto solo para bebidas frías.",
     "features": [
-      "Capacidad de 890ml para hidratacion prolongada sin recargas frecuentes",
-      "Fabricacion nacional en Ecuador con materiales Pet de calidad premium",
-      "Personalizacion de logo con tecnicas de impresion duraderas y colores vibrantes",
-      "Tapa ergonomica con cierre seguro apto para deportes y actividades al aire libre",
-      "Diseno Maxi Supra con base reforzada para mayor estabilidad y durabilidad"
+      "Capacidad de 890 ml",
+      "PET libre de BPA, atóxico, reciclable y reutilizable",
+      "Apto solo para bebidas frías; no lavar con agua caliente",
+      "Medidas: 23,5 cm de alto x 7,5 cm de diámetro",
+      "Personalización en tampografía (área de 4,5 cm) o serigrafía de contorno (23 cm)",
+      "Empaque en bolsa individual"
     ],
     "images": [
       "/images/products/mu-253-1.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Botilito Maxi Supra Pet 890ml- Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
-    "seoTitle": "Botilito Maxi Supra 890ml Personalizado Ecuador - Produccion Nacional",
-    "seoDescription": "Botilito de 890ml fabricado en Ecuador con personalizacion de logo. Ideal para empresas, equipos deportivos y eventos con impacto visual garantizado.",
+    "seoTitle": "Botilito Maxi Supra 890ml Personalizado | Ecuador",
+    "seoDescription": "Botilito Maxi Supra de 890 ml en PET libre de BPA, con personalización de logo. Ideal para empresas, equipos deportivos y eventos.",
     "keywords": "botilito personalizado Ecuador, tomatodos 890ml, botellas promocionales, regalo corporativo Ecuador, merchandising con logo",
     "useCases": [
       "Empresas ecuatorianas que buscan fortalecer identidad corporativa con hidratacion diaria para empleados",
@@ -50005,7 +50054,7 @@
       "Superficie personalizable con su logo o mensaje corporativo para máxima visibilidad."
     ],
     "images": [
-      "https://cataprom.com/images/productos/10108.jpg"
+      "/images/products/libreta-milky-oferta-10108.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Libreta Milky Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Libreta Milky Oferta Personalizada | Promocionales Ecuador",
@@ -50020,7 +50069,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:19:31Z"
+    "last_ai_update": "2026-04-20T05:19:31Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/10108.jpg"
   },
   {
     "id": "ecologia-10096",
@@ -50455,7 +50505,7 @@
       "Compatible específicamente con el recipiente Cp-242."
     ],
     "images": [
-      "https://cataprom.com/images/productos/9492.jpg"
+      "/images/products/funda-en-silicona-para-cp-242-colapsible-de-60ml-oferta-9492.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Funda en Silicona Para Cp-242 Colapsible de 60ml Oferta. ¿Podrían enviarme información sobre personalización y precios?",
     "seoTitle": "Funda Silicona Cp-242 60ml Personalizada | Ecuador",
@@ -50470,7 +50520,8 @@
     "bestseller": false,
     "is_ai_optimized": true,
     "quality_score": 100,
-    "last_ai_update": "2026-04-20T05:21:32Z"
+    "last_ai_update": "2026-04-20T05:21:32Z",
+    "imagen_original_url": "https://cataprom.com/images/productos/9492.jpg"
   },
   {
     "id": "produccion-nacional-8211",
@@ -50509,25 +50560,25 @@
     "name": "Maraca Grande Unidad - Produccion Nacional",
     "slug": "maraca-grande-unidad-produccion-nacional-8370",
     "categoryId": "produccion-nacional",
-    "shortDescription": "Active emociones y cree experiencias memorables con esta maraca de producción nacional, ideal para marcas en Ecuador.",
-    "story": "En el dinámico mundo corporativo de Ecuador, donde la diferenciación es clave, la Maraca Grande de Producción Nacional de KS Promocionales emerge como una herramienta de marketing experiencial inigualable. Más allá de ser un simple objeto lúdico, este artículo se transforma en un distintivo embajador de marca, ideal para empresas que desean asociar su identidad con la alegría, el dinamismo y la autenticidad cultural. Piense en una marca de bebidas o alimentos que busca conectar emocionalmente con su público o un departamento de RRHH organizando una jornada de team building: la maraca, con su sonoridad envolvente y su arraigo cultural, se convierte en el catalizador perfecto para generar un ambiente festivo y participativo.\n\nSu valor radica en la capacidad de crear momentos memorables e interactivos. Imagínese su logo resonando en ferias, lanzamientos de producto o festivales, donde el sonido vibrante de la maraca atrae miradas y genera entusiasmo. Al ser un producto de producción nacional, no solo ofrece un regalo original que se distingue de los obsequios convencionales, sino que también comunica un compromiso con la industria local y la sostenibilidad, valores cada vez más apreciados por los consumidores latinoamericanos. Su tamaño considerable no es solo estético; proporciona un impacto visual significativo para su logo y garantiza una resonancia sonora que capta la atención, asegurando que el mensaje de su marca no solo se vea, sino que también se escuche y se sienta en cada agitación, dejando una huella duradera en la mente de sus clientes y colaboradores.\n\nLa Maraca Grande es más que un regalo; es una inversión en la construcción de una marca vibrante y auténtica. Es la pieza clave para activar emociones, fomentar la participación y dejar una impresión imborrable que se asocia directamente con momentos de alegría y celebración. Para directores de marketing, gerentes de RRHH y emprendedores, es la oportunidad de ofrecer un obsequio interactivo y culturalmente relevante que fortalece la identidad de su empresa de una manera fresca y original.",
+    "shortDescription": "Active emociones y cree experiencias memorables con esta maraca grande en poliestireno de alto impacto, ideal para marcas en Ecuador.",
+    "story": "En el dinámico mundo corporativo de Ecuador, donde la diferenciación es clave, la Maraca Grande es una herramienta de marketing experiencial. Más allá de ser un objeto lúdico, se convierte en un embajador de marca para empresas que desean asociar su identidad con la alegría y el dinamismo. Piense en una marca de bebidas o alimentos que busca conectar con su público, o en un departamento de RRHH que organiza una jornada de team building: la maraca ayuda a generar un ambiente festivo y participativo.\n\nSu valor está en crear momentos memorables e interactivos en ferias, lanzamientos de producto o festivales. Mide 15,5 cm x 7 cm de diámetro, es de poliestireno de alto impacto y lleva su logo impreso en tampografía.\n\nPara directores de marketing, gerentes de RRHH y emprendedores, es un obsequio interactivo que fortalece la identidad de su empresa de una manera fresca y original.",
     "features": [
-      "Fabricación artesanal nacional que apoya la industria local.",
-      "Tamaño grande para mayor impacto visual del logo y sonoridad distintiva.",
-      "Diseño robusto ideal para eventos y activaciones de marca prolongadas.",
-      "Superficie personalizable con logos o mensajes de su empresa."
+      "Poliestireno de alto impacto.",
+      "Medidas: 15,5 cm x 7 cm de diámetro.",
+      "Personalización del logo en tampografía, área de marca de 3 cm.",
+      "Se vende por unidad."
     ],
     "images": [
       "/images/products/va-741.jpg"
     ],
     "whatsappMessage": "Hola, me interesa cotizar: Maraca Grande Unidad - Produccion Nacional. ¿Podrían enviarme información sobre personalización y precios?",
-    "seoTitle": "Maraca Grande Producción Nacional Personalizada | Ecuador",
-    "seoDescription": "Personaliza tu Maraca Grande de producción nacional para eventos y regalos corporativos en Ecuador. ¡Cotiza ahora en KS Promocionales!",
-    "keywords": "Maraca Grande Unidad, produccion-nacional, regalos corporativos, Quito, Guayaquil, maracas personalizadas",
+    "seoTitle": "Maraca Grande Personalizada | Ecuador",
+    "seoDescription": "Personaliza tu Maraca Grande en poliestireno de alto impacto para eventos y regalos corporativos en Ecuador. ¡Cotiza ahora en KS Promocionales!",
+    "keywords": "Maraca Grande Unidad, regalos corporativos, Quito, Guayaquil, maracas personalizadas",
     "useCases": [
       "Activaciones de marca en ferias, conciertos o eventos deportivos para generar ambiente festivo.",
       "Regalo corporativo en eventos de team building o celebraciones internas de RRHH para fomentar la camaradería.",
-      "Merchandising para empresas del sector turístico o de entretenimiento que desean ofrecer un recuerdo culturalmente auténtico."
+      "Merchandising para empresas del sector turístico o de entretenimiento."
     ],
     "featured": false,
     "bestseller": false,
@@ -51554,7 +51605,7 @@
     "name": "Bbq Grill Soccer Cook",
     "description": "Bbq Grill Soccer Cook con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/13202.jpg"
+      "/images/products/bbq-grill-soccer-cook-13202.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/13202.jpg",
     "seoTitle": "Bbq Grill Soccer Cook Personalizado | Promocionales Ecuador",
@@ -52166,27 +52217,28 @@
     "name": "Protector Solar Para Carro",
     "description": "Protector Solar Para Carro con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/1442.jpg"
+      "/images/products/provider/va-109.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/1442.jpg",
     "seoTitle": "Protector Solar Para Carro Personalizado | Ecuador",
-    "seoDescription": "Protege el interior de tu vehículo y promociona tu marca. Personaliza protectores solares para carro en Ecuador. ¡Cotiza ahora!",
+    "seoDescription": "Parasol para carro en lona de nylon con funda, personalizado con tu logo en serigrafía. Promociona tu marca en Ecuador. ¡Cotiza ahora!",
     "seoKeywords": "protector solar para carro, protector solar para carro personalizado, protector solar para carro promocional, protector solar para carro con logo, protector solar para carro ecuador, protector solar para carro corporativo, variedades, regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, ks promocionales, artículos publicitarios",
     "whatsappMessage": "Hola, me interesa cotizar Protector Solar Para Carro personalizado con el logo de mi empresa.",
     "categoria": "Variedades",
     "is_ai_optimized": true,
-    "story": "En el dinámico entorno de Ecuador, donde la exposición solar es una constante, el protector solar para carro trasciende su función básica de resguardar el interior de los vehículos. Se convierte en una herramienta de marketing B2B estratégica, un lienzo promocional que ofrece durabilidad y alta visibilidad, fortaleciendo la presencia de su marca en el día a día de sus clientes y colaboradores. Imaginen la escena: un cliente estaciona su auto, despliega este protector solar con el logo de su empresa y, de inmediato, su marca se hace visible, protegiendo el vehículo del sol mientras genera un recuerdo persistente. Es un detalle que demuestra consideración por el bienestar del receptor y ofrece una visibilidad constante cada vez que el vehículo está estacionado. Además, su diseño plegable lo hace fácil de almacenar, asegurando un uso frecuente y un impacto promocional continuado.\n\nEste producto es especialmente valioso para empresas que buscan un *giveaway* práctico y de alto impacto. Desde concesionarios de vehículos o talleres mecánicos que lo regalan al entregar un auto nuevo o durante una revisión, hasta aseguradoras que lo incluyen en sus paquetes, su pertinencia es directa. Sin embargo, su utilidad se extiende mucho más allá. Empresas con fuerza de ventas en campo, compañías de logística o transporte, e incluso marcas de consumo masivo, pueden aprovecharlo en eventos, ferias o lanzamientos de producto. Al acompañar al usuario en su rutina diaria, este protector solar no es solo un objeto, sino un recordatorio constante de su marca, construyendo lealtad y visibilidad de una manera práctica y muy efectiva en el mercado latinoamericano.",
-    "shortDescription": "Proteja vehículos del sol y el calor con un protector solar personalizado que refuerza su marca a diario en Ecuador.",
+    "story": "En Ecuador, donde muchos vehículos pasan horas estacionados al sol, un parasol para el carro es un objeto que se usa a diario. Este parasol flexible en lona de nylon incluye funda para guardarlo y, abierto, mide 67 cm x 140 cm. Su área de marca de 40 cm, impresa en serigrafía, deja el logo de su empresa a la vista cada vez que el vehículo queda estacionado.\n\nEs un obsequio pertinente para concesionarios o talleres que lo entregan con un auto nuevo o en una revisión, y para aseguradoras que lo incluyen en sus paquetes. También sirve a empresas con fuerza de ventas en campo, a compañías de logística o transporte y a marcas de consumo masivo, que pueden repartirlo en eventos, ferias o lanzamientos de producto. Al acompañar al usuario en su rutina, recuerda su marca cada vez que se usa.",
+    "shortDescription": "Parasol flexible para carro en lona de nylon, con funda y con su logo impreso en serigrafía. Un obsequio práctico que lleva su marca a diario en Ecuador.",
     "features": [
-      "Fabricado con material reflectante que bloquea eficazmente los rayos UV.",
-      "Diseño plegable que permite un almacenamiento compacto y sencillo.",
-      "Superficie amplia y lisa, ideal para personalización con logos o mensajes.",
-      "Se adapta a la mayoría de los parabrisas de vehículos estándar."
+      "Parasol flexible elaborado en lona de nylon",
+      "Incluye funda para guardarlo",
+      "Medidas abierto: 67 cm x 140 cm",
+      "Personalización del logo en serigrafía, área de marca de 40 cm",
+      "Color: gris"
     ],
     "useCases": [
       "Concesionarios o talleres automotrices como obsequio en la compra o mantenimiento de un vehículo.",
       "Empresas de logística o transporte para su flota y como regalo a clientes corporativos.",
-      "Eventos corporativos o ferias sectoriales como un *giveaway* útil y de alto impacto."
+      "Eventos corporativos o ferias sectoriales como un *giveaway* útil."
     ],
     "keywords": "protector solar para carro, automovil, artículos promocionales, Quito, protectores para auto",
     "quality_score": 100,
@@ -53120,7 +53172,7 @@
     "name": "Set de Fondue Petra",
     "description": "Cotiza Set de Fondue Petra con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/10990.jpg"
+      "/images/products/set-de-fondue-petra-10990.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10990.jpg",
     "seoTitle": "Set de Fondue Petra Personalizado | Ecuador",
@@ -53231,13 +53283,11 @@
     "categoria": "Hogar",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "story": "En el mundo B2B, los momentos que realmente cuentan son aquellos donde tu marca se sienta auténtica, no invasiva. El Set de Queso Annika personalizado hace exactamente eso: se convierte en protagonista de la siguiente cena importante de tu cliente, en la reunión familiar de tu proveedor, en el brindis del cierre de proyecto. No es un objeto que se guarda en un escritorio; es una herramienta que genera conversación orgánica alrededor de tu logo.\n\nEn Ecuador, donde la gastronomía es identidad cultural, un set gourmet personalizado trasciende lo meramente transaccional. Demuestra que tu empresa entiende que los negocios se construyen sobre relaciones auténticas, no sobre promesas vacías. Cuando un ejecutivo abre tu regalo en casa y lo comparte con su familia, tu marca está presente en un momento de verdadero disfrute—esos momentos generan lealtad silenciosa, la que realmente importa.\n\nLo diferencia del regalo genérico es su practicidad inmediata. Se usa en la próxima cena, no se acumula en un estante. Esto garantiza que tu empresa se posicione como sofisticada sin ser pretenciosa, especialmente efectivo en mercados donde la calidez humana define las relaciones comerciales a largo plazo.",
-    "shortDescription": "Set gourmet personalizado con tu logo que transforma obsequios corporativos en momentos memorables alrededor de la mesa.",
+    "story": "En el mundo B2B, los momentos que realmente cuentan son aquellos donde tu marca se siente auténtica, no invasiva. El Set de Queso Annika personalizado puede acompañar la siguiente cena importante de tu cliente, la reunión familiar de tu proveedor o el brindis del cierre de un proyecto.\n\nEn Ecuador, donde la gastronomía es parte de la identidad cultural, un set para queso personalizado va más allá de lo transaccional. Cuando un ejecutivo lo usa en casa con su familia, tu marca está presente en un momento de disfrute.\n\nSe compone de un soporte de bambú con cuatro utensilios para queso, un regalo práctico que se usa en reuniones y cenas en lugar de quedarse en un estante.",
+    "shortDescription": "Set para queso con soporte de bambú y cuatro utensilios, personalizable con tu logo como obsequio corporativo.",
     "features": [
-      "Incluye tabla de quesos con tratamiento premium y grabado con logo empresarial en la superficie",
-      "Presentación en caja de lujo rediseñada con identidad visual de la marca cliente",
-      "Composición versátil: surtido de quesos de diferentes tipos que se adapta a preferencias regionales (Ecuador)",
-      "Practicidad de uso inmediato: se utiliza en la siguiente reunión social o cena, maximizando visibilidad de marca en contextos auténticos"
+      "Soporte de bambú con cuatro utensilios para queso con mango de madera.",
+      "Pensado para usarse en reuniones sociales o cenas, donde la marca queda a la vista."
     ],
     "useCases": [
       "Cierre de proyectos grandes: empresas de consultoría e inmobiliaria entregan sets personalizados a clientes VIP como reconocimiento de alianza comercial",
@@ -53630,7 +53680,7 @@
     "name": "Llavero Destapador Campello",
     "description": "Llavero Destapador Campello con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/4808.jpg"
+      "/images/products/llavero-destapador-campello-4808.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/4808.jpg",
     "seoTitle": "Llavero Destapador Campello Personalizado Ecuador",
@@ -54343,7 +54393,7 @@
     "name": "Set Romain Urban Business",
     "description": "Set Romain Urban Business personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/10992.jpg"
+      "/images/products/set-romain-urban-business-10992.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10992.jpg",
     "seoTitle": "Set Romain Urban Business Personalizado | Ecuador",
@@ -57838,7 +57888,7 @@
     "name": "Cargador Inalámbrico Mágnet Oferta",
     "description": "Cargador Inalámbrico Mágnet Oferta personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/10482.jpg"
+      "/images/products/cargador-inalambrico-magnet-oferta-10482.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10482.jpg",
     "seoTitle": "Cargador Inalámbrico Magnético Personalizado Ecuador",
@@ -57905,7 +57955,7 @@
     "name": "Speaker Bluetooth Owen Urban Travel",
     "description": "Speaker Bluetooth Owen Urban Travel personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/10476.jpg"
+      "/images/products/speaker-bluetooth-owen-urban-travel-10476.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10476.jpg",
     "seoTitle": "Speaker Bluetooth Owen Urban Travel Personalizado Ecuador",
@@ -57915,13 +57965,12 @@
     "categoria": "Tecnología",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "story": "En un mundo donde los equipos trabajan desde oficinas, cafés y salas de espera de aeropuertos, el Speaker Bluetooth Owen Urban Travel se convierte en un aliado silencioso de tu marca. No es solo un dispositivo de audio: es un recordatorio tangible de tu empresa que acompaña a tus clientes y colaboradores en sus momentos más dinámicos. Cuando un ejecutivo en Cuenca reproduce una presentación en una reunión virtual o un emprendedor en Quito escucha un podcast en su viaje al cliente, tu logo está ahí, ganando presencia sin ser invasivo.\n\nLo que lo hace estratégico es la combinación de portabilidad y autonomía. Con 12 horas de batería, el dispositivo funciona todo un día laboral completo—incluso en viajes largos—sin dejar a tu cliente buscando un enchufe. Ese nivel de confiabilidad habla de tu empresa: algo pequeño pero potente, disponible cuando se necesita, sin complicaciones. Es el tipo de regalo que un profesional en movimiento realmente usa, no guarda en un cajón.\n\nPara directores de marketing en Ecuador, esto representa un retorno visible: tu marca aparece en espacios colaborativos, llamadas de video, eventos internos y momentos de descanso. Es practicidad con propósito, diseñada para profesionales que valoran el tiempo y la calidad. El Owen Urban Travel no compite por atención; se integra en la rutina diaria del usuario.",
-    "shortDescription": "Speaker Bluetooth compacto y duradero que acompaña a tus clientes en viajes de negocios y espacios colaborativos, llevando tu marca donde importa.",
+    "story": "En un mundo donde los equipos trabajan desde oficinas, cafés y salas de espera de aeropuertos, el Speaker Bluetooth Owen Urban Travel se convierte en un aliado silencioso de tu marca. No es solo un dispositivo de audio: es un recordatorio tangible de tu empresa que acompaña a tus clientes y colaboradores en sus momentos más dinámicos. Cuando un ejecutivo en Cuenca reproduce una presentación en una reunión virtual o un emprendedor en Quito escucha un podcast en su viaje al cliente, tu logo está ahí, ganando presencia sin ser invasivo.\n\nLo que lo hace estratégico es su portabilidad: con su correa, acompaña al usuario en viajes y desplazamientos. Es un regalo pensado para profesionales en movimiento.\n\nPara directores de marketing en Ecuador, tu marca puede aparecer en espacios colaborativos, llamadas de video, eventos internos y momentos de descanso. El Owen Urban Travel no compite por atención; se integra en la rutina diaria del usuario.",
+    "shortDescription": "Speaker Bluetooth portátil con correa, que acompaña a tus clientes en viajes de negocios y espacios colaborativos llevando tu marca.",
     "features": [
-      "Batería de hasta 12 horas de autonomía, ideal para jornadas completas de trabajo sin recargas",
-      "Diseño urbano y portátil que cabe en mochilas de ejecutivos y equipajes de viaje",
-      "Conectividad Bluetooth multidispositivo para adaptarse a cualquier entorno de trabajo híbrido",
-      "Personalización de logo mediante grabado o impresión de alta definición, visible en cada uso"
+      "Diseño portátil con correa, para llevar en mochilas y equipajes de viaje.",
+      "Conectividad Bluetooth.",
+      "Personalización con el logo de tu empresa."
     ],
     "useCases": [
       "Cierre de año para clientes clave: regala speakers a tus socios comerciales más importantes para fortalecer la relación antes de que comience el próximo ciclo",
@@ -57938,7 +57987,7 @@
     "name": "Cargador Para Carro Dino",
     "description": "Cargador Para Carro Dino con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/10460.jpg"
+      "/images/products/cargador-para-carro-dino-10460.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10460.jpg",
     "seoTitle": "Cargador Para Carro Dino Personalizado | Ecuador",
@@ -58434,7 +58483,7 @@
     "name": "Cargador Inalámbrico en Aluminio Reciclado",
     "description": "Cargador Inalámbrico en Aluminio Reciclado personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/10812.jpg"
+      "/images/products/provider/te-601.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10812.jpg",
     "seoTitle": "Cargador Inalámbrico Aluminio Reciclado | Ecuador",
@@ -58444,18 +58493,21 @@
     "categoria": "Tecnología",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "story": "En el mundo corporativo, los cargadores inalámbricos son herramientas que viven en escritorios y mesas de reunión durante meses. Tu logo estará visible cada vez que un cliente o empleado cargue su teléfono, generando exposición genuina sin parecer intrusivo. Pero aquí está la diferencia: mientras la mayoría de empresas regalan plástico descartable que termina en un cajón, este cargador en aluminio reciclado cuenta una historia diferente sobre tu marca. Es durabilidad, es responsabilidad ambiental, es el mensaje silencioso de que tu empresa piensa en el futuro. Para directores de marketing y gerentes de RRHH en Ecuador que buscan diferenciarse, este producto resuelve un dilema común: cómo hacer un regalo corporativo que sea útil, memorable y alineado con valores sostenibles. El aluminio reciclado ofrece resistencia que el plástico no tiene —sobrevive caídas, no se quiebra fácilmente— y un acabado premium que refleja profesionalismo. No es solo un cargador: es el equilibrio perfecto entre funcionalidad genuina, impacto visual duradero y un posicionamiento ESG que resuena con decisores modernos.",
-    "shortDescription": "Cargador inalámbrico en aluminio reciclado con personalización: durabilidad premium, sostenibilidad corporativa y exposición de marca diaria.",
+    "story": "En el mundo corporativo, los cargadores inalámbricos son herramientas que permanecen en escritorios y mesas de reunión. Tu logo queda a la vista cada vez que un cliente o colaborador carga su teléfono. Este cargador inalámbrico en aluminio reciclado ofrece carga de 5 W e incluye un portabolígrafos, lo que lo convierte en una opción para empresas que quieren asociar su marca con un artículo de escritorio de uso cotidiano. Para directores de marketing y gerentes de RRHH en Ecuador, es un regalo corporativo útil que mantiene la marca presente en el puesto de trabajo.",
+    "shortDescription": "Cargador inalámbrico de 5 W en aluminio reciclado con portabolígrafos, personalizable con el logo de tu empresa.",
     "features": [
-      "Construcción en aluminio 100% reciclado: resistente a caídas y con acabado profesional que diferencia tu regalo de competidores con plástico convencional",
-      "Compatible con todos los teléfonos con tecnología Qi: funciona con iPhone, Samsung, Xiaomi y otros sin necesidad de aplicaciones adicionales",
-      "Carga rápida de 15W: mantiene dispositivos operativos en menos tiempo, aumentando la utilidad percibida del regalo",
-      "Personalización con logo en serigrafía o grabado: el nombre de tu marca permanece visible en cada uso diario sin desgastarse"
+      "Fabricado en aluminio reciclado.",
+      "Carga inalámbrica de 5 W.",
+      "Con portabolígrafos.",
+      "Dos puertos USB y dos puertos Tipo C.",
+      "Incluye cable Tipo C para carga.",
+      "Medidas: 10,8 × 8,5 cm.",
+      "Personalización con logo mediante tampografía."
     ],
     "useCases": [
-      "Lanzamiento de productos en ferias B2B: regala cargadores a visitantes de stand para que tu marca los lleve a casa y los use en la oficina durante meses",
-      "Reconocimiento a empleados destacados: fortalece la cultura corporativa con regalos funcionales que demuestran que tu empresa valora tanto la productividad como la sostenibilidad",
-      "Eventos de networking y conferencias en Quito y: distribuye entre partners comerciales y clientes potenciales para generar recordación de marca diferenciada"
+      "Lanzamiento de productos en ferias B2B: regala cargadores a visitantes de stand para que tu marca los acompañe en la oficina",
+      "Reconocimiento a empleados destacados: fortalece la cultura corporativa con regalos funcionales para el escritorio",
+      "Eventos de networking y conferencias en Quito: distribuye entre partners comerciales y clientes potenciales para generar recordación de marca"
     ],
     "keywords": "cargador inalámbrico personalizado, tecnología promocional, regalo corporativo Quito, cargador aluminio reciclado, merchandising tecnológico",
     "last_ai_update": "2026-04-22T01:57:48Z"
@@ -58637,7 +58689,7 @@
     "name": "Audífonos Bluetooth Osmin",
     "description": "Cotiza Audífonos Bluetooth Osmin con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/10897.jpg"
+      "/images/products/audifonos-bluetooth-osmin-10897.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10897.jpg",
     "seoTitle": "Audífonos Bluetooth Osmin Personalizado | Ecuador",
@@ -58647,18 +58699,17 @@
     "categoria": "Tecnología",
     "is_ai_optimized": true,
     "quality_score": 100,
-    "story": "En el mundo corporativo actual, donde tus equipos se dividen entre oficina, home office y reuniones en la calle, los audífonos Bluetooth Osmin se convirtieron en un aliado silencioso de la productividad. No es solo un gadget: es la herramienta que permite que tu director participe en una videollamada desde el café sin perder profesionalismo, que tu equipo de ventas atienda clientes mientras se desplaza entre sucursales y que todos mantengan el enfoque durante jornadas intensas de trabajo remoto. Con más de 20 horas de autonomía de batería, estos audífonos son el regalo corporativo que tus colaboradores realmente usarán cada día, generando recordación constante de tu marca en momentos de máxima concentración.\n\nLa experiencia diaria con Osmin refuerza la percepción de que tu empresa invierte en el bienestar de su gente. Su diseño ergonómico soporta jornadas de múltiples reuniones virtuales sin fatiga y la calidad de audio proyecta profesionalismo en cada call. Esto no solo beneficia a quienes los reciben—colaboradores, clientes, partners—sino que también comunica internamente que valoras la comodidad y eficiencia de tu equipo. En Ecuador, donde el trabajo híbrido llegó para quedarse, regalar audífonos de esta calidad es una inversión en imagen corporativa con retorno garantizado.",
-    "shortDescription": "Audífonos Bluetooth de alto desempeño con 20+ horas de batería, diseño ergonómico y audio profesional, perfectos como regalo corporativo personalizado.",
+    "story": "En el mundo corporativo actual, donde tus equipos se dividen entre oficina, home office y reuniones fuera de la oficina, los audífonos Bluetooth Osmin acompañan videollamadas, desplazamientos y jornadas de trabajo remoto. Se guardan en su estuche y pueden llevarse en el bolso o la mochila, por lo que son un regalo corporativo de uso diario que mantiene tu marca presente.\n\nRegalar audífonos personalizados comunica que tu empresa piensa en las herramientas que su equipo usa cada día. Son un obsequio para colaboradores, clientes y partners en Ecuador, donde el trabajo híbrido es habitual.",
+    "shortDescription": "Audífonos Bluetooth con estuche, personalizables con el logo de tu empresa como regalo corporativo.",
     "features": [
-      "Autonomía de batería superior a 20 horas para jornadas completas sin necesidad de recarga",
-      "Diseño ergonómico que permite uso prolongado en múltiples reuniones virtuales sin fatiga auditiva",
-      "Conectividad Bluetooth estable optimizada para calls profesionales de calidad en entornos corporativos",
-      "Personalización con logo de empresa en carcasa, ideal para eventos de lanzamiento y reconocimientos de desempeño"
+      "Audífonos Bluetooth con estuche.",
+      "Formato compacto para llevar en el bolsillo o el bolso.",
+      "Personalización con el logo de tu empresa."
     ],
     "useCases": [
-      "Regalo de onboarding para nuevos empleados en empresas tecnológicas, consultoría y finanzas, posicionando desde el primer día que la empresa invierte en su bienestar",
+      "Regalo de onboarding para nuevos empleados en empresas tecnológicas, consultoría y finanzas",
       "Reconocimiento de desempeño y logros para equipos de ventas, marketing y atención al cliente que trabajan en modalidad híbrida o remota",
-      "Obsequio corporativo en eventos de lanzamiento de productos, conferencias y encuentros comerciales donde clientes y partners aprecian un regalo de utilidad inmediata"
+      "Obsequio corporativo en eventos de lanzamiento de productos, conferencias y encuentros comerciales"
     ],
     "keywords": "audífonos Bluetooth Osmin, tecnología promocional, Quito, audífonos personalizados",
     "last_ai_update": "2026-04-22T02:00:46Z"
@@ -58670,7 +58721,7 @@
     "name": "Cable Multicargador Steffen",
     "description": "Cable Multicargador Steffen con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/10898.jpg"
+      "/images/products/cable-multicargador-steffen-10898.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10898.jpg",
     "seoTitle": "Cable Multicargador Steffen Personalizado | Ecuador",
@@ -59924,7 +59975,7 @@
     "name": "Maletin Avenue - Oferta",
     "description": "Maletin Avenue - Oferta con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/6161.jpg"
+      "/images/products/maletin-avenue-oferta-6161.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/6161.jpg",
     "seoTitle": "Maletín Avenue Personalizado | Ecuador",
@@ -64227,7 +64278,7 @@
     "name": "Set de Mini Destornilladores Con Nivelador",
     "description": "Cotiza Set de Mini Destornilladores Con Nivelador con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/10966.jpg"
+      "/images/products/provider/he-297.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/10966.jpg",
     "seoTitle": "Set Mini Destornilladores Con Nivelador | Ecuador",
@@ -64430,7 +64481,7 @@
     "name": "Llavero Metro Con Nivelador Jazzy",
     "description": "Cotiza Llavero Metro Con Nivelador Jazzy con impresión de logo. Artículo promocional versátil para eventos y campañas.",
     "images": [
-      "https://cataprom.com/images/productos/11113.jpg"
+      "/images/products/llavero-metro-con-nivelador-jazzy-11113.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/11113.jpg",
     "seoTitle": "Llavero Metro Con Nivelador Jazzy | Ecuador",
@@ -64463,7 +64514,7 @@
     "name": "Llavero Destapador Level",
     "description": "Llavero Destapador Level con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/11114.jpg"
+      "/images/products/llavero-destapador-level-11114.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/11114.jpg",
     "seoTitle": "Llavero Destapador Level Personalizado | Ecuador",
@@ -65039,7 +65090,7 @@
     "name": "Paraguas Trendy Poliéster 27",
     "description": "Paraguas Trendy Poliéster 27 con tu marca impresa. Regalo corporativo ideal para ferias y lanzamientos.",
     "images": [
-      "https://cataprom.com/images/productos/5693.jpg"
+      "/images/products/paraguas-trendy-poliester-27-5693.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/5693.jpg",
     "seoTitle": "Paraguas Trendy Poliéster 27 Personalizado | Ecuador",
@@ -65051,19 +65102,19 @@
     "keywords": "paraguas personalizado, paraguas trendy poliéster, paraguas Ecuador, paraguas Quito, regalos promocionales",
     "quality_score": 100,
     "last_ai_update": "2026-05-31T20:49:16Z",
-    "story": "En Ecuador, la lluvia es parte de la rutina diaria de tus colaboradores y clientes. El Paraguas Trendy Poliéster 27 convierte esa realidad en una oportunidad de marca: cada vez que alguien lo abre para protegerse de la lluvia, tu logo está presente en su mano. A diferencia de otros regalos corporativos que terminan en un cajón, este paraguas se usa regularmente durante la temporada lluviosa, generando visibilidad constante en las calles de Quito, Guayaquil.\n\nEste modelo específico funciona como herramienta de marketing móvil porque logra el equilibrio perfecto entre practicidad y estilo. Su diámetro de 27 pulgadas cubre sin ser voluminoso, lo que lo hace ideal para ambientes urbanos donde tus clientes se mueven constantemente. El poliéster de calidad resiste el uso frecuente y mantiene su apariencia profesional durante meses, asegurando que tu marca siga siendo visible bien entrada la temporada.\n\nEmpresas de sectores financiero, tecnológico, inmobiliario y consultoría lo regalan en lanzamientos de productos, ferias comerciales y como reconocimiento de fin de año. La razón es simple: un paraguas trendy refleja una marca que entiende que los detalles importan, que invierte en calidad y que está atenta a lo contemporáneo.",
-    "shortDescription": "Paraguas de 27\" en poliéster resistente con tu logo: presencia de marca en la rutina diaria de clientes y colaboradores.",
+    "story": "En Ecuador, la lluvia es parte de la rutina de tus colaboradores y clientes. El Paraguas Trendy Poliéster 27 convierte esa realidad en una oportunidad de marca: cada vez que alguien lo abre para protegerse de la lluvia, tu logo está presente en su mano. A diferencia de otros regalos corporativos que terminan en un cajón, este paraguas se usa durante la temporada lluviosa y lleva tu marca a las calles de Quito y Guayaquil.\n\nEs un paraguas semiautomático de 27 pulgadas en poliéster con interior plateado, con mango en espuma y herraje metálico con fibra de vidrio. Se personaliza mediante técnica Screen para paraguas.\n\nEmpresas de sectores financiero, tecnológico, inmobiliario y consultoría lo regalan en lanzamientos de productos, ferias comerciales y como reconocimiento de fin de año.",
+    "shortDescription": "Paraguas de 27\" en poliéster con interior plateado y tu logo: presencia de marca en la rutina de clientes y colaboradores.",
     "features": [
-      "Diámetro de 27 pulgadas: cobertura amplia sin exceso de volumen, perfecto para uso urbano frecuente",
-      "Poliéster de calidad: resiste lluvia constante y mantiene su estructura después de meses de uso regular",
-      "Diseño trendy: se mantiene visualmente actualizado, reflejando una marca contemporánea y atenta a detalles",
-      "Personalización con tu logo: visibilidad en movimiento durante toda la temporada lluviosa",
-      "Estructura reforzada con fibra de vidrio en las varillas para mayor resistencia al viento."
+      "Medida de 27 pulgadas.",
+      "Poliéster con interior plateado.",
+      "Mango en espuma y herraje metálico con fibra de vidrio.",
+      "Apertura semiautomática.",
+      "Personalización con tu logo mediante técnica Screen para paraguas."
     ],
     "useCases": [
-      "Obsequio de lanzamiento de producto en ferias comerciales: distribuye 100 paraguas para que consultores y clientes potenciales lleven tu marca a sus actividades diarias",
-      "Campaña de fidelización con colaboradores: entrega como reconocimiento de fin de año en empresas grandes donde aseguran uso regular durante lluvias",
-      "Regalo corporativo en eventos de networking: regala en encuentros B2B financieros o inmobiliarios donde profesionales urbanos valoran artículos prácticos y de calidad"
+      "Obsequio de lanzamiento de producto en ferias comerciales: distribúyelos para que consultores y clientes potenciales lleven tu marca a sus actividades diarias",
+      "Campaña de fidelización con colaboradores: entrégalo como reconocimiento de fin de año",
+      "Regalo corporativo en eventos de networking: entrégalo en encuentros B2B del sector financiero o inmobiliario"
     ]
   },
   {
@@ -65242,7 +65293,7 @@
     "name": "Paraguas Trendy Poliester 27",
     "description": "Paraguas Trendy Poliester 27 personalizado con logo. Producto promocional para empresas en Ecuador.",
     "images": [
-      "https://cataprom.com/images/productos/7764.jpg"
+      "/images/products/paraguas-trendy-poliester-27-7764.jpg"
     ],
     "imagen_original_url": "https://cataprom.com/images/productos/7764.jpg",
     "seoTitle": "Paraguas Trendy Poliester 27 Personalizado Ecuador",
@@ -65254,18 +65305,19 @@
     "keywords": "paraguas trendy poliester 27, paraguas personalizado Ecuador, paraguas Quito, paraguas promocionales, paraguas corporativos",
     "quality_score": 100,
     "last_ai_update": "2026-05-31T20:50:02Z",
-    "story": "Un paraguas no es solo protección contra la lluvia: es un acompañante diario que lleva tu marca a todas partes. El Paraguas Trendy Poliester 27\" funciona como un recordatorio constante de tu empresa en momentos donde tus clientes realmente lo necesitan. Cuando llueve en Quito o Guayaquil, ese ejecutivo abre tu paraguas y ve tu logo durante 15-20 minutos. Ese gesture de cuidado genera una conexión emocional que un flyer o un correo nunca lograrían. Las empresas de banca, seguros y consultoría lo eligen porque combina utilidad inmediata con visibilidad prolongada: se usa en la calle, en el transporte, en eventos. Su diámetro de 27 pulgadas lo hace accesible para cualquier presupuesto de marketing, pero sin sacrificar impacto. El poliéster ofrece durabilidad real en climas tropicales donde el sol y la humedad degradan otros materiales rápidamente. A diferencia de otros regalos que terminan en un cajón, este acompaña al usuario durante años, multiplicando las exposiciones de marca de manera orgánica. Es el regalo que demuestra que tu empresa piensa en los detalles prácticos, no solo en impresionar.",
-    "shortDescription": "Paraguas personalizado de 27\" en poliéster de alta durabilidad: el regalo corporativo que se usa todos los días y posiciona tu marca donde más importa.",
+    "story": "Un paraguas no es solo protección contra la lluvia: es un objeto de uso diario que lleva tu marca a la calle. El Paraguas Trendy Poliester 27\" funciona como un recordatorio de tu empresa en los momentos en que tus clientes lo necesitan. Cuando llueve en Quito o Guayaquil, quien lo abre tiene tu logo a la vista. Las empresas de banca, seguros y consultoría lo eligen porque combina utilidad con visibilidad: se usa en la calle, en el transporte y en eventos.\n\nEs un paraguas semiautomático de 27 pulgadas en poliéster con interior plateado, con mango en espuma, herraje metálico y ocho cascos. Se personaliza mediante técnica Screen para paraguas. Es un regalo que muestra que tu empresa piensa en los detalles prácticos.",
+    "shortDescription": "Paraguas personalizado de 27\" en poliéster con interior plateado: un regalo corporativo práctico para llevar tu marca en los días de lluvia.",
     "features": [
-      "Diámetro de 27 pulgadas con cobertura amplia, ideal para uso ejecutivo y personal sin parecer excesivo",
-      "Material de poliéster tratado para resistir lluvia, sol intenso y humedad tropical de Ecuador",
-      "Personalización visible con logo o identidad corporativa mediante serigrafía o bordado sin alterar el diseño",
-      "Estructura reforzada que resiste vientos comunes en climas andinos y costeros de Latinoamérica"
+      "Medida de 27 pulgadas.",
+      "Poliéster con interior plateado.",
+      "Mango en espuma y herraje metálico, con ocho cascos.",
+      "Apertura semiautomática.",
+      "Personalización mediante técnica Screen para paraguas."
     ],
     "useCases": [
-      "Campañas de fidelización en temporada de lluvias: regala 50 paraguas a tus clientes principales en junio-agosto y estarán usando tu marca cada vez que llueva",
-      "Lanzamientos de productos y eventos corporativos: distribuye en conferencias, ferias comerciales o inauguraciones para crear conexión inmediata con asistentes",
-      "Obsequios para equipos de ventas y externos: proporciona a tu fuerza de ventas como herramienta de regalo diferenciador en visitas comerciales a clientes potenciales"
+      "Campañas de fidelización en temporada de lluvias: regala paraguas a tus clientes principales para que tu marca los acompañe en los días de lluvia",
+      "Lanzamientos de productos y eventos corporativos: distribúyelos en conferencias, ferias comerciales o inauguraciones",
+      "Obsequios para equipos de ventas: entrégalos a tu fuerza comercial como regalo para visitas a clientes potenciales"
     ]
   },
   {

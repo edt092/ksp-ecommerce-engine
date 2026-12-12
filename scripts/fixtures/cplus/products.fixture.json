@@ -1,0 +1,75 @@
+[
+  {
+    "id": "alcancia-test-1",
+    "slug": "alcancia-test-1",
+    "name": "Alcancía de prueba",
+    "images": [
+      "/images/products/alcancia-test-1.jpg"
+    ]
+  },
+  {
+    "id": "bowl-test-2",
+    "slug": "bowl-test-2",
+    "name": "Bowl de prueba",
+    "images": [
+      "https://cataprom.com/images/productos/2.jpg"
+    ]
+  },
+  {
+    "id": "sin-imagen-test-3",
+    "slug": "sin-imagen-test-3",
+    "name": "Producto sin imagen",
+    "images": []
+  },
+  {
+    "id": "dup-a-test-4",
+    "slug": "dup-a-test-4",
+    "name": "Organizador A",
+    "images": [
+      "/images/products/dup-a-test-4.jpg"
+    ],
+    "referencia_proveedor": "TE-334"
+  },
+  {
+    "id": "dup-b-test-5",
+    "slug": "dup-b-test-5",
+    "name": "Organizador B",
+    "images": [
+      "/images/products/dup-b-test-5.jpg"
+    ],
+    "referencia_proveedor": "TE-334"
+  },
+  {
+    "id": "set-de-bandas-elasticas-oferta-6560",
+    "slug": "set-de-bandas-elasticas-oferta-6560",
+    "name": "Set de Bandas Elásticas - Oferta",
+    "images": [
+      "/images/products/set-de-bandas-elasticas-oferta-6560.jpg"
+    ]
+  },
+  {
+    "id": "cargador-inalambrico-bamboo-square-oferta-9979",
+    "slug": "cargador-inalambrico-bamboo-square-oferta-9979",
+    "name": "Cargador Bamboo Square",
+    "images": [
+      "/images/products/cargador-inalambrico-bamboo-square-oferta-9979.jpg"
+    ]
+  },
+  {
+    "id": "organizador-de-escritorio-bamboo-con-cargador-oferta-9268",
+    "slug": "organizador-de-escritorio-bamboo-con-cargador-oferta-9268",
+    "name": "Organizador Bamboo",
+    "images": [
+      "/images/products/organizador-de-escritorio-bamboo-con-cargador-oferta-9268.jpg"
+    ]
+  },
+  {
+    "id": "vaso-test-9",
+    "slug": "vaso-test-9",
+    "name": "Vaso de prueba",
+    "images": [
+      "/images/products/vaso-test-9.jpg"
+    ],
+    "referencia_proveedor": "VA_136"
+  }
+]

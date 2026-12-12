@@ -85,3 +85,4 @@ scripts/*.py
 
 # Caché incremental de TypeScript
 *.tsbuildinfo
+/.cplus-tx/

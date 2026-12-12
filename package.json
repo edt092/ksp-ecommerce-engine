@@ -4,7 +4,7 @@
   "description": "Tienda de productos promocionales con storytelling y conversiones por WhatsApp",
   "scripts": {
     "dev": "next dev --turbo",
-    "prebuild": "node scripts/validate-unique-slugs.js && node scripts/split-products-by-category.js",
+    "prebuild": "node scripts/validate-unique-slugs.js && node scripts/image-localization.mjs validate && node scripts/split-products-by-category.js",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
@@ -13,7 +13,13 @@
     "seo:links": "node scripts/find-broken-internal-links.mjs",
     "seo:indexability": "node scripts/audit-indexability.mjs",
     "seo:indexing": "node scripts/analyze-indexing-reasons.mjs",
-    "seo:test": "node scripts/run-seo-tests.mjs"
+    "seo:test": "node scripts/run-seo-tests.mjs",
+    "images:audit": "node scripts/image-localization.mjs audit",
+    "images:localize": "node scripts/image-localization.mjs localize",
+    "images:validate": "node scripts/image-localization.mjs validate",
+    "images:cplus": "node scripts/cplus-image-migration.mjs",
+    "images:cplus:test": "node --test scripts/cplus-image-migration.test.mjs",
+    "images:loader:test": "node --test scripts/netlify-image-loader.test.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.553.0",
@@ -31,6 +37,7 @@
     "eslint-config-next": "^14.2.0",
     "pg": "^8.21.0",
     "postcss": "^8.4.38",
+    "sharp": "0.33.5",
     "tailwindcss": "^3.4.3",
     "typescript": "^6.0.3"
   }

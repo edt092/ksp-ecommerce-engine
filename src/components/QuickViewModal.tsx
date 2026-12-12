@@ -1,14 +1,22 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { displayName } from '@/lib/product-display';
+import ProductImageFallback, { reportImageError } from '@/components/ProductImageFallback';
 import { buildProductQuoteMessage, buildWhatsAppUrl, productReference, trackWhatsAppClick } from '@/lib/whatsapp';
 
 export default function QuickViewModal({ product, category, isOpen, onClose }) {
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+
+  // Un fallo de imagen pertenece a una apertura concreta: al abrir de nuevo el
+  // modal o cambiar de producto se vuelve a intentar la carga.
+  useEffect(() => {
+    setFailedSrc(null);
+  }, [product?.slug, isOpen]);
 
   // Diálogo accesible (docs/ux-improvement-2026-10-09, UX-08): foco inicial
   // en el botón de cierre, Tab contenido dentro del diálogo y retorno del foco
@@ -96,19 +104,16 @@ export default function QuickViewModal({ product, category, isOpen, onClose }) {
         <div className="grid md:grid-cols-2">
           {/* Image */}
           <div className="relative aspect-square bg-gray-50">
-            {product.images && product.images.length > 0 ? (
+            {product.images && product.images.length > 0 && failedSrc !== product.images[0] ? (
               <Image
                 src={product.images[0]}
                 alt={displayName(product)}
                 fill
                 className="object-contain p-8"
+                onError={() => { reportImageError(product.slug, product.images[0]); setFailedSrc(product.images[0]); }}
               />
             ) : (
-              <div className="absolute inset-0 flex items-center justify-center">
-                <svg className="w-24 h-24 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
-              </div>
+              <ProductImageFallback name={displayName(product)} slug={product.slug} failedSrc={failedSrc || ''} />
             )}
           </div>
 
