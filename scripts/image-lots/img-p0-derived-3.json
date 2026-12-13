@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "lot": "img-p0-derived-3",
+  "site": "kronosolopromocionales.com",
+  "derivative": true,
+  "approval": {
+    "by": "propietario",
+    "transformationAuthorizedAt": "2026-12-13",
+    "transformationDocument": "tarea53.txt (DECISIÓN 3)",
+    "visualApprovalAt": "2026-12-13",
+    "visualApprovalDocument": "tarea54.txt (DECISIÓN 2)",
+    "refs": [
+      "VA-431",
+      "VA-156",
+      "VA-224"
+    ],
+    "visualReviewConfirms": [
+      "cajas completamente sobre fondo blanco",
+      "ningún píxel del producto alterado",
+      "ninguna sombra del producto eliminada",
+      "cero cambios fuera de las cajas",
+      "sin recorte",
+      "sin cambio de resolución",
+      "sin artefactos visuales perceptibles",
+      "sin IA generativa"
+    ],
+    "excluded": {
+      "VA-598": "RETENIDA: el sello ECO NATURE toca el producto; no se edita ni se publica"
+    }
+  },
+  "responsible": "Claude Code (generación y verificación automática), bajo aprobación del propietario",
+  "policy": "Derivado de la fotografía oficial del proveedor de la REF exacta (no hay versión oficial sin sello). Única transformación: relleno con blanco puro (255,255,255) de las cajas declaradas del sello; misma resolución y encuadre; sin recorte, sin escalado previo, sin IA generativa ni reconstrucción. Los PNG maestros no se versionan en el sitio: se conservan como respaldo verificable fuera del deploy (SHA-256 abajo).",
+  "algorithm": {
+    "description": "derivado = original.copy(); para cada caja [x0, y0, x1, y1) (x1/y1 exclusivos): derivado[y0:y1, x0:x1] = (255,255,255); PNG sin pérdida",
+    "tools": "Python numpy + Pillow",
+    "deterministic": true,
+    "checks": [
+      "anillo de 6 px alrededor de cada caja con todos los canales >= 245",
+      "ningún componente (8-conectividad, umbrales <240 y <250) que entra en la caja sale de ella",
+      "cero píxeles modificados fuera de las cajas",
+      "cero píxeles no blancos dentro de las cajas",
+      "reproducción idéntica del maestro en TAREA53 y TAREA54"
+    ]
+  },
+  "encoding": {
+    "format": "webp",
+    "quality": 82,
+    "effort": 5,
+    "maxSide": 1200,
+    "withoutEnlargement": true,
+    "metadata": "ninguno",
+    "encoder": "sharp 0.33.5 / libvips 8.15.3"
+  },
+  "items": [
+    {
+      "slug": "portacomida-sencillo-con-cubiertos-produccion-nacional-5389",
+      "productId": "articulos-cocina-portacomida-sencillo-con-cubierto",
+      "categoryId": "hogar",
+      "providerRef": "VA-431",
+      "providerName": "PORTACOMIDA SENCILLO CON CUBIERTOS",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/VA-431/portacomida-sencillo-con-cubiertos---producci-n-nacional",
+      "commercialStatus": "TEMPORARILY_OUT_OF_STOCK",
+      "previousImage": "https://cataprom.com/images/productos/5389.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-va-431.webp",
+      "sha256": "987cf472dda6f0570fe887e86affb22e3473fbeda56292f1bccb2f42c9f17a59",
+      "bytes": 60006,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "derivative": true,
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FVA-431%2F1.jpg?alt=media",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 359648,
+        "size": "1000x1000",
+        "sha256": "938a4e7ae6abb2479e7a87f95052a799713756761d7608bfc45c4fd76a18aae9",
+        "downloadedAt": "2026-12-13T09:29:22Z",
+        "badges": "ORIGIN_BADGE «PRODUCCIÓN NACIONAL» + COMMERCIAL_BADGE «También disponible · Línea ECO NATURE»"
+      },
+      "transformation": {
+        "boxes": [
+          {
+            "badge": "ORIGIN_BADGE «PRODUCCIÓN NACIONAL»",
+            "xyxyExclusive": [
+              36,
+              27,
+              240,
+              187
+            ],
+            "widthHeight": [
+              204,
+              160
+            ],
+            "ringMinValue6px": 255,
+            "componentsLeakingOut": 0,
+            "gapToProductPx": 98
+          },
+          {
+            "badge": "COMMERCIAL_BADGE «También disponible · Línea ECO NATURE»",
+            "xyxyExclusive": [
+              612,
+              21,
+              989,
+              171
+            ],
+            "widthHeight": [
+              377,
+              150
+            ],
+            "ringMinValue6px": 255,
+            "componentsLeakingOut": 0,
+            "gapToProductPx": 94
+          }
+        ],
+        "fill": [
+          255,
+          255,
+          255
+        ],
+        "boxPixels": 89190,
+        "changedPixels": 39782,
+        "changedPercent": 3.978,
+        "changedOutsideBoxes": 0,
+        "nonWhiteLeftInBoxes": 0,
+        "sameResolution": true,
+        "masterPngSha256": "939d3c0970294c445f09ec67999a159f72c6da0ab13cc3aa50bbd4684e3a1d26",
+        "masterSize": "1000x1000",
+        "webpBoxesAllWhite": true
+      },
+      "badges": "REMOVED_BY_DERIVATIVE (ORIGIN_BADGE «PRODUCCIÓN NACIONAL» + COMMERCIAL_BADGE «También disponible · Línea ECO NATURE»)",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "slug": "mouse-pad-frost-produccion-nacional-2006",
+      "productId": "mouse-pad-frost-produccion-nacional-2006",
+      "categoryId": "produccion-nacional",
+      "providerRef": "VA-156",
+      "providerName": "MOUSE PAD FROST - STOCK TELEFÓNICAMENTE",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/VA-156/mouse-pad-frost---producci-n-nacional",
+      "commercialStatus": "TEMPORARILY_OUT_OF_STOCK",
+      "previousImage": "https://cataprom.com/images/productos/2006.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-va-156.webp",
+      "sha256": "d2f6f311dcab0d143cbd19f5e41d871daa28cfc7d7d28b4af03f22ec3263d3ee",
+      "bytes": 26300,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "derivative": true,
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FVA-156%2F1.jpg?alt=media",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 795722,
+        "size": "1000x1000",
+        "sha256": "f7b3f8d2c87d0ec1d912a5b4144608cdfde1eafa0b376efe6cd28a7d72f832cc",
+        "downloadedAt": "2026-12-13T09:29:25Z",
+        "badges": "ORIGIN_BADGE «PRODUCCIÓN NACIONAL»"
+      },
+      "transformation": {
+        "boxes": [
+          {
+            "badge": "ORIGIN_BADGE «PRODUCCIÓN NACIONAL»",
+            "xyxyExclusive": [
+              36,
+              15,
+              240,
+              175
+            ],
+            "widthHeight": [
+              204,
+              160
+            ],
+            "ringMinValue6px": 253,
+            "componentsLeakingOut": 0,
+            "gapToProductPx": 9
+          }
+        ],
+        "fill": [
+          255,
+          255,
+          255
+        ],
+        "boxPixels": 32640,
+        "changedPixels": 17897,
+        "changedPercent": 1.79,
+        "changedOutsideBoxes": 0,
+        "nonWhiteLeftInBoxes": 0,
+        "sameResolution": true,
+        "masterPngSha256": "ac0b66bb657e20fa43c7c2a0ae3a177b1364765175c525474e7266e83ec006e5",
+        "masterSize": "1000x1000",
+        "webpBoxesAllWhite": true
+      },
+      "badges": "REMOVED_BY_DERIVATIVE (ORIGIN_BADGE «PRODUCCIÓN NACIONAL»)",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "slug": "mug-mediano-club-produccion-nacional-2873",
+      "productId": "mug-mediano-club-produccion-nacional-2873",
+      "categoryId": "produccion-nacional",
+      "providerRef": "VA-224",
+      "providerName": "MUG MEDIANO CLUB 7 OZ (STOCK TELEFÓNICAMENTE)",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/VA-224/mug-mediano-club---producci-n-nacional",
+      "commercialStatus": "TEMPORARILY_OUT_OF_STOCK",
+      "previousImage": "https://cataprom.com/images/productos/2873.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-va-224.webp",
+      "sha256": "d77440881e79446cceaec704caf3a946d74e48531cdedcfff296485e75c43955",
+      "bytes": 28780,
+      "size": "800x800",
+      "contentType": "image/webp",
+      "derivative": true,
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/images_promos%2F1.FOTOS-WEB%2FVA-224%2F1.jpg?alt=media",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 103893,
+        "size": "800x800",
+        "sha256": "1eb10b84e910166923206cba669479143833fd2367e2f2cb41c26057d366d6cb",
+        "downloadedAt": "2026-12-13T09:29:26Z",
+        "badges": "ORIGIN_BADGE «PRODUCCIÓN NACIONAL»"
+      },
+      "transformation": {
+        "boxes": [
+          {
+            "badge": "ORIGIN_BADGE «PRODUCCIÓN NACIONAL»",
+            "xyxyExclusive": [
+              22,
+              23,
+              208,
+              84
+            ],
+            "widthHeight": [
+              186,
+              61
+            ],
+            "ringMinValue6px": 245,
+            "componentsLeakingOut": 0,
+            "gapToProductPx": 5
+          }
+        ],
+        "fill": [
+          255,
+          255,
+          255
+        ],
+        "boxPixels": 11346,
+        "changedPixels": 6127,
+        "changedPercent": 0.957,
+        "changedOutsideBoxes": 0,
+        "nonWhiteLeftInBoxes": 0,
+        "sameResolution": true,
+        "masterPngSha256": "d5e39b074066bd4a14b1f74cd5d49adff588471b9ffe9f857e3a67c14d73e726",
+        "masterSize": "800x800",
+        "webpBoxesAllWhite": true
+      },
+      "badges": "REMOVED_BY_DERIVATIVE (ORIGIN_BADGE «PRODUCCIÓN NACIONAL»)",
+      "reviewedAt": "2026-12-13"
+    }
+  ]
+}
