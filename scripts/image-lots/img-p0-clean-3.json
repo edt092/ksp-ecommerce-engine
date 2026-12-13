@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "lot": "img-p0-clean-3",
+  "site": "kronosolopromocionales.com",
+  "approval": {
+    "by": "propietario",
+    "at": "2026-12-12",
+    "document": "tarea50.txt (DECISIÓN 6)",
+    "cases": [
+      3,
+      4,
+      28
+    ],
+    "excluded": {
+      "1": "ML-372 descatalogado",
+      "19": "ML-376 descatalogado",
+      "29": "ML-383 en revisión frente a ML-383-1"
+    },
+    "reduced": {
+      "by": "propietario",
+      "at": "2026-12-13",
+      "document": "tarea51.txt (DECISIÓN 1, opción b)",
+      "note": "Lote reducido de 10 a 3 casos: solo se publican fotos sin sellos. Las fotos con sellos de origen o comerciales del proveedor quedan fuera por la política de sellos (scripts/cplus/policy.json), sin excepción."
+    }
+  },
+  "policy": "Solo productos ACTIVE o TEMPORARILY_OUT_OF_STOCK (TAREA49). Fuente: foto del proveedor por REF exacta, la misma revisada en TAREA48 (SHA-256 idéntico). Sin recortes ni ediciones.",
+  "encoding": {
+    "format": "webp",
+    "quality": 82,
+    "effort": 5,
+    "maxSide": 1200,
+    "withoutEnlargement": true,
+    "metadata": "ninguno",
+    "encoder": "sharp 0.33.5 / libvips 8.15.3"
+  },
+  "items": [
+    {
+      "case": 3,
+      "slug": "llavero-silver-ml-196-3359",
+      "productId": "master-line-3359",
+      "categoryId": "master-line",
+      "providerRef": "ML-196",
+      "providerName": "LLAVERO ML-196",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/ML-196/llavero-silver-ml-196",
+      "commercialStatus": "ACTIVE",
+      "providerStockAtCheck": 4400,
+      "commercialLabel": null,
+      "previousImage": "https://cataprom.com/images/productos/3359.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-ml-196.webp",
+      "sha256": "64951a608f363f9d6e7634b09f4d5c42c85d809e93f0ed5114d8603fb5defce4",
+      "bytes": 23246,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FML-196%2F1.jpg?alt=media",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 612052,
+        "size": "1000x1000",
+        "sha256": "3d8adf250ed65b06a940fab11e0a38eee9ba16d310abcdca43c9ce5c1077a58a",
+        "reviewedSha256TAREA48": "3d8adf250ed65b06a940fab11e0a38eee9ba16d310abcdca43c9ce5c1077a58a",
+        "downloadedAt": "2026-12-13T01:27:50Z"
+      },
+      "historicPhoto": {
+        "locator": "promogimmicks-fullstack-commerce:public/img/productos/llavero-silver-ml-196-3359.jpg",
+        "sha256": "d837e16db2dda63b56261084dc759c77ad9a043dc10df2656402dc49119d7ce5",
+        "dhashSimilarity": 0.758
+      },
+      "badges": "CLEAN",
+      "visualCheck": "Otro render del proveedor: mismo llavero en forma de casa (chimenea, argolla y eslabón iguales); añade la caja negra individual que la ficha del proveedor documenta («Metálico. Caja negra individual»). Sin diferencia estructural."
+    },
+    {
+      "case": 4,
+      "slug": "llavero-silver-ml-259-4790",
+      "productId": "master-line-4790",
+      "categoryId": "master-line",
+      "providerRef": "ML-259",
+      "providerName": "LLAVERO ML-259",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/ML-259/llavero-silver-ml-259",
+      "commercialStatus": "ACTIVE",
+      "providerStockAtCheck": 4396,
+      "commercialLabel": null,
+      "previousImage": "https://cataprom.com/images/productos/4790.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-ml-259.webp",
+      "sha256": "e14b226e7ac17c671d883e6b7ced34b3d63ca7675d0fa8e4128aaf4ecb55f9f9",
+      "bytes": 29440,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FML-259%2F1.jpg?alt=media",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 627370,
+        "size": "1000x1000",
+        "sha256": "6090009ddc451e34b5374cef35fb2ff824a632505a9ebba348983a56d107176b",
+        "reviewedSha256TAREA48": "6090009ddc451e34b5374cef35fb2ff824a632505a9ebba348983a56d107176b",
+        "downloadedAt": "2026-12-13T01:27:54Z"
+      },
+      "historicPhoto": {
+        "locator": "promogimmicks-fullstack-commerce:public/img/productos/llavero-silver-ml-259-4790.jpg",
+        "sha256": "5c7380ded653d48b52d0532416a97df917800db37560ea9e2e7f8c5c88a8eed5",
+        "dhashSimilarity": 0.996
+      },
+      "badges": "CLEAN",
+      "visualCheck": "Misma foto que la histórica (mismo modelo, colores y composición)."
+    },
+    {
+      "case": 28,
+      "slug": "medidor-de-presion-para-neumaticos-13297",
+      "productId": "medidor-de-presion-para-neumaticos-13297",
+      "categoryId": "herramientas",
+      "providerRef": "HE-315",
+      "providerName": "MEDIDOR DIGITAL DE PRESIÓN PARA NEUMÁTICOS",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/HE-315/medidor-digital-de-presi-n-para-neum-ticos",
+      "commercialStatus": "ACTIVE",
+      "providerStockAtCheck": 883,
+      "commercialLabel": null,
+      "previousImage": "https://cataprom.com/images/productos/13297.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-he-315.webp",
+      "sha256": "601c315e4bbe9010de5c96997249b00ea4c13a89024e627846a557b699b7df49",
+      "bytes": 28568,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FHE-315%2F1.jpg?alt=media",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 219305,
+        "size": "1000x1000",
+        "sha256": "d0ff532a93bb6fda444d95767ee9c112b19675f7dcf8c5af66a3029de5425fd0",
+        "reviewedSha256TAREA48": "d0ff532a93bb6fda444d95767ee9c112b19675f7dcf8c5af66a3029de5425fd0",
+        "downloadedAt": "2026-12-13T01:28:17Z"
+      },
+      "historicPhoto": {
+        "locator": "promogimmicks-fullstack-commerce:public/img/productos/medidor-de-presion-para-neumaticos-13297.jpg",
+        "sha256": "a898bb10b1c8f0f6ae70097fe0dce5fb96080088c55b8e7c9c09e0fe1c62ea29",
+        "dhashSimilarity": 0.996
+      },
+      "badges": "CLEAN",
+      "visualCheck": "Misma foto que la histórica (mismo modelo, colores y composición)."
+    }
+  ]
+}
