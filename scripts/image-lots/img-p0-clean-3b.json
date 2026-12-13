@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "lot": "img-p0-clean-3b",
+  "site": "kronosolopromocionales.com",
+  "approval": {
+    "by": "propietario",
+    "at": "2026-12-13",
+    "document": "tarea53.txt (DECISIÓN 2)",
+    "refs": [
+      "TE-515",
+      "VA-809",
+      "HO-72"
+    ],
+    "scope": "TE-515 solo en la ficha canónica; la ficha duplicada (soporte-para-moviles-strike-produccion-nacionalmas-10282) no se modifica: su consolidación sigue bloqueada hasta tener GSC reciente.",
+    "excluded": {
+      "VA-598": "RETENIDA: todas las fotos oficiales llevan el sello ECO NATURE, que toca el producto",
+      "VA-431": "derivado sin sello en lote separado img-p0-derived-3 (pendiente de aprobación visual)",
+      "VA-156": "derivado sin sello en lote separado img-p0-derived-3 (pendiente de aprobación visual)",
+      "VA-224": "derivado sin sello en lote separado img-p0-derived-3 (pendiente de aprobación visual)"
+    }
+  },
+  "policy": "Fotografía oficial del proveedor SIN sellos, de la galería de la ficha de la REF exacta (carrusel de la propia ficha; se excluyen productos relacionados). Es la misma URL registrada en el snapshot del proveedor del 2026-12-13 y el mismo SHA-256 revisado en TAREA52, verificado de nuevo al descargar. Sin recortes ni ediciones. La exclusión C+ COORDINATION_PENDING_6B de scripts/cplus/policy.json solo rige la migración automática C+; este lote es manual y aprobado por el propietario.",
+  "encoding": {
+    "format": "webp",
+    "quality": 82,
+    "effort": 5,
+    "maxSide": 1200,
+    "withoutEnlargement": true,
+    "metadata": "ninguno",
+    "encoder": "sharp 0.33.5 / libvips 8.15.3"
+  },
+  "items": [
+    {
+      "slug": "soporte-para-moviles-strike-produccion-nacional-10282",
+      "productId": "soporte-para-moviles-strike-produccion-nacional-10282",
+      "categoryId": "produccion-nacional",
+      "providerRef": "TE-515",
+      "providerName": "SOPORTE PARA MÓVILES STRIKE",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/TE-515/soporte-para-m-viles-strike-producci-n-nacional",
+      "commercialStatus": "ACTIVE",
+      "commercialLabel": null,
+      "previousImage": "https://cataprom.com/images/productos/10282.jpg",
+      "previousImageAlsoUsedBy": [
+        "soporte-para-moviles-strike-produccion-nacionalmas-10282"
+      ],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-te-515.webp",
+      "sha256": "afbcaa1b08cf3481f1e09fc55cae34c803c326692f27e438307b9f6d115a2c9e",
+      "bytes": 34848,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/app_images%2F1795625643922-1.jpg?alt=media",
+        "origin": "galería de la ficha del proveedor (carrusel swiper img_zoom de la REF exacta) = snapshot_image_url",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 294717,
+        "size": "1000x1000",
+        "sha256": "b4810f8a8b0b97e084486e61a9e97b0eb3f2f5ebb82d9d120b1e88131577023b",
+        "reviewedSha256TAREA52": "b4810f8a8b0b97e084486e61a9e97b0eb3f2f5ebb82d9d120b1e88131577023b",
+        "downloadedAt": "2026-12-13T08:42:54Z"
+      },
+      "replacesBadgedSource": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FTE-515%2F1.jpg?alt=media",
+        "sha256": "ef8256750522501ab04a6752295abf89443584ff5ac4b489ac66f1d2bbcbf920",
+        "note": "versión con sello «PRODUCCIÓN NACIONAL» retenida en TAREA51"
+      },
+      "historicPhoto": {
+        "locator": "promogimmicks-fullstack-commerce:public/img/productos/soporte-para-moviles-strike-produccion-nacional-10282.jpg",
+        "sha256": "f00e7299f8a344cd9047351be0d3aef816d63a3d1e76b849347e23dfca2578e9",
+        "dhashSimilarity": 0.957
+      },
+      "badges": "CLEAN",
+      "visualCheck": "Misma foto oficial que la histórica (mismos soportes amarillo y azul, teléfono y cinco miniaturas de color, mismo encuadre); solo falta el sello «PRODUCCIÓN NACIONAL» de la esquina superior izquierda. Sin recorte ni edición.",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "slug": "bowl-plastico-liso-produccion-nacional-8731",
+      "productId": "hogar-8731",
+      "categoryId": "hogar",
+      "providerRef": "VA-809",
+      "providerName": "BOWL PLÁSTICO LISO",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/VA-809/bowl-pl-stico-liso---producci-n-nacional",
+      "commercialStatus": "ACTIVE",
+      "commercialLabel": null,
+      "previousImage": "https://cataprom.com/images/productos/8731.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-va-809.webp",
+      "sha256": "8835e7a37212b58e9d1e15d82c5c46d9f5a3d342139aedca05a28b6bf6635d39",
+      "bytes": 61320,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/app_images%2F1793028231117-1.jpg?alt=media",
+        "origin": "galería de la ficha del proveedor (carrusel swiper img_zoom de la REF exacta) = snapshot_image_url",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 375391,
+        "size": "1000x1000",
+        "sha256": "fef9292d011582126dd1699dc2fe90d40336aefeb2b4b38a57f7346bd212ca30",
+        "reviewedSha256TAREA52": "fef9292d011582126dd1699dc2fe90d40336aefeb2b4b38a57f7346bd212ca30",
+        "downloadedAt": "2026-12-13T08:42:57Z"
+      },
+      "replacesBadgedSource": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FVA-809%2F1.jpg?alt=media",
+        "sha256": "f4e67cf16edaad49018e856ea1ff094b6a100955fa30a56e0014c6a22e6e1371",
+        "note": "versión con sello «PRODUCCIÓN NACIONAL» retenida en TAREA51"
+      },
+      "historicPhoto": {
+        "locator": "promogimmicks-fullstack-commerce:public/img/productos/bowl-plastico-liso-produccion-nacional-8731.jpg",
+        "sha256": "91c1189e43bd332e4dece181ee07356438061524de35a8be2d70262e10e04ea0",
+        "dhashSimilarity": 0.969
+      },
+      "badges": "CLEAN",
+      "visualCheck": "Misma foto oficial que la histórica (bowl rojo con palomitas y cuatro miniaturas de color, mismo encuadre); solo falta el sello «PRODUCCIÓN NACIONAL». Sin recorte ni edición.",
+      "reviewedAt": "2026-12-13"
+    },
+    {
+      "slug": "portavasos-plastico-set-x-4-y-base-produccion-nacional-3348",
+      "productId": "portavasos-plastico-set-x-4-y-base-produccion-nacional-3348",
+      "categoryId": "bar-y-vino",
+      "providerRef": "HO-72",
+      "providerName": "PORTAVASOS PLÁSTICO (SET X 4 Y BASE) - PROD NAL",
+      "providerPage": "https://catalogospromocionales.com/producto-cataprom/HO-72/portavasos-pl-stico-set-x-4-y-base---producci-n-nacional",
+      "commercialStatus": "ACTIVE",
+      "commercialLabel": null,
+      "previousImage": "https://cataprom.com/images/productos/3348.jpg",
+      "previousImageAlsoUsedBy": [],
+      "previousImageStatus": "BROKEN (cataprom.com: DNS caído / CDN 502, TAREA48)",
+      "image": "/images/products/cp-ho-72.webp",
+      "sha256": "5ce038332402ebed3b576e0445f08dbf2f40651cabb13e5672df7f07dec9466f",
+      "bytes": 71188,
+      "size": "1000x1000",
+      "contentType": "image/webp",
+      "source": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/app_images%2F1795721594200-1.jpg?alt=media",
+        "origin": "galería de la ficha del proveedor (carrusel swiper img_zoom de la REF exacta) = snapshot_image_url",
+        "http": 200,
+        "contentType": "image/jpeg",
+        "bytes": 406003,
+        "size": "1000x1000",
+        "sha256": "4fd6a501ceba469b27276e4f6213ae5f9eb60335ff46a79cddd1d240252cb417",
+        "reviewedSha256TAREA52": "4fd6a501ceba469b27276e4f6213ae5f9eb60335ff46a79cddd1d240252cb417",
+        "downloadedAt": "2026-12-13T08:43:00Z"
+      },
+      "replacesBadgedSource": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/promos-278023.appspot.com/o/products%2FHO-72%2F1.jpg?alt=media",
+        "sha256": "02e07c86d06dcf2929f4eafb626a0e3ec447c626065ab909fb37d3751816d06a",
+        "note": "versión con sello «PRODUCCIÓN NACIONAL» retenida en TAREA51"
+      },
+      "historicPhoto": {
+        "locator": "promogimmicks-fullstack-commerce:public/img/productos/portavasos-plastico-set-x-4-y-base-produccion-nacional-3348.jpg",
+        "sha256": "0ff94481f4bf34dfee4861c152d79e3e7b9d56a84893b668a165e5d45b1e2045",
+        "dhashSimilarity": 0.961
+      },
+      "badges": "CLEAN",
+      "visualCheck": "Misma foto oficial que la histórica (vaso sobre portavasos rojo, set apilado y tres portavasos de color, mismo encuadre); solo falta el sello «PRODUCCIÓN NACIONAL». Sin recorte ni edición.",
+      "reviewedAt": "2026-12-13"
+    }
+  ]
+}
