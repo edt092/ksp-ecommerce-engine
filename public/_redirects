@@ -836,3 +836,10 @@
 # 301 — Consolidación TE-515 (tarea56, aprobado por el propietario). Misma REF TE-515 y mismo ID de proveedor 10282.
 # Duplicada retirada de data/products.json. Una sola regla: Netlify normaliza la barra final antes de evaluar _redirects.
 /productos/soporte-para-moviles-strike-produccion-nacionalmas-10282    /productos/soporte-para-moviles-strike-produccion-nacional-10282/    301
+
+# 410 Gone — productos retirados sin reemplazo (tarea56 §4, aprobado por el propietario). Sin redirect a home,
+# categoría ni producto parecido. Cuerpo = 404 del sitio (noindex, sin canonical ni Product JSON-LD).
+# ML-383 NO se redirige a ML-383-1 (similar, no equivalente). Una regla por URL: Netlify normaliza la barra final.
+/productos/set-de-llavero-y-portatarjetas-ml-372-oferta-8606    /404.html    410
+/productos/portatarjetas-ml-376-oferta-8610    /404.html    410
+/productos/set-ml-383-9191    /404.html    410
