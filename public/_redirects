@@ -832,3 +832,10 @@
 /productos/ecologica-vita-bolsa-reutilizable-hecha-en-mexico-9364/   /productos/bolsa-en-cambrel-multiusos-vita-prod-nacional-9364/   301
 /productos/descanso-tricolor-cojin-de-viaje-3-en-1-9333   /productos/cojin-de-viaje-triple-uso-produccion-nacional-9333/   301
 /productos/descanso-tricolor-cojin-de-viaje-3-en-1-9333/   /productos/cojin-de-viaje-triple-uso-produccion-nacional-9333/   301
+
+# 410 Gone — productos retirados sin reemplazo (tarea56 §4, aprobado por el propietario). Sin redirect a home,
+# categoría ni producto parecido. Cuerpo = 404 del sitio (noindex, sin canonical ni Product JSON-LD).
+# ML-383 NO se redirige a ML-383-1 (similar, no equivalente). Una regla por URL: Netlify normaliza la barra final.
+/productos/set-de-llavero-y-portatarjetas-ml-372-oferta-8606    /404.html    410
+/productos/portatarjetas-ml-376-oferta-8610    /404.html    410
+/productos/set-ml-383-9191    /404.html    410
