@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": 1,
+  "lot": "kronosolo-s2-lote2",
+  "site": "kronosolo",
+  "status": "APPROVED_FOR_APPLY",
+  "approvedBy": "Dagon (propietario) — TAREA58: publicar los SAFE_TO_PUBLISH recalculados en lotes de 50–75 con PR, Deploy Preview, merge y verificación de producción",
+  "pushAuthorized": true,
+  "prAuthorized": true,
+  "mergeAuthorized": true,
+  "authorization": {
+    "stage": "APPROVED_FOR_MERGE",
+    "approvedBy": "Dagon",
+    "authorizedAt": "2026-12-14",
+    "task": "TAREA58 (sesión 2)",
+    "scope": "Branch, apply, PR, Deploy Preview, merge (merge commit, --match-head-commit) y una verificación de producción si todas las pruebas y la auditoría visual pasan.",
+    "notAuthorized": [
+      "redirects, 410, consolidaciones o bajas",
+      "squash, rebase o force push",
+      "productos fuera de SAFE_TO_PUBLISH",
+      "tocar los 196 productos con foto pendiente, los 8 posts del blog, TE-515, ML-383-1, CSP/GA4 u og:image"
+    ]
+  },
+  "approvedAt": "2026-12-14",
+  "cutoffDate": "2026-12-14",
+  "auditedMain": "a31a2046afc8fbbd46c287a2ba3abfcb4290ff1f",
+  "sourceDataCommit": "ce2fdafacae167b97f301e629aee4a9f14cdad28",
+  "verifyCommit": "ba47cc449b2ca3b3ecfc01359f1747e5e751277b",
+  "imageCommit": "d1c0260b5c10e3a718808b2c70af560352eb95a7",
+  "noAutomaticSubstitution": true,
+  "classification": {
+    "script": "clasificación TAREA58 (reproducible: snapshot proveedor 2026-12-13T00-37-41-125Z, provider-details, origin/main, TAREA43)",
+    "safeTotal": 102,
+    "lotCount": 2
+  },
+  "items": [
+    {
+      "position": 1,
+      "candidateId": "morral-backpack-valter-va-1114",
+      "referencia": "VA-1114",
+      "slug": "morral-backpack-valter-va-1114",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "67be2b014cf3d3a3804a232bfbb245d51c7bf80413a242be1fd4f1583f1466e4",
+      "image": {
+        "path": "/images/products/cp-va-1114.webp",
+        "blob": "442a018eebc4971808231e8441948cde162bab81",
+        "sha256": "86ccc491a88f81888cf3ce3d1bdf10912e5ef331f1cd01e5332cc2a757b30dd0"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 127, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1114/morral-backpack-valter",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 2,
+      "candidateId": "morral-backpack-nammu-va-1124",
+      "referencia": "VA-1124",
+      "slug": "morral-backpack-nammu-va-1124",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "1ef98e0c22fde3e896cfa40fc328ca95922d07461cc1ac5606e4be219a48bd9a",
+      "image": {
+        "path": "/images/products/cp-va-1124.webp",
+        "blob": "1490a453a9b8e8a9dfd79b5843b51ddb0eef7957",
+        "sha256": "dccd88d353fad84ecdffa31a524c8144eeb34d2cc6e4331e12da4960684d359a"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.475, en tránsito 2.300)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1124/morral-backpack-nammu",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 3,
+      "candidateId": "funda-portalaptop-galaxy-rpet-va-1130",
+      "referencia": "VA-1130",
+      "slug": "funda-portalaptop-galaxy-rpet-va-1130",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "e778b94b0285437be474c89bfe5bb630858a4b1bd763c73883e93a7b0fac938c",
+      "image": {
+        "path": "/images/products/cp-va-1130.webp",
+        "blob": "f8d6cc8a85aa558a94b804472cd814c7d602c478",
+        "sha256": "31b46638b5f270a3f98600fa28077bc0faa2ae03fc6425fdbbb98a3a54e7b302"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -1, en tránsito 2.700)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1130/funda-portalaptop-galaxy-rpet",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 4,
+      "candidateId": "bolso-multiusos-aurora-rpet-va-1132",
+      "referencia": "VA-1132",
+      "slug": "bolso-multiusos-aurora-rpet-va-1132",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "5801a81e2d4971e537a150d43eb54589379f73f668285714ac890e3b9cda2337",
+      "image": {
+        "path": "/images/products/cp-va-1132.webp",
+        "blob": "5cfbf69ba94d299194b8acad8e2c82c6dee7e053",
+        "sha256": "88c385c07c04b226fe9876672497657570073e6d56c0331903cc0d618c943ce3"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 3.234, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1132/bolso-multiusos-aurora-rpet",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 5,
+      "candidateId": "morral-backpack-2-en-1-va-1137",
+      "referencia": "VA-1137",
+      "slug": "morral-backpack-2-en-1-va-1137",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "43e0d2380e6da7febfef02bf314ad98304a8e5bd94dd166b8c6fda6593599ff6",
+      "image": {
+        "path": "/images/products/cp-va-1137.webp",
+        "blob": "7eaeadf4dbc4308f10dd757ca84620d6b6eaadfd",
+        "sha256": "6943407153e95e3036502a49f058716f0c66b7b98acb409c469134e4e4f2428b"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.534, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1137/morral-backpack-2-en-1",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 6,
+      "candidateId": "nevera-cooler-cookie-va-1138",
+      "referencia": "VA-1138",
+      "slug": "nevera-cooler-cookie-va-1138",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "4baf0de9fc3d5f1b86a595fdc1e93db82439710c0dc58668ca2ba2466de4f892",
+      "image": {
+        "path": "/images/products/cp-va-1138.webp",
+        "blob": "bdb46f767e5c0e6d0036795a0ae9897b00e7f2d0",
+        "sha256": "722bb3e831d4c84034b4de5e41bf6ad6a7d9d23a22df53f51d92dc29681ed064"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 3.886, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1138/nevera-cooler-cookie",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 7,
+      "candidateId": "bolsa-con-nevera-cooler-va-1164",
+      "referencia": "VA-1164",
+      "slug": "bolsa-con-nevera-cooler-va-1164",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "ff091a41644928cade5b2ec4efa1bdc425c31e1883b604ba0622b56e78ec1189",
+      "image": {
+        "path": "/images/products/cp-va-1164.webp",
+        "blob": "d0509a976465cfdada88f7205e8919571171097c",
+        "sha256": "ee21a35aec8481029cdbb685d0341a5a6cbbf0514d2a8939924cf824c9ffa232"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.836, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1164/bolsa-con-nevera-cooler",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 8,
+      "candidateId": "organizador-glimmer-va-1166",
+      "referencia": "VA-1166",
+      "slug": "organizador-glimmer-va-1166",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "781372cb7599fa2f4844e2f10b450a889d0500b07078d09dccd7ff4f4aef9a2c",
+      "image": {
+        "path": "/images/products/cp-va-1166.webp",
+        "blob": "e7a37c10d54457015e45dba97b02ffa817db3a92",
+        "sha256": "98a024135e33c85ca9ea95d9fe575b127c8f6e33b11ffb816a1d54fff5745931"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 775, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1166/organizador-glimmer",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 9,
+      "candidateId": "organizador-cronus-va-1267",
+      "referencia": "VA-1267",
+      "slug": "organizador-cronus-va-1267",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "50da6b10c072ad2c90608f083ca47139082e3a9262b9282c38109b4011f1049e",
+      "image": {
+        "path": "/images/products/cp-va-1267.webp",
+        "blob": "2053105f1882d1957113f641204dbfcb84afcbb9",
+        "sha256": "ac28c0f7c3a45708bdf68cf840c514b6a19851caab2a2edf95a250222599784d"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.643, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1267/organizador-cronus",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 10,
+      "candidateId": "organizador-kemet-va-1275",
+      "referencia": "VA-1275",
+      "slug": "organizador-kemet-va-1275",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "3f9bde6615452f6377fcc188b5459cf142c046ca0cea1f5b8b6edcf7818ba80c",
+      "image": {
+        "path": "/images/products/cp-va-1275.webp",
+        "blob": "8d7db83d42a176f03cc52643eb7b72bc097ab7bb",
+        "sha256": "9fca918f232a34bbab7def8e61e6c43eee3a66bc04347f3abf3c0634576a2717"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 928, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1275/organizador-kemet",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 11,
+      "candidateId": "organizador-olimpo-urban-travel-va-1282",
+      "referencia": "VA-1282",
+      "slug": "organizador-olimpo-urban-travel-va-1282",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "c31f3bf21d19e48df869eb874c4e528acacb2d78b3b3d29f237c4514273a1a4b",
+      "image": {
+        "path": "/images/products/cp-va-1282.webp",
+        "blob": "85d5a69acbbadbeea257fe6eb64c13c266788cd7",
+        "sha256": "8854533cfc153edff8d59ba6e4394c4825d3d1fe25278c51e6c4c685d8f1fbb1"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 430, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1282/organizador-olimpo-urban-travel",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 12,
+      "candidateId": "organizador-gulf-va-1297",
+      "referencia": "VA-1297",
+      "slug": "organizador-gulf-va-1297",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "415ccd2fe989a7a9d36dc2a680469ece98d895ba25f97355ac8d73c8cd346624",
+      "image": {
+        "path": "/images/products/cp-va-1297.webp",
+        "blob": "e164564d4fd4b9f36ed551b1f0ca3886b02c7d07",
+        "sha256": "e22d556e844dfb998981227a76c65561701bbb94753214a5c9dd8ae9c438f08b"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.098, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1297/organizador-gulf",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 13,
+      "candidateId": "mini-organizador-emily-va-1305",
+      "referencia": "VA-1305",
+      "slug": "mini-organizador-emily-va-1305",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "d77ff6baeaf8796d278b210efda2424a45bfc6a2678eeccafff6f46d82554451",
+      "image": {
+        "path": "/images/products/cp-va-1305.webp",
+        "blob": "c568724b2c967b41aa10928e1983a154cc203e1b",
+        "sha256": "5f33c43fac44c60eba472b4ef64602f703e1814e4804021d893c30362e562e67"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.097, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1305/mini-organizador-emily",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 14,
+      "candidateId": "bolsa-donna-va-1306",
+      "referencia": "VA-1306",
+      "slug": "bolsa-donna-va-1306",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "b9d85934e10303760b013766f22b6e7813cba41972bf94481bdcad30ae68f858",
+      "image": {
+        "path": "/images/products/cp-va-1306.webp",
+        "blob": "a62a9b55a3f7cf980e8f1b5cce8ea5e134fc95f9",
+        "sha256": "1c3a8b44a4aa44f5a88b1e974275d8b240c0c9ba5fc74fd6cf363223babb4cef"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.347, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1306/bolsa-donna",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 15,
+      "candidateId": "organizador-de-viaje-ryker-va-1308",
+      "referencia": "VA-1308",
+      "slug": "organizador-de-viaje-ryker-va-1308",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "8cc0d841b8378d9dee82b227340256e24634cee02e2f450e1f2a692d45fb3b84",
+      "image": {
+        "path": "/images/products/cp-va-1308.webp",
+        "blob": "742fa823b9441389296c89b706a57bca2710a4b8",
+        "sha256": "0615bdd1983717c681036b65681b69aa3541bff2dfac93b28992098adbfc2106"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 598, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1308/organizador-ryker",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 16,
+      "candidateId": "mug-plastico-doble-pared-eco-350ml-mu-369",
+      "referencia": "MU-369",
+      "slug": "mug-plastico-doble-pared-eco-350ml-mu-369",
+      "categoryId": {
+        "before": "mugs-y-termos-personalizados",
+        "after": "mugs"
+      },
+      "productSha256": "3d6e0cebf9797eeba910075582598b1182dc4889896ed1cdf0317d025c082f51",
+      "image": {
+        "path": "/images/products/cp-mu-369.webp",
+        "blob": "ff18bda24b20c92d03e1a5ba6376402d340249ba",
+        "sha256": "a67c1de7c2bb5ef6b31ed6c02e503276ebcc15c6e7c9767cb5d08110fdbd99e4"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 5.951, en tránsito 2.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-369/mug-pl-stico-doble-pared-eco-350ml",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 17,
+      "candidateId": "mug-metalico-y-plastico-chester-urban-travel-900-ml-mu-396",
+      "referencia": "MU-396",
+      "slug": "mug-metalico-y-plastico-chester-urban-travel-900-ml-mu-396",
+      "categoryId": {
+        "before": "mugs-y-termos-personalizados",
+        "after": "mugs"
+      },
+      "productSha256": "3d843a04f55ca5b8a67059d685c7f0cef0a2c20a98b54afba4f50793e638a5d7",
+      "image": {
+        "path": "/images/products/cp-mu-396.webp",
+        "blob": "a3b740638ac43714ca048dfb9eaafb69dca0710a",
+        "sha256": "9bc78da526623db5d52a1c43cb06a3b3abf1b3ebf6459cc2c411e30b4eb12ccf"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 28, en tránsito 3.800)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-396/mug-met-lico-y-pl-stico-chester-urban-travel-900ml",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 18,
+      "candidateId": "mug-metalico-cobalt-urban-travel-600ml-mu-398",
+      "referencia": "MU-398",
+      "slug": "mug-metalico-cobalt-urban-travel-600ml-mu-398",
+      "categoryId": {
+        "before": "mugs-y-termos-personalizados",
+        "after": "mugs"
+      },
+      "productSha256": "ce4aa9c8fdc75641750c8691957cd9c3fbf07b8e4423c51f49dc83c5244e6890",
+      "image": {
+        "path": "/images/products/cp-mu-398.webp",
+        "blob": "95ea22717726fcc9b70c719d088a8c942cf7f658",
+        "sha256": "8167f4014c491bd36c3fa61a68c6aed0da31af6daa5cb3abe9c83d188435485e"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 5, en tránsito 4.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-398/mug-met-lico-cobalt-urban-travel-600ml",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 19,
+      "candidateId": "mug-metalico-gram-350ml-mu-484",
+      "referencia": "MU-484",
+      "slug": "mug-metalico-gram-350ml-mu-484",
+      "categoryId": {
+        "before": "mugs-y-termos-personalizados",
+        "after": "mugs"
+      },
+      "productSha256": "d2d70836cad5257f203ba5465081f64a1c061b44d5d6c6386d4b9c85e21913aa",
+      "image": {
+        "path": "/images/products/cp-mu-484.webp",
+        "blob": "faac888fe692fd25a72dbdff93f79b6b21ae93b1",
+        "sha256": "cb71f350c90d2dcb3315da1e9798a60a4c609d53cdeaa4c633ab8e927bcdcb49"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.290, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-484/mug-met-lico-gram-350ml",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 20,
+      "candidateId": "audifonos-bluetooth-sportpods-vibe-bp-33",
+      "referencia": "BP-33",
+      "slug": "audifonos-bluetooth-sportpods-vibe-bp-33",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "d78d56c0d30fa630af487045388f443bc8f9ba95e26896d421771e25b74618b7",
+      "image": {
+        "path": "/images/products/cp-bp-33.webp",
+        "blob": "03bc09e7ea4b16e46b5f7b57b08387bdc0b18565",
+        "sha256": "997081bc05ffcaa2d2fbb3376d8ea62e99912bc42ea6eaa5ee87992001d9c020"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 87, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/BP-33/aud-fonos-bluetooth-sportpods-vibe",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 21,
+      "candidateId": "organizador-de-cables-clippi-gu-01",
+      "referencia": "GU-01",
+      "slug": "organizador-de-cables-clippi-gu-01",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "a34f779ab48a9ca10927500ad04478f497988ce16033d291c69a0d1fd2b30a05",
+      "image": {
+        "path": "/images/products/cp-gu-01.webp",
+        "blob": "c5c908c07320744c9f056c2df1d40eae006e9d3b",
+        "sha256": "5b1ce7139200158588d52365e4eadda93a09398c33e60a52138303c30498905c"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.219, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/GU-01/organizador-de-cables-clippi",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 22,
+      "candidateId": "soporte-en-silicona-flexible-roll-te-682",
+      "referencia": "TE-682",
+      "slug": "soporte-en-silicona-flexible-roll-te-682",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "fc75f040dbc5a08928989278776cdb4e11f0b6466abfbf327c24923b1f598afc",
+      "image": {
+        "path": "/images/products/cp-te-682.webp",
+        "blob": "649b91ce1389b98b8f407e0a938f77ac796812f9",
+        "sha256": "0b06e41d2f09912e7e1d6cc30e9e0b7a8058e266daea34fb11c33988440f41c8"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 7.907, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-682/soporte-en-silicona-flexible-roll",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 23,
+      "candidateId": "cargador-inalambrico-klick-te-684",
+      "referencia": "TE-684",
+      "slug": "cargador-inalambrico-klick-te-684",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "c558b83d3d6c1ba7d69242c370daab3991c64be2a3dde455ab00ef3b097dedbe",
+      "image": {
+        "path": "/images/products/cp-te-684.webp",
+        "blob": "dacf3d7d44169e0e920980162c6a08d7f1faeded",
+        "sha256": "e08176da59bf5a68a9926b1d8411a3fac1c592b4895879dd3967b067c9d9ba91"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.993, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-684/cargador-inal-mbrico-klick",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 24,
+      "candidateId": "cable-cargador-holder-tipo-c-te-689",
+      "referencia": "TE-689",
+      "slug": "cable-cargador-holder-tipo-c-te-689",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "e36d71eae747f7b37c4609820d2aab1ddab7096d43cb30e3af09ceb610c237ab",
+      "image": {
+        "path": "/images/products/cp-te-689.webp",
+        "blob": "8550a240732465bd84f71b40054c4c42ec7e3966",
+        "sha256": "a6887f7668332d50f9f5fadd9ea5fcc805eeab0275376f3e69a473eb7e6bcc4b"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 0, en tránsito 4.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-689/cable-cargador-holder",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 25,
+      "candidateId": "organizador-de-cables-data-te-695",
+      "referencia": "TE-695",
+      "slug": "organizador-de-cables-data-te-695",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "1720bb57f63b77416d506672c413e2fec4ac8890c95f49600810bcbfc5086f97",
+      "image": {
+        "path": "/images/products/cp-te-695.webp",
+        "blob": "91b68f260e6bbb0abe0d606a8d677df52263ddfa",
+        "sha256": "668157f2f81a9874cb958b0ce3cdce037bcc252a4c3875374870cf044e6adedc"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 27.976, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-695/organizador-de-cables-data",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 26,
+      "candidateId": "speaker-bluetooth-dock-te-697",
+      "referencia": "TE-697",
+      "slug": "speaker-bluetooth-dock-te-697",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "2f7e7981d173739991d7faaccb1ea82639f3ce54beb18f249c71ef9cdb14ab6d",
+      "image": {
+        "path": "/images/products/cp-te-697.webp",
+        "blob": "c5ac85c5db16c4af94bee4d31a7abc46ac1660a1",
+        "sha256": "066705afbe3ebb10419787901ae98d80b8530ffd2fc8b379698513cf7c7bee62"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -50, en tránsito 1.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-697/speaker-bluetooth-dock",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 27,
+      "candidateId": "speaker-bluetooth-hype-te-702",
+      "referencia": "TE-702",
+      "slug": "speaker-bluetooth-hype-te-702",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "36aba6dc7bea65f62dae899252ff72c912e4a36813af20eb9421ac6279be0bf0",
+      "image": {
+        "path": "/images/products/cp-te-702.webp",
+        "blob": "0401ad39536dc61d159d5d6302bdbc711cf1b122",
+        "sha256": "4ee5c9d1ffe1aafa30e1cb4de3619f068d8705a63b949854eed7fc5ad902d945"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 970, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-702/speaker-bluetooth-hype",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 28,
+      "candidateId": "adaptador-universal-mura-te-707",
+      "referencia": "TE-707",
+      "slug": "adaptador-universal-mura-te-707",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "7205cb95064ee178f9bb99456ec4e098d945d8492dc3d3b5381be19be030fde7",
+      "image": {
+        "path": "/images/products/cp-te-707.webp",
+        "blob": "d3580d240772a8e08f24f9c7a0d24b9845e641f5",
+        "sha256": "048aab1289249c4e8d2649c11eec0339825c392d193ee23cda1d746eddd1622a"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 697, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-707/adaptador-universal-mura",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 29,
+      "candidateId": "set-de-oficina-tech-te-718",
+      "referencia": "TE-718",
+      "slug": "set-de-oficina-tech-te-718",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "c8a0d5d1e8c0001593e11e60fb53bec34f2bbe9c80aa79cbe79185aba7b6a154",
+      "image": {
+        "path": "/images/products/cp-te-718.webp",
+        "blob": "0232d6524f4a0df347ca5370f8ae27b4c4df86a1",
+        "sha256": "0ef0eea31a85bc1c90f76cf53c4390ae4c0991641df281fc6c2f59163c109335"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -20, en tránsito 500)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-718/set-de-oficina-tech",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 30,
+      "candidateId": "mini-pila-recargable-telesto-2-000-mah-te-723",
+      "referencia": "TE-723",
+      "slug": "mini-pila-recargable-telesto-2-000-mah-te-723",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "09f0113d3dbce7ad8823f2f47a910df965e15e22bf6fdcb8f4870965a36996d8",
+      "image": {
+        "path": "/images/products/cp-te-723.webp",
+        "blob": "7294a919afcda2c5e464f01744b91db6d3566b07",
+        "sha256": "f1fa9e5d279ce945b1124ed0c9674946d7906913fcf390c6ef73ecd6b6c13ee8"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 613, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-723/mini-pila-recargable-telesto-2-000-mah",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 31,
+      "candidateId": "cable-cargador-petit-te-724",
+      "referencia": "TE-724",
+      "slug": "cable-cargador-petit-te-724",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "ac9891366e746a4cb41b3d1e233a2e988f6a97705033bce5e003a54300e6291b",
+      "image": {
+        "path": "/images/products/cp-te-724.webp",
+        "blob": "c9407de636a80ee272f80ef05f548e9477f2c9c8",
+        "sha256": "05c10cc2c4573bb2d0aea11dfdce7a44c8a225058132a7cea41247c5786a67cf"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.877, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-724/cable-cargador-petit",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 32,
+      "candidateId": "cable-multicargador-vostok-te-727",
+      "referencia": "TE-727",
+      "slug": "cable-multicargador-vostok-te-727",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "b6c40e4807f8b6220bfa4d4583fce4a1d11815a6f36818baf99e032d5efb0696",
+      "image": {
+        "path": "/images/products/cp-te-727.webp",
+        "blob": "618c8b00178c9bbd94fb153899081ff6f1aaa6e4",
+        "sha256": "85991383f392d135e6a7cbf8adc4dfebf3ad83247005a9dd4e65fc60caec8031"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.020, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-727/cable-multicargador-vostok",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 33,
+      "candidateId": "mini-set-de-limpieza-legacy-te-732",
+      "referencia": "TE-732",
+      "slug": "mini-set-de-limpieza-legacy-te-732",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "48a49a513439cae23613dbf13740fd48605a7e4ce1736116c18aa7672ef0a3aa",
+      "image": {
+        "path": "/images/products/cp-te-732.webp",
+        "blob": "6fa3c0cd906c9cd11e2dc376fa2bbb05113d2011",
+        "sha256": "b665e24e3a65675dcdcefe91e45f4837391936a4f3fa7c0fb2d5ec725559ffb3"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 291, en tránsito 6.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-732/mini-set-de-limpieza-legacy",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 34,
+      "candidateId": "speaker-bluetooth-valtor-te-734",
+      "referencia": "TE-734",
+      "slug": "speaker-bluetooth-valtor-te-734",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "2dc78a052ec65d515d817a559863e72d53949018bc40292c7dff087ecaa8efc2",
+      "image": {
+        "path": "/images/products/cp-te-734.webp",
+        "blob": "1e0ef48e2671985740a6825116a4ed344567e261",
+        "sha256": "19e4dcaf7a33f9c393bda50bb4d8928fd6b032b9210beae282aae67181bb66c4"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.028, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-734/speaker-bluetooth-valtor",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 35,
+      "candidateId": "audifonos-bluetooth-crest-urban-travel-te-738",
+      "referencia": "TE-738",
+      "slug": "audifonos-bluetooth-crest-urban-travel-te-738",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "5d6c8f72ffdaa4a02196ca930331aecf52774bdef8b85564d5d05c311ff276d7",
+      "image": {
+        "path": "/images/products/cp-te-738.webp",
+        "blob": "1c69cb9671a15249ab5a64e78d2d5b3f4a2750d3",
+        "sha256": "1c13eb7b6b3b8e02130a45f5048db3bdd1d3b4f20fc43e1e7bd1239a7f952eae"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 971, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-738/aud-fonos-wireless-crest-urban-travel",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 36,
+      "candidateId": "pila-recargable-solar-terra-10000-mah-te-741",
+      "referencia": "TE-741",
+      "slug": "pila-recargable-solar-terra-10000-mah-te-741",
+      "categoryId": {
+        "before": "tecnologia-promocional",
+        "after": "tecnologia"
+      },
+      "productSha256": "080bdc49028622f39dcfcbe801505d320de79fa2af7020b5098d53e59483d6ca",
+      "image": {
+        "path": "/images/products/cp-te-741.webp",
+        "blob": "34e2b1b02cf426728d9e18c94f19f767c8232584",
+        "sha256": "1dfd267218601e22ba54b6f854c9e04d8a712fc03360e5156923e8c9d61c3a73"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -50, en tránsito 1.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-741/pila-recargable-solar-terra-10-000-mah",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 37,
+      "candidateId": "botilito-en-silicona-golf-550-ml-mu-388",
+      "referencia": "MU-388",
+      "slug": "botilito-en-silicona-golf-550-ml-mu-388",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "48f8c1d85e67dcca34ec5ff0b3ffa81a666e42ff2f22fea9ee2ab55fadb2e794",
+      "image": {
+        "path": "/images/products/cp-mu-388.webp",
+        "blob": "68baa3f8c24a7f9bafce4dc39e3835552da953ed",
+        "sha256": "8ba1fa5d66256243cd7ffcbaafe56804f5c12a8ead8615fae648b2736e449c5d"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 181, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-388/botilito-en-silicona-golf-550ml",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 38,
+      "candidateId": "botilito-metalico-copperfield-750ml-mu-397",
+      "referencia": "MU-397",
+      "slug": "botilito-metalico-copperfield-750ml-mu-397",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "4c2bc6e8fa43528cd5a66ce289beaf0325f79c2fa50c0f559cda3faea8469cc7",
+      "image": {
+        "path": "/images/products/cp-mu-397.webp",
+        "blob": "285e25ccad44565de71078674b90ff91fc1371be",
+        "sha256": "6ab757634ddcbbe2514b87b5358235ee74041d1c0a90cd28643484b3aba21e1a"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -10, en tránsito 13.500)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-397/botilito-met-lico-copperfield-750ml",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 39,
+      "candidateId": "mug-metalico-novu-800-ml-mu-464",
+      "referencia": "MU-464",
+      "slug": "mug-metalico-novu-800-ml-mu-464",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "3d521ea3d4e53c7b96fa923f8132eaf33a76b5dda478b04c24261979ca2430e0",
+      "image": {
+        "path": "/images/products/cp-mu-464.webp",
+        "blob": "3c72a1e328179c0220095d6d81799a1d44c91b02",
+        "sha256": "6f53adb78808a7f923e3975e785196f6dbfaf20fd78c492c634efb72649b230f"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.752, en tránsito 12.200)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-464/botilito-met-lico-novu-800ml",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 40,
+      "candidateId": "botilito-plastico-kidz-500ml-mu-469",
+      "referencia": "MU-469",
+      "slug": "botilito-plastico-kidz-500ml-mu-469",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "496f52bbe6828e333a9ecc9debe6a0c8c5901665dbfef8dad893a490b9d76b5c",
+      "image": {
+        "path": "/images/products/cp-mu-469.webp",
+        "blob": "d1c7ec2fa84ed01bc974db9bfdf02cee9e5f0d24",
+        "sha256": "bc1a9b363944c6daa1984b6f10d4e5d01b567d1bc90dee07122bc547784dff04"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.527, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-469/botilito-pl-stico-kidz-500ml",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 41,
+      "candidateId": "botilito-muji-rpet-1000-ml-mu-474",
+      "referencia": "MU-474",
+      "slug": "botilito-muji-rpet-1000-ml-mu-474",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "5cbb60d541bfca367f0e84a1f19a524bedafa7d0e4bab21141d12112f6dda2b6",
+      "image": {
+        "path": "/images/products/cp-mu-474.webp",
+        "blob": "469f891f6eaa397cc9da6b227224a5407ee7eab1",
+        "sha256": "6f0d1e72939abf6b293af05aea8dd6ff58ea886080d654dcb1ddfb82e1a123bd"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 6.071, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-474/botilito-pl-stico-muji-rpet-1-000ml",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 42,
+      "candidateId": "botilito-plastico-wow-rpet-750-ml-mu-482",
+      "referencia": "MU-482",
+      "slug": "botilito-plastico-wow-rpet-750-ml-mu-482",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "0ecc4e42244549e86360169bd7f817c7a3c05befca2fa391bdda2ee78c87855a",
+      "image": {
+        "path": "/images/products/cp-mu-482.webp",
+        "blob": "20424f433ee853d532230d89ebfa4ae722ccce1d",
+        "sha256": "bd68d33728d53fc1d7708292b1ed5097df03748a35bd422afbf7bee25af51810"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 7.526, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-482/botilito-pl-stico-wow-rpet-750ml",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 43,
+      "candidateId": "botilito-colapsible-marathon-500ml-mu-488",
+      "referencia": "MU-488",
+      "slug": "botilito-colapsible-marathon-500ml-mu-488",
+      "categoryId": {
+        "before": "tomatodos-y-botilitos-personalizados",
+        "after": "tomatodos-botilitos"
+      },
+      "productSha256": "e30c17e817e9a41ad21d036ccc774ae8ab11c7e92a0d9ac63e8d7201b55be930",
+      "image": {
+        "path": "/images/products/cp-mu-488.webp",
+        "blob": "d28a042e2141751fb604c7cf1ca5f2d6b2603a71",
+        "sha256": "80fb84c6225cda5903f5db1e689e19474583b724957e7a71b260894d819986b8"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.203, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-488/botilito-colapsible-marathon-500ml",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 44,
+      "candidateId": "soporte-para-moviles-handy-ball-te-744",
+      "referencia": "TE-744",
+      "slug": "soporte-para-moviles-handy-ball-te-744",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "a898b5ea80a196ea1ea2ae6adffb0b454f5fe714612a48d65ae2f29b68b7fa4c",
+      "image": {
+        "path": "/images/products/cp-te-744.webp",
+        "blob": "cee8097784065b389f4da4044a6cdfa5b4842fe2",
+        "sha256": "fc9238074ba022a8a816dae62f508d22adb90ae6a196da622cf49310d750b112"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 7.373, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-744/soporte-para-m-viles-handy-ball",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 45,
+      "candidateId": "cojin-inflable-travel-va-1243",
+      "referencia": "VA-1243",
+      "slug": "cojin-inflable-travel-va-1243",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "9cf9528ec749a9b1befc668c9a550ab41f2a301d635250d22527f95c33b11ee9",
+      "image": {
+        "path": "/images/products/cp-va-1243.webp",
+        "blob": "5460e1ba73570091ec71e6bc2714d6300f5bab4f",
+        "sha256": "ee92434e37898034f02d1e2f38bbdf0ae487ee355a8e59e1e3f63ef3527ecb2c"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 8.622, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1243/coj-n-inflable-travel",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 46,
+      "candidateId": "mini-ventilador-fast-va-1249",
+      "referencia": "VA-1249",
+      "slug": "mini-ventilador-fast-va-1249",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "7221412e705fa0c43b1de096b6e396820c00d7a8d07a1859f9160d77a600d7c0",
+      "image": {
+        "path": "/images/products/cp-va-1249.webp",
+        "blob": "3e787d959308ff250985b5bf6f66d6207d018fb9",
+        "sha256": "aca24db159c03eaa8d3f10479a19313e63a15d82e9598e15c0d195a59309a875"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -24, en tránsito 3.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1249/mini-ventilador-fast",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 47,
+      "candidateId": "identificador-de-maletas-skoll-va-1262",
+      "referencia": "VA-1262",
+      "slug": "identificador-de-maletas-skoll-va-1262",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "4111ebe2639f40716a7f997b72361b84df379b2abacd06d6cf33fee14fb1c153",
+      "image": {
+        "path": "/images/products/cp-va-1262.webp",
+        "blob": "3f8aea425fad03b16bb5a912add6746f937c1c72",
+        "sha256": "64895957ee6442a2bcc53e0927d295cb36b32bdb09cc5fdf8e1bc8c5e34d8a03"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 5.770, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1262/identificador-de-maletas-skoll",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 48,
+      "candidateId": "estuche-en-silicona-skoll-va-1263",
+      "referencia": "VA-1263",
+      "slug": "estuche-en-silicona-skoll-va-1263",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "e9011b4d3b41bc5e0d7498c30bf205072ba7d7d534e074088eb4b4389d3208c7",
+      "image": {
+        "path": "/images/products/cp-va-1263.webp",
+        "blob": "2d4fc74c482db27932bb77f3fe553aab8777e991",
+        "sha256": "a5ca955a8c45f5164508da76d6eff6428ee2c4fa7f4025e9b1760350e0aaab73"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 5.926, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1263/estuche-en-silicona-skoll",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 49,
+      "candidateId": "bowl-para-mascotas-foldy-va-1294",
+      "referencia": "VA-1294",
+      "slug": "bowl-para-mascotas-foldy-va-1294",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "9248f34e6693bcf6ac4db292cf35d54db180e5ed93d1ad6c7e090c0bd2f7fbbe",
+      "image": {
+        "path": "/images/products/cp-va-1294.webp",
+        "blob": "fee28828fb8916640a8ba2d5117c9ef3648546a2",
+        "sha256": "4a595b02010ac2872cddb4ee58155dd0443c1de1accdd0e079b1054d26708ef0"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 0, en tránsito 2.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1294/bowl-para-mascotas-foldy",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 50,
+      "candidateId": "cojin-con-antifaz-travel-va-1302",
+      "referencia": "VA-1302",
+      "slug": "cojin-con-antifaz-travel-va-1302",
+      "categoryId": {
+        "before": "variedades",
+        "after": "variedades"
+      },
+      "productSha256": "93790027caf463eb204b971022b6aadcd261f8a0c5f9b92fb1dbe654139f998e",
+      "image": {
+        "path": "/images/products/cp-va-1302.webp",
+        "blob": "4b5f51ded8a4c2c6140b13f6fb439de10056eff9",
+        "sha256": "db5afb8bbb2eca0549930a0aec231c66fabf44414a53e421836326b6f39df7f3"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -518, en tránsito 2.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1302/coj-n-con-antifaz-travel",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 51,
+      "candidateId": "vaso-en-aluminio-eco-450-ml-mu-391",
+      "referencia": "MU-391",
+      "slug": "vaso-en-aluminio-eco-450-ml-mu-391",
+      "categoryId": {
+        "before": "vasos-personalizados",
+        "after": "vasos-personalizados"
+      },
+      "productSha256": "ad49b0fa2220d242adde49b5701602a15a78ea3bef01afc5271d75e2011211c8",
+      "image": {
+        "path": "/images/products/cp-mu-391.webp",
+        "blob": "80eb760f1d6ce20ab492152fc71a25b239912fda",
+        "sha256": "c0386d6404e2bd63c9960c6abf821ee8eff512af2bf3e0401d16c0f251bc537b"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.959, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-391/vaso-en-aluminio-eco-450ml",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    }
+  ]
+}
