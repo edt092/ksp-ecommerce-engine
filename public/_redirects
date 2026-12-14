@@ -832,3 +832,7 @@
 /productos/ecologica-vita-bolsa-reutilizable-hecha-en-mexico-9364/   /productos/bolsa-en-cambrel-multiusos-vita-prod-nacional-9364/   301
 /productos/descanso-tricolor-cojin-de-viaje-3-en-1-9333   /productos/cojin-de-viaje-triple-uso-produccion-nacional-9333/   301
 /productos/descanso-tricolor-cojin-de-viaje-3-en-1-9333/   /productos/cojin-de-viaje-triple-uso-produccion-nacional-9333/   301
+
+# 301 — Consolidación TE-515 (tarea56, aprobado por el propietario). Misma REF TE-515 y mismo ID de proveedor 10282.
+# Duplicada retirada de data/products.json. Una sola regla: Netlify normaliza la barra final antes de evaluar _redirects.
+/productos/soporte-para-moviles-strike-produccion-nacionalmas-10282    /productos/soporte-para-moviles-strike-produccion-nacional-10282/    301
