@@ -2153,35 +2153,6 @@
     }
    ]
   },
-  "https://cataprom.com/images/productos/2257.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:17Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:05:50Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:27Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
   "https://cataprom.com/images/productos/2362.jpg": {
    "status": "CONFIRMED_BROKEN",
    "checks": [
@@ -2617,35 +2588,6 @@
     }
    ]
   },
-  "https://cataprom.com/images/productos/3549.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:18Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:07:55Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:29Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
   "https://cataprom.com/images/productos/3742.jpg": {
    "status": "CONFIRMED_BROKEN",
    "checks": [
@@ -2802,64 +2744,6 @@
     },
     {
      "at": "2026-12-13T00:08:20Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:29Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
-  "https://cataprom.com/images/productos/4417.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:19Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:08:20Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:29Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
-  "https://cataprom.com/images/productos/4432.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:19Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:08:45Z",
      "ok": false,
      "direct": "0 DNS_FAIL",
      "cdn": 502
@@ -3632,35 +3516,6 @@
     }
    ]
   },
-  "https://cataprom.com/images/productos/6051.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:21Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:11:39Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:31Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
   "https://cataprom.com/images/productos/6322.jpg": {
    "status": "CONFIRMED_BROKEN",
    "checks": [
@@ -3672,64 +3527,6 @@
     },
     {
      "at": "2026-12-13T00:11:39Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:31Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
-  "https://cataprom.com/images/productos/6460.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:21Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:11:41Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:31Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
-  "https://cataprom.com/images/productos/6463.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:21Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:12:04Z",
      "ok": false,
      "direct": "0 DNS_FAIL",
      "cdn": 502
@@ -4832,64 +4629,6 @@
     },
     {
      "at": "2026-12-13T00:16:15Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:34Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
-  "https://cataprom.com/images/productos/8720.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:24Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:16:15Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:21:34Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-14T04:12:05Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    }
-   ]
-  },
-  "https://cataprom.com/images/productos/8735.jpg": {
-   "status": "CONFIRMED_BROKEN",
-   "checks": [
-    {
-     "at": "2026-12-12T23:55:25Z",
-     "ok": false,
-     "direct": "0 DNS_FAIL",
-     "cdn": 502
-    },
-    {
-     "at": "2026-12-13T00:16:16Z",
      "ok": false,
      "direct": "0 DNS_FAIL",
      "cdn": 502
