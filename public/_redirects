@@ -837,6 +837,10 @@
 # Duplicada retirada de data/products.json. Una sola regla: Netlify normaliza la barra final antes de evaluar _redirects.
 /productos/soporte-para-moviles-strike-produccion-nacionalmas-10282    /productos/soporte-para-moviles-strike-produccion-nacional-10282/    301
 
+# 301 — Consolidación ML-383-1 (tarea59, aprobado por el propietario). Misma REF ML-383-1, misma imagen y misma entidad.
+# Ficha duplicada (noindex, fuera del sitemap, sin enlaces ni tráfico) retirada de data/products.json. Una sola regla: Netlify normaliza la barra final.
+/productos/set-ml-383-ii-13606    /productos/set-ml-383-ii-personalizado-articulos-promocionales/    301
+
 # 410 Gone — productos retirados sin reemplazo (tarea56 §4, aprobado por el propietario). Sin redirect a home,
 # categoría ni producto parecido. Cuerpo = 404 del sitio (noindex, sin canonical ni Product JSON-LD).
 # ML-383 NO se redirige a ML-383-1 (similar, no equivalente). Una regla por URL: Netlify normaliza la barra final.
