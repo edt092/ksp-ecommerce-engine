@@ -13,6 +13,7 @@
 // ni ningún dato que el catálogo no tenga.
 
 import { displayName } from './product-display';
+import { isVisuallyListable } from './product-visibility';
 
 const STOPWORDS = new Set([
   'de', 'del', 'la', 'el', 'los', 'las', 'en', 'con', 'para', 'y', 'e', 'o', 'a', 'al', 'por', 'sin',
@@ -45,6 +46,7 @@ interface RelatableProduct {
   name: string;
   categoryId: string;
   is_ai_optimized?: boolean;
+  images?: string[];
 }
 
 export function selectRelatedProducts<T extends RelatableProduct>(product: T, catalog: T[], limit = 8): T[] {
@@ -53,7 +55,7 @@ export function selectRelatedProducts<T extends RelatableProduct>(product: T, ca
   const ownType = ownTokens[0];
 
   return catalog
-    .filter((p) => p.categoryId === product.categoryId && p.id !== product.id && p.is_ai_optimized)
+    .filter((p) => p.categoryId === product.categoryId && p.id !== product.id && isVisuallyListable(p))
     .filter((p) => displayName(p).toLowerCase() !== ownName)
     .map((p) => {
       const candidate = tokens(displayName(p));

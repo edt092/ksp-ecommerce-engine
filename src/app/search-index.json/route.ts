@@ -8,6 +8,7 @@ import productsData from '@/data/products.json';
 import categoriesData from '@/data/categories.json';
 import { displayName } from '@/lib/product-display';
 import { categoryIconSrc } from '@/lib/category-icons';
+import { hasListableImage } from '@/lib/product-visibility';
 
 export const dynamic = 'force-static';
 
@@ -20,7 +21,9 @@ export function GET() {
       n: displayName(p),
       r: (p.slug.match(/-(\d+)$/) || [])[1] || '',
       c: p.categoryId,
-      i: p.images?.[0] || '',
+      // Foto confirmada rota (tarea57): sin imagen y marcado x=1. El buscador
+      // no lo muestra; la lista de cotización lo sigue encontrando por slug.
+      ...(hasListableImage(p) ? { i: p.images?.[0] || '' } : { i: '', x: 1 }),
     }));
   return Response.json({ v: 1, categories, products });
 }

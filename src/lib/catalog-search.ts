@@ -9,7 +9,8 @@ export interface IndexProduct {
   n: string; // nombre visible
   r: string; // referencia del proveedor ('' si no hay)
   c: string; // id de categoría
-  i: string; // imagen
+  i: string; // imagen ('' si la foto está confirmada como rota)
+  x?: 1; // 1 = fuera del buscador (foto confirmada rota, tarea57)
 }
 
 export type SortKey = 'relevancia' | 'nombre_asc' | 'nombre_desc';

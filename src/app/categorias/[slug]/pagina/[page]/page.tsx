@@ -3,6 +3,8 @@ import { join } from 'path';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import StaticProductsGrid from '@/components/StaticProductsGrid';
+import PendingImageProductList from '@/components/PendingImageProductList';
+import { orderForListing, splitByImage } from '@/lib/product-visibility';
 import CategoryPagination from '@/components/CategoryPagination';
 import categoriesData from '@/data/categories.json';
 import WAIcon from '@/components/icons/WhatsAppIcon';
@@ -78,7 +80,8 @@ export default function CategoryPagePaginated({ params }) {
     notFound();
   }
 
-  const allProducts = readCategoryProducts(category.id);
+  // Mismo orden que la página 1: foto válida primero, foto rota al final (tarea57).
+  const allProducts = orderForListing(readCategoryProducts(category.id));
   const totalPages = totalPagesFor(allProducts.length);
   if (page > totalPages) notFound();
 
@@ -159,7 +162,8 @@ export default function CategoryPagePaginated({ params }) {
               Ordenar A–Z o buscar en {category.name}
             </Link>
           </div>
-          <StaticProductsGrid products={pageProducts.map(toCardProduct)} category={category} />
+          <StaticProductsGrid products={splitByImage(pageProducts).withImage.map(toCardProduct)} category={category} />
+          <PendingImageProductList products={splitByImage(pageProducts).pending} heading={`Más productos de ${category.name}`} />
           <CategoryPagination basePath={`/categorias/${category.slug}`} currentPage={page} totalPages={totalPages} />
 
           <div
