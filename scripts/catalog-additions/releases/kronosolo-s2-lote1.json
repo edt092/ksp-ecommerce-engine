@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": 1,
+  "lot": "kronosolo-s2-lote1",
+  "site": "kronosolo",
+  "status": "APPROVED_FOR_APPLY",
+  "approvedBy": "Dagon (propietario) — TAREA58: publicar los SAFE_TO_PUBLISH recalculados en lotes de 50–75 con PR, Deploy Preview, merge y verificación de producción",
+  "pushAuthorized": true,
+  "prAuthorized": true,
+  "mergeAuthorized": true,
+  "authorization": {
+    "stage": "APPROVED_FOR_MERGE",
+    "approvedBy": "Dagon",
+    "authorizedAt": "2026-12-14",
+    "task": "TAREA58 (sesión 2)",
+    "scope": "Branch, apply, PR, Deploy Preview, merge (merge commit, --match-head-commit) y una verificación de producción si todas las pruebas y la auditoría visual pasan.",
+    "notAuthorized": [
+      "redirects, 410, consolidaciones o bajas",
+      "squash, rebase o force push",
+      "productos fuera de SAFE_TO_PUBLISH",
+      "tocar los 196 productos con foto pendiente, los 8 posts del blog, TE-515, ML-383-1, CSP/GA4 u og:image"
+    ]
+  },
+  "approvedAt": "2026-12-14",
+  "cutoffDate": "2026-12-14",
+  "auditedMain": "0598842abbe0d93dc6c1d5a89f26f9dbae8136d8",
+  "sourceDataCommit": "ce2fdafacae167b97f301e629aee4a9f14cdad28",
+  "verifyCommit": "ba47cc449b2ca3b3ecfc01359f1747e5e751277b",
+  "imageCommit": "d1c0260b5c10e3a718808b2c70af560352eb95a7",
+  "noAutomaticSubstitution": true,
+  "classification": {
+    "script": "clasificación TAREA58 (reproducible: snapshot proveedor 2026-12-13T00-37-41-125Z, provider-details, origin/main, TAREA43)",
+    "safeTotal": 102,
+    "lotCount": 2
+  },
+  "items": [
+    {
+      "position": 1,
+      "candidateId": "soporte-para-moviles-sleek-te-721",
+      "referencia": "TE-721",
+      "slug": "soporte-para-moviles-sleek-te-721",
+      "categoryId": {
+        "before": "antiestres",
+        "after": "antiestres"
+      },
+      "productSha256": "485d558f3d934959aa6526cfc09f7304a41a192563f1d708c26c4052ada1c445",
+      "image": {
+        "path": "/images/products/cp-te-721.webp",
+        "blob": "e14b32830a9da8f7b277828eeec09f25dc3872cb",
+        "sha256": "7aaafa8bc1f7cd2cf91f181448efb05530d3c750e98fb83dc72f7cbb1e05a48d"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 8.427, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/TE-721/soporte-para-m-viles-sleek",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 2,
+      "candidateId": "casco-antiestres-va-1239",
+      "referencia": "VA-1239",
+      "slug": "casco-antiestres-va-1239",
+      "categoryId": {
+        "before": "antiestres",
+        "after": "antiestres"
+      },
+      "productSha256": "74f9fb3372b1040e7f5ebeee8910fc2822f1f89e6124a560ff6e67c74ad713fd",
+      "image": {
+        "path": "/images/products/cp-va-1239.webp",
+        "blob": "d4897fd04d47c72d0fd985094cdc46c932adcd90",
+        "sha256": "fa3b821dd4d698866b32e1711a307f77a3f552d1ca345f8de4233067cdc98bf9"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 6.307, en tránsito 3.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1239/casco-antiestr-s",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 3,
+      "candidateId": "identificador-de-maletas-pop-it-va-1273",
+      "referencia": "VA-1273",
+      "slug": "identificador-de-maletas-pop-it-va-1273",
+      "categoryId": {
+        "before": "antiestres",
+        "after": "antiestres"
+      },
+      "productSha256": "e3616354424835e1ac692d9584dca7a6b51cbd039b5c5cc8e0cc328902a399c9",
+      "image": {
+        "path": "/images/products/cp-va-1273.webp",
+        "blob": "965a5e58784f35401bf9ed507ce8b2486efe3593",
+        "sha256": "87c8b01e1bbe3528ccbc33667263dae0ff841c314f1f08965388fa086a8822eb"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 8.249, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1273/identificador-de-maletas-pop-it",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 4,
+      "candidateId": "carpeta-folder-gauss-rpet-of-724",
+      "referencia": "OF-724",
+      "slug": "carpeta-folder-gauss-rpet-of-724",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "1ef8df39c5dfaaadf7d1c41dd50c6be676636b66e82fbe3640662616e466a86d",
+      "image": {
+        "path": "/images/products/cp-of-724.webp",
+        "blob": "500f26f4edf504f28df4c12d218ff09b58899dcf",
+        "sha256": "e83ea205388da7a4dc1dfd1a3cd611374112ba8b09397fa2fa0bfd6f4dba2095"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 954, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-724/carpeta-folder-gauss-rpet",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 5,
+      "candidateId": "libreta-tesla-a5-con-boligrafo-y-regla-of-725",
+      "referencia": "OF-725",
+      "slug": "libreta-tesla-a5-con-boligrafo-y-regla-of-725",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "e1ca7f39aac00b601b02c44eb071ee1421423768baf0d52a815b84409e6566c1",
+      "image": {
+        "path": "/images/products/cp-of-725.webp",
+        "blob": "116bd3ed04e920b5f5ec4cd4d6e2879dc031c983",
+        "sha256": "54df68008921c917a1b5ddd24cafe7d8f0adaeecb314ed77768c654fd16ed651"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 545, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-725/libreta-tesla",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 6,
+      "candidateId": "regla-de-madera-30-5-cm-of-727",
+      "referencia": "OF-727",
+      "slug": "regla-de-madera-30-5-cm-of-727",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "96fa9cbacd69b047a0d881f3913574c3abdb6748a3f9e0f90363fb8cef11cdf1",
+      "image": {
+        "path": "/images/products/cp-of-727.webp",
+        "blob": "cd925533cc94f2f2faf3de519a72a0408de5f0bc",
+        "sha256": "3e644d3a01fd427e9eef62c4f97e61b31a00a82e850f511e98d92691052c19dc"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 9.985, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-727/regla-de-madera-30-cm",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 7,
+      "candidateId": "libreta-royal-of-730",
+      "referencia": "OF-730",
+      "slug": "libreta-royal-of-730",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "7c33a95f371315f0a876a0f6b4cca08a7e5a40688affecc0c71bc0822c220988",
+      "image": {
+        "path": "/images/products/cp-of-730.webp",
+        "blob": "2ad3ff5f6fadd670a7678dd2be9dfaab7b57f305",
+        "sha256": "0c9385b18368af096506f7becae34afa9f3ed48bb03af23245042024ddad5e92"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 9.504, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-730/libreta-royal",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 8,
+      "candidateId": "libreta-premium-of-731",
+      "referencia": "OF-731",
+      "slug": "libreta-premium-of-731",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "d5d3ab2a5e15f7ef553fd049e2e7995c9ba2712fd759454b28f6af4f31baaa70",
+      "image": {
+        "path": "/images/products/cp-of-731.webp",
+        "blob": "746c5881ec22c6b27a7fdf50bccfe19535335c70",
+        "sha256": "ffc100f41d3946db89fe6f06ef8456b27ea940a14a14a09682e182aca3e1dc4e"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 4.925, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-731/libreta-premium",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 9,
+      "candidateId": "libreta-planner-mini-con-boligrafo-of-737",
+      "referencia": "OF-737",
+      "slug": "libreta-planner-mini-con-boligrafo-of-737",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "6652b601728ed6e886405168dd155c0eec3b7980cbb816c2604f3929a49f23d6",
+      "image": {
+        "path": "/images/products/cp-of-737.webp",
+        "blob": "0ca7381c2e40adc45e4deff2dd7077da8c228b43",
+        "sha256": "89505d8503256589b0450e1d1178ee4c0492b241545d993475217d4e712ee1c8"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 4.982, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-737/libreta-planner",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 10,
+      "candidateId": "libreta-kaveri-de-bambu-con-boligrafo-of-743",
+      "referencia": "OF-743",
+      "slug": "libreta-kaveri-de-bambu-con-boligrafo-of-743",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "732a6ca82edd42a0ea9dc82f3e37511ce9a70bd351437822f3a27c46cf10b7fb",
+      "image": {
+        "path": "/images/products/cp-of-743.webp",
+        "blob": "e3edeee3e8f4b9dfd2128e1aa7862332040cd01d",
+        "sha256": "df6b70aae4c22afd0e8de1e045262c6650a175120041a01d31931393270a4020"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 4.850, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-743/libreta-kaveri",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 11,
+      "candidateId": "set-kit-office-va-1245",
+      "referencia": "VA-1245",
+      "slug": "set-kit-office-va-1245",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "a2639aa6aefb06a56987b23b83ec5c7de6a3ff4f530c1dc76b97716b74adc3b6",
+      "image": {
+        "path": "/images/products/cp-va-1245.webp",
+        "blob": "c6f731f0fbfb9cb4405f23bd93a7794d538b7abc",
+        "sha256": "528b5bf1ae13b145816a7023c30bc76b43cf398c6779ff3d2cea4d482a132666"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.001, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1245/set-kit-office",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 12,
+      "candidateId": "mouse-pad-klon-rpet-va-1247",
+      "referencia": "VA-1247",
+      "slug": "mouse-pad-klon-rpet-va-1247",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "615f6ca6753323bf4c040425ad6c68761b086f93e901b7acf544762ae048d4b0",
+      "image": {
+        "path": "/images/products/cp-va-1247.webp",
+        "blob": "887378836dce04868fbaddab2f017c4395360e91",
+        "sha256": "ac0883f9405e26918b10ebefe3fba9b31524a8eec68bedeb74d6c571d24d0ca3"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 362, en tránsito 3.200)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1247/mouse-pad-klon-rpet",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 13,
+      "candidateId": "mouse-pad-vaniat-ii-va-966-1",
+      "referencia": "VA-966-1",
+      "slug": "mouse-pad-vaniat-ii-va-966-1",
+      "categoryId": {
+        "before": "articulos-de-oficina-personalizados",
+        "after": "oficina"
+      },
+      "productSha256": "ef695cc4b681c9083cefbbed9df434979b9dd1b412d1201c2f8b81aa17935839",
+      "image": {
+        "path": "/images/products/cp-va-966-1.webp",
+        "blob": "753ddc8a71ab1f46fdf04bcb5ee94f6159fe1e76",
+        "sha256": "d531aec2757bb5a64e4551a00417e15b2f66173f2a5bfc80a3ae31cbcdcf46ac"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 16.302, en tránsito 83.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-966-1/mouse-pad-vaniat-ii",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 14,
+      "candidateId": "boligrafo-bambu-eco-4-1-bamb-e-4-1",
+      "referencia": "BAMB-E-4-1",
+      "slug": "boligrafo-bambu-eco-4-1-bamb-e-4-1",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "e8badf74e048233498cb76d340a8ab6af25b2db5f7a93395ed5675708fad2097",
+      "image": {
+        "path": "/images/products/cp-bamb-e-4-1.webp",
+        "blob": "5bded77d80170b125dfa339d3284fde1ec167663",
+        "sha256": "865c88be650d603a58da46e9bb74e28fc013a2316b3a6e599020c12fd1ffeb83"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 13.649, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/BAMB-E-4-1/bol-grafo-bamb-eco-4-1-chili",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 15,
+      "candidateId": "boligrafo-cedar",
+      "referencia": "CEDAR",
+      "slug": "boligrafo-cedar",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "66528787f4b0ccbc41ceeaf0f1dd1974f22b4d4f6da4e054b1e329ff0dfd5528",
+      "image": {
+        "path": "/images/products/cp-cedar.webp",
+        "blob": "75cf4bf72dafcf53589043aef3b2cdeb85e3a65b",
+        "sha256": "0ac2671b0653a2bf609b9783afad40ca0892c361ab88381c1bd531c272a3b00c"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.597, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CEDAR/bol-grafo-cedar",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 16,
+      "candidateId": "lapiz-bamboo-lap-bambu",
+      "referencia": "LAP-BAMBU",
+      "slug": "lapiz-bamboo-lap-bambu",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "05a6f2ca9fba8312d461cbf83628247c1a398f9333418bb1ea1d40db16636f15",
+      "image": {
+        "path": "/images/products/cp-lap-bambu.webp",
+        "blob": "7f6ac30fa50a41bd97310d31e2521f75c52e004b",
+        "sha256": "28b522498d1a03a1c28465f83c6ba19237337c3c57997a1861f0d1052e578eeb"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 29.680, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/LAP-BAMBU/l-piz-bamboo",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 17,
+      "candidateId": "lapiz-infinity-cartoon-lap-inf-c",
+      "referencia": "LAP-INF-C",
+      "slug": "lapiz-infinity-cartoon-lap-inf-c",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "a5e3b71afb3f18ecddd77f13b8b63a9f43780258b397b554054da7cc54eb729f",
+      "image": {
+        "path": "/images/products/cp-lap-inf-c.webp",
+        "blob": "6e1bbcfcb0adbdb4d6bf03f17e76c990abe4988d",
+        "sha256": "9c625c5fb1970257ba4e6c1718dce1ebc05696b65fb81eec0656c3d703281d3a"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 28.697, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/LAP-INF-C/l-piz-infinity-cartoon",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 18,
+      "candidateId": "boligrafo-melodic",
+      "referencia": "MELODIC",
+      "slug": "boligrafo-melodic",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "4cb46507429fe882e6d17fc55123dabfd8c46274591f34ef8c16b611bebff024",
+      "image": {
+        "path": "/images/products/cp-melodic.webp",
+        "blob": "70e1accf073301f983c19a17b04f9feee75b78a0",
+        "sha256": "2558678d0cd1aa81b3876f6d79e6c3bec556c44ffc252ebca6818a512b6ce8a0"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 49.495, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MELODIC/bol-grafo-melodic",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 19,
+      "candidateId": "set-boligrafo-y-llavero-ml-424",
+      "referencia": "ML-424",
+      "slug": "set-boligrafo-y-llavero-ml-424",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "edc1edaba40a96bffd3cdf01a32b16267707f2de6cab50a3c91c06aadcb199c2",
+      "image": {
+        "path": "/images/products/cp-ml-424.webp",
+        "blob": "67b4c5453fb63a4ba92c8770303b2c162ed4c72f",
+        "sha256": "584543ac07d604e13cab075173d96c96e698e8073994e809a181a05ce9ca35c5"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.125, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/ML-424/set-ml-424",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 20,
+      "candidateId": "boligrafo-nobilit",
+      "referencia": "NOBILIT",
+      "slug": "boligrafo-nobilit",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "55b918558e75c9ecaaa14d36866758ab74b4234d706184c53b0eb7800a44dfe6",
+      "image": {
+        "path": "/images/products/cp-nobilit.webp",
+        "blob": "e3164f09e880d49d6593835084e7201160f96786",
+        "sha256": "d16972ad9dd0c19d3159c51ffe6d454f359c434a73a67766fb2ec41bb32053a2"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 6.473, en tránsito 24.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/NOBILIT/bol-grafo-nobilit",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 21,
+      "candidateId": "resaltador-jeringa-2-en-1-of-706",
+      "referencia": "OF-706",
+      "slug": "resaltador-jeringa-2-en-1-of-706",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "b3fa622328e406edcc0eab4b263e6cf895085e67445a9409e1caf23488bb4518",
+      "image": {
+        "path": "/images/products/cp-of-706.webp",
+        "blob": "dc8d4ebe6bc6e2e800d601b24a7e068493550f95",
+        "sha256": "da291e65d3e4c54011138bb7e03b5b6fa4a461002e72b255661510e8039534fb"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 7.572, en tránsito 16.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-706/resaltador-jeringa-2-en-1",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 22,
+      "candidateId": "mini-resaltador-en-trigo-of-735",
+      "referencia": "OF-735",
+      "slug": "mini-resaltador-en-trigo-of-735",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "818ada28723be8604652bbd4cf91d50d4410e9d26c242c09f07a4c63aacf49df",
+      "image": {
+        "path": "/images/products/cp-of-735.webp",
+        "blob": "602cadaca8170579e6537e5ee1761940fe7c7afa",
+        "sha256": "a76da8ed4ab53102da143dbf4814c0575a82fbc24eedb68abad76f68d5ad8c3c"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 24.356, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-735/mini-resaltador-en-trigo",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 23,
+      "candidateId": "resaltador-jeringa-of-739",
+      "referencia": "OF-739",
+      "slug": "resaltador-jeringa-of-739",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "45a448e59ee638c500cc73713b2992c4c972858500cf9f605681339d1de0af7e",
+      "image": {
+        "path": "/images/products/cp-of-739.webp",
+        "blob": "bc5cdb9725b8da272d80bb0aca8fbf5e233c3843",
+        "sha256": "9ec6b61dfbe70da351a5d3985b5d6c1111d144c63337a40594ba5584117ad1b7"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 11.158, en tránsito 14.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/OF-739/resaltador-jeringa",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 24,
+      "candidateId": "boligrafo-punch",
+      "referencia": "PUNCH",
+      "slug": "boligrafo-punch",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "c43593c3c575612080e83546a10c1ee9dfad235d0c9961d2748c65c20cc6e93b",
+      "image": {
+        "path": "/images/products/cp-punch.webp",
+        "blob": "eef8c59cad77826de3f2f1e260c0c7c7e1b3f2a0",
+        "sha256": "9dc4607c830506a3f4d2e9e6f8a424c2d4987013f9a10fda552fc55873991c07"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 117.600, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/PUNCH/bol-grafo-punch",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 25,
+      "candidateId": "boligrafo-quill",
+      "referencia": "QUILL",
+      "slug": "boligrafo-quill",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "2a1b2a3acf3c70c05d7b7d9971260400df3b950d1dc0c96217eafe8fe616b962",
+      "image": {
+        "path": "/images/products/cp-quill.webp",
+        "blob": "77bc08d4decd735edbcc778c46924cf422cba179",
+        "sha256": "8eb1fb10fd880f866be02ce9af1f374e5224f4c60e5299702b988cd69366997d"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 8.847, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/QUILL/bol-grafo-roller-quill",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 26,
+      "candidateId": "boligrafo-sterling",
+      "referencia": "STERLING",
+      "slug": "boligrafo-sterling",
+      "categoryId": {
+        "before": "boligrafos-publicitarios",
+        "after": "escritura"
+      },
+      "productSha256": "6b8f3911411ec21a77cdbdf7e417fda846449ad9a9ed0124a703fe89d1117b76",
+      "image": {
+        "path": "/images/products/cp-sterling.webp",
+        "blob": "986449d61957645c6b68a4272d25cffbc9f48dd9",
+        "sha256": "05d5d3a74026163ddc5c8a55adcc9de6b10c311fc67fdcbc419ad3f9c7c93810"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 16.497, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/STERLING/bol-grafo-sterling",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 27,
+      "candidateId": "espejo-beauty-eco-cp-334",
+      "referencia": "CP-334",
+      "slug": "espejo-beauty-eco-cp-334",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "6c483c9db8761462540ec22d9933030d2f8763b3de620451928bf69fbd673ed5",
+      "image": {
+        "path": "/images/products/cp-cp-334.webp",
+        "blob": "4e6b315ee22021177c68825fb843e6a1f204c7c1",
+        "sha256": "7465bcdfc710c599b0f2c79525574047b6befea8a970018345f9d620c81f9b54"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 9.399, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-334/espejo-beauty-eco",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 28,
+      "candidateId": "set-de-manicure-paddy-cp-338",
+      "referencia": "CP-338",
+      "slug": "set-de-manicure-paddy-cp-338",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "f6ca4f590dfac5bae18df9f1306d999fedea8aafdf5f6c8671d26e8277314837",
+      "image": {
+        "path": "/images/products/cp-cp-338.webp",
+        "blob": "a5d2a1954d1cfaf64ee46abd7d747956b9e26a0a",
+        "sha256": "f2e0da75986ae2feaa84702f50560db27fca91980820f2db0ab45dc9e8dd1d90"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.982, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-338/set-de-manicure-paddy",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 29,
+      "candidateId": "set-de-brochas-melanie-cp-341",
+      "referencia": "CP-341",
+      "slug": "set-de-brochas-melanie-cp-341",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "5bd83ff6b8370282db269e800a68c9dc1e4df92eb507c2a85e90cee28075c966",
+      "image": {
+        "path": "/images/products/cp-cp-341.webp",
+        "blob": "cd4502e690e5a9553a1ecceb3f1e387efe3bab52",
+        "sha256": "fe611f0b0566f998e59fab69d18a7305521dd66e30deab3ec50bd2c514f058d1"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 6.782, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-341/set-de-brochas-melanie",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 30,
+      "candidateId": "pastillero-doble-sirius-cp-386",
+      "referencia": "CP-386",
+      "slug": "pastillero-doble-sirius-cp-386",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "cb538a5274f904c5d7d57ca4c36ce5aa2c693e8df25c47d9d44ff6ed822dbfcb",
+      "image": {
+        "path": "/images/products/cp-cp-386.webp",
+        "blob": "33d0de9d3c9ef59f5c30095eca2e1639e7cd1150",
+        "sha256": "90e6ed3d117c6f3cb3a7accadb0e2c3fb85aa7e27610cb52027f614cddd72b9f"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.930, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-386/pastillero-doble-sirius",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 31,
+      "candidateId": "set-de-brochas-violet-cp-388",
+      "referencia": "CP-388",
+      "slug": "set-de-brochas-violet-cp-388",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "c9f7a1e4322de1090cced107f7311a94e0cf0224ae8303558329b5250d4bc537",
+      "image": {
+        "path": "/images/products/cp-cp-388.webp",
+        "blob": "e4861c7b6b6199dfa6d0e8110624e58b78ca357c",
+        "sha256": "63b5559165181ad9d6302b17096af8caaea885931a0ea9975ee7e4d510fd4332"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.107, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-388/set-de-brochas-violet",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 32,
+      "candidateId": "set-de-botellas-travel-cp-389",
+      "referencia": "CP-389",
+      "slug": "set-de-botellas-travel-cp-389",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "48644932feedf905ddd569af2095b457aa5fe9214afbc09250a386bf5a7bcee5",
+      "image": {
+        "path": "/images/products/cp-cp-389.webp",
+        "blob": "3568b214222f7bee0f1ee3e255ad16b6f7544003",
+        "sha256": "a355e7b4f01acb2cffd4ef7586c3cb51498db9bbb790528b442bf82acc8e0e8e"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 265, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-389/set-de-botellas-travel",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 33,
+      "candidateId": "cosmetiquera-de-pvc-va-1309",
+      "referencia": "VA-1309",
+      "slug": "cosmetiquera-de-pvc-va-1309",
+      "categoryId": {
+        "before": "cuidado-personal",
+        "after": "cuidado-personal"
+      },
+      "productSha256": "2ca62421f1f3038b80bede7a8801fd8a9a6af68b79574c6d2e01cb7bd60d3a0a",
+      "image": {
+        "path": "/images/products/cp-va-1309.webp",
+        "blob": "0ebb75cc55133eb1174d97af61e7c41a1ad5e9f2",
+        "sha256": "44e918d7451489267a6fcfe208a53af6893ec929f064955da968fdb809b5ba7f"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 6.606, en tránsito 5.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1309/cosmetiquera-stem",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 34,
+      "candidateId": "toalla-en-microfibra-multiusos-con-bolsillo-cp-203-1",
+      "referencia": "CP-203-1",
+      "slug": "toalla-en-microfibra-multiusos-con-bolsillo-cp-203-1",
+      "categoryId": {
+        "before": "deportes",
+        "after": "deportes"
+      },
+      "productSha256": "dc895679576de6b5e47e837d26998f7e8c629aa1270919c08a6b546d0d0d0f25",
+      "image": {
+        "path": "/images/products/cp-cp-203-1.webp",
+        "blob": "8a9cf0c8a7f9a884362aec2a21f46a6564cdc481",
+        "sha256": "f9e75c09747285273936140024885144a0ded5f1cf9319d1f129b641566013ab"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.035, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-203-1/toalla-en-microfibra-multiusos-con-bolsillo",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 35,
+      "candidateId": "set-de-ejercicio-fitness-ii-cp-282-1",
+      "referencia": "CP-282-1",
+      "slug": "set-de-ejercicio-fitness-ii-cp-282-1",
+      "categoryId": {
+        "before": "deportes",
+        "after": "deportes"
+      },
+      "productSha256": "39a30c14a8c65f2f4495b4f6a208734472028265c799b8bc6200c7bbead3c05c",
+      "image": {
+        "path": "/images/products/cp-cp-282-1.webp",
+        "blob": "0ee3ed9d4c0d189262d37e85feabab207088d579",
+        "sha256": "2590ff9f0b919130b9aecec9b421be59d3126dbb4ad31b13e408c8ba057d7032"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -393, en tránsito 3.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-282-1/set-de-ejercicio-fitness-ii",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 36,
+      "candidateId": "mug-shaker-metalico-fender-600-ml-mu-501",
+      "referencia": "MU-501",
+      "slug": "mug-shaker-metalico-fender-600-ml-mu-501",
+      "categoryId": {
+        "before": "deportes",
+        "after": "deportes"
+      },
+      "productSha256": "f2e4a51f04adc8e87a7286f24a87720276bb186a8043ba9fcf7f9fb2f2f67571",
+      "image": {
+        "path": "/images/products/cp-mu-501.webp",
+        "blob": "9f83ea66558d8cfc511d334bda908ca5271c3adf",
+        "sha256": "28f314f366f9de047910228ae62dd63d9a3adc157f663ac6491fd62bbf192fcb"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 895, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/MU-501/mug-shaker-met-lico-fender-600ml",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 37,
+      "candidateId": "espejo-jordi-cork-cp-325",
+      "referencia": "CP-325",
+      "slug": "espejo-jordi-cork-cp-325",
+      "categoryId": {
+        "before": "ecologia",
+        "after": "ecologia"
+      },
+      "productSha256": "ff7dbed3163de084aff458bde421598de076bd6ba1cc4828ac18f4e39d32306b",
+      "image": {
+        "path": "/images/products/cp-cp-325.webp",
+        "blob": "0c3fcd25b621b96eafbe001097e6de15b42a3af4",
+        "sha256": "cfbf3c4d5966108960d5922987462ac49bed39bf9e34650e86c03dd2d0b654e8"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 4.928, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-325/espejo-jordi-cork",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 38,
+      "candidateId": "tabla-jetty-ho-429",
+      "referencia": "HO-429",
+      "slug": "tabla-jetty-ho-429",
+      "categoryId": {
+        "before": "ecologia",
+        "after": "ecologia"
+      },
+      "productSha256": "ef7f436298dbfe21e3e96b1473d4302fa8db3617285314a2f22463b7168962ca",
+      "image": {
+        "path": "/images/products/cp-ho-429.webp",
+        "blob": "d8fdfd625917720a954ed0007a097d2a8f2139ef",
+        "sha256": "ff5d932160002e0cfdc72ddfc207bbdb4dba8f76ecdab8644f5e630748dcb162"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 411, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/HO-429/tabla-en-madera-jetty",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 39,
+      "candidateId": "llavero-casco-light-ll-128",
+      "referencia": "LL-128",
+      "slug": "llavero-casco-light-ll-128",
+      "categoryId": {
+        "before": "ecologia",
+        "after": "ecologia"
+      },
+      "productSha256": "24a64c9857974cbcc2005973a101f0d617d1de858726e9b370024f6142d46b0d",
+      "image": {
+        "path": "/images/products/cp-ll-128.webp",
+        "blob": "9e60dde4aadba8ac49700e97284137e965bb580a",
+        "sha256": "b1cc759c729fff4936ac91eb4bc49e00ca16a7926077841d273028287fecef93"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 8.531, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/LL-128/llavero-casco-light",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 40,
+      "candidateId": "toalla-para-golf-mickelson-cp-327",
+      "referencia": "CP-327",
+      "slug": "toalla-para-golf-mickelson-cp-327",
+      "categoryId": {
+        "before": "golf",
+        "after": "golf"
+      },
+      "productSha256": "668371d510921b404d5eac55c9a8386fc5a66cbc364539c06e17f3ff1b6bbce8",
+      "image": {
+        "path": "/images/products/cp-cp-327.webp",
+        "blob": "ac80aeb0e32180046108dc0d482eb0cfbd154984",
+        "sha256": "4ac619f08b4ab4abd08ab05098778455a69e8af9da66ba8219e6e2191c210016"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.355, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/CP-327/toalla-para-golf-mickelson",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 41,
+      "candidateId": "metro-ejecutivo-he-336",
+      "referencia": "HE-336",
+      "slug": "metro-ejecutivo-he-336",
+      "categoryId": {
+        "before": "herramientas",
+        "after": "herramientas"
+      },
+      "productSha256": "4ed320fcd7efab38bbefad7484b0fdc8a41bcbe4305524f39812d430812deb67",
+      "image": {
+        "path": "/images/products/cp-he-336.webp",
+        "blob": "84cadda1c60fe7416b51ce2241aa94c132049bb9",
+        "sha256": "a8934b0c0a71417999bff34ee0047c09a7b17383212686d6b8b744eb91e3a26a"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 827, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/HE-336/metro-ejecutivo",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 42,
+      "candidateId": "mini-destornilladores-con-soporte-he-338",
+      "referencia": "HE-338",
+      "slug": "mini-destornilladores-con-soporte-he-338",
+      "categoryId": {
+        "before": "herramientas",
+        "after": "herramientas"
+      },
+      "productSha256": "ddeaf8ed63442f54536d0c633c07584988d4e2196b82cf1c8618dc567e36e57b",
+      "image": {
+        "path": "/images/products/cp-he-338.webp",
+        "blob": "d4db4b0c2b8430eebcfad2f56e7326ae45d39701",
+        "sha256": "7d11590e7677531df6ab24e3225855097e79fe3469a96f48ae9d37f2a82d3948"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 9.023, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/HE-338/mini-destornilladores-con-soporte",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 43,
+      "candidateId": "mini-destornilladores-twist-he-339",
+      "referencia": "HE-339",
+      "slug": "mini-destornilladores-twist-he-339",
+      "categoryId": {
+        "before": "herramientas",
+        "after": "herramientas"
+      },
+      "productSha256": "1e3edf2ded825018c2827e40b73a5ac22cf98d935b01e23b8c068a2f860a7849",
+      "image": {
+        "path": "/images/products/cp-he-339.webp",
+        "blob": "092e8e0db33ac5dfac636857502491605dedd06f",
+        "sha256": "32a31bd13f1940f3904d4280ac13cb2a3a28991e2d084da560d351eafe8668d2"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 8.976, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/HE-339/mini-destornilladores-twist",
+        "imageEvidence": "foto principal de la ficha del proveedor para esta REF (snapshot/ficha)"
+      }
+    },
+    {
+      "position": 44,
+      "candidateId": "portacomidas-vulcan-ho-420",
+      "referencia": "HO-420",
+      "slug": "portacomidas-vulcan-ho-420",
+      "categoryId": {
+        "before": "hogar",
+        "after": "hogar"
+      },
+      "productSha256": "3b0eee7c485c4695a5039f410b3b20f08f4332dcc7a0b57389c728154771c748",
+      "image": {
+        "path": "/images/products/cp-ho-420.webp",
+        "blob": "29d97492375a8dba4afa7af9f37ddb706525d447",
+        "sha256": "c62a6ee3cb19713661e1310a20ff163a90c9a361617eb9b3a8d16211b5dd0885"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 62, en tránsito 2.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/HO-420/portacomidas-vulcan",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 45,
+      "candidateId": "cobija-windy-ho-428",
+      "referencia": "HO-428",
+      "slug": "cobija-windy-ho-428",
+      "categoryId": {
+        "before": "hogar",
+        "after": "hogar"
+      },
+      "productSha256": "24c2dfac325214f1d150a439b1fdc70f09aa66b1553eff8cad081b43d276030d",
+      "image": {
+        "path": "/images/products/cp-ho-428.webp",
+        "blob": "24d08429e038ffa22fe722e093439eecbbb380bd",
+        "sha256": "5840dcf561274a65ee26311f4a081d2543522eaeae07a1f8d2169c8016a668d4"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 2.690, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/HO-428/cobija-windy",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 46,
+      "candidateId": "mini-linterna-zipit-il-162",
+      "referencia": "IL-162",
+      "slug": "mini-linterna-zipit-il-162",
+      "categoryId": {
+        "before": "iluminacion",
+        "after": "iluminacion"
+      },
+      "productSha256": "a036911381864568cf51b1529c80a5d1713e6bf71d3bd51453c57c16286227bc",
+      "image": {
+        "path": "/images/products/cp-il-162.webp",
+        "blob": "ee766b73689ca2c59b1df73b118328cd6ea2ec14",
+        "sha256": "c84943bce908159840d3cf0ca1acef6340fac777bd182a4b3f8d2d9e0fd87131"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 85, en tránsito 4.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/IL-162/mini-linterna-zipit",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 47,
+      "candidateId": "linterna-utility-il-163",
+      "referencia": "IL-163",
+      "slug": "linterna-utility-il-163",
+      "categoryId": {
+        "before": "iluminacion",
+        "after": "iluminacion"
+      },
+      "productSha256": "d99eab81f949bada243d89ef41ce797d80d0926b232db72be7e5f4dfc53dc1ee",
+      "image": {
+        "path": "/images/products/cp-il-163.webp",
+        "blob": "389d956156ecbeca6c1228307d7ac9f5982fbc22",
+        "sha256": "977008812e16c09ce4b2a8c5346bf6c551663690afe8ceae7c625cd7b3c37dae"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 951, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/IL-163/linterna-utility",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 48,
+      "candidateId": "mini-luz-comet-il-165",
+      "referencia": "IL-165",
+      "slug": "mini-luz-comet-il-165",
+      "categoryId": {
+        "before": "iluminacion",
+        "after": "iluminacion"
+      },
+      "productSha256": "1a7efaae94575e9df321044d95285a5ecfc16ddbfd7ef3aed0648bbe1c469f78",
+      "image": {
+        "path": "/images/products/cp-il-165.webp",
+        "blob": "3f7b04daa42da930ac8511fd9e2089cb251e2363",
+        "sha256": "f90df35cc1ed00efa98b7eadedc703948a8dab97c191a630436583abb5ace0b8"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 8, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/IL-165/mini-luz-comet",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 49,
+      "candidateId": "llavero-pito-zorik-ll-126",
+      "referencia": "LL-126",
+      "slug": "llavero-pito-zorik-ll-126",
+      "categoryId": {
+        "before": "llaveros-personalizados",
+        "after": "llaveros"
+      },
+      "productSha256": "e4ef681b0bf3778772c89ed4f195782c0ba834a898512c292f45ed726b2c4710",
+      "image": {
+        "path": "/images/products/cp-ll-126.webp",
+        "blob": "da721a9e207b7c701f1209c3d6417f326a750bd7",
+        "sha256": "6703247832ba9a9eaa56ebec2bb1a331aca0b84c76ae3a8aebc344d2ee22993c"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock -1.216, en tránsito 41.000)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/LL-126/llavero-pito-zorik",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 50,
+      "candidateId": "set-ml-426",
+      "referencia": "ML-426",
+      "slug": "set-ml-426",
+      "categoryId": {
+        "before": "master-line",
+        "after": "master-line"
+      },
+      "productSha256": "3367c7d33f0a0187ea4471c0f0bf033f129c83d660cf27109986d96e4a86f92a",
+      "image": {
+        "path": "/images/products/cp-ml-426.webp",
+        "blob": "b2d27dba989b0be2b473e8e24af9fb5229f26c80",
+        "sha256": "6fd3c4c63d8a039d0b0288cede7125ca26776ddd45b514f6c2880743f8c3fb59"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 1.757, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/ML-426/set-ml-426",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    },
+    {
+      "position": 51,
+      "candidateId": "organizador-finlay-va-1104",
+      "referencia": "VA-1104",
+      "slug": "organizador-finlay-va-1104",
+      "categoryId": {
+        "before": "mochilas-y-maletines-personalizados",
+        "after": "maletines"
+      },
+      "productSha256": "fbdeba2c4574a3fb230e425441bdd630288e68f0cb128be7baccfeac2cdd851f",
+      "image": {
+        "path": "/images/products/cp-va-1104.webp",
+        "blob": "a8deb422a68302e2d2d04652d7ee3abab77bf512",
+        "sha256": "cd374e6b43d5acf63853c61727d051828494d2067a07efea874d0c120c2aedf0"
+      },
+      "imageReview": {
+        "status": "CLEAN",
+        "reviewedBy": "Claude (revisión visual delegada por el propietario en TAREA58)",
+        "reviewedAt": "2026-12-14",
+        "evidence": "hojas de contacto TAREA58 (118 candidatos, 16 rechazados)",
+        "reason": "foto del producto nombrado; sin sello comercial, marcas de terceros ni documentos"
+      },
+      "classification": {
+        "status": "SAFE_TO_PUBLISH",
+        "providerStatus": "en snapshot 2026-12-13 (stock 11.974, en tránsito 0)",
+        "providerUrl": "https://catalogospromocionales.com/producto-cataprom/VA-1104/organizador-finlay",
+        "imageEvidence": "ruta products/<REF>/ de Firebase del proveedor"
+      }
+    }
+  ]
+}

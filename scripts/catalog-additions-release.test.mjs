@@ -128,7 +128,7 @@ test('audit OK en el caso válido (normaliza slug → id)', async () => {
   assert.equal(r.items[0].categoryIdAfter, 'mugs');
   assert.equal(r.items[1].categoryIdAfter, 'hogar');
 });
-test('más de 20 productos se rechaza', async () => {
+test('más de MAX_BATCH (75) productos se rechaza', async () => {
   const ids = Array.from({ length: MAX_BATCH + 1 }, () => 'producto-1-zz-1');
   await assert.rejects(runAudit({ repo: BASE.dir, approved: approve(BASE, ids) }), (e) => e.code === 'BATCH_TOO_LARGE');
 });

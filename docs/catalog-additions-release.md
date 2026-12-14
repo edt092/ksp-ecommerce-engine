@@ -35,7 +35,7 @@ Si un producto falla, el lote se detiene. **Nunca** se sustituye por otro candid
 
 ## Qué rechaza
 
-- Más de 20 productos.
+- Más de 75 productos (MAX_BATCH; hasta la versión 1.1.0 el límite era 20).
 - ID, slug, referencia, imagen principal o nombre normalizado ya presentes, tanto en `main` como dentro del lote. Cuenta como referencia ya presente la que aparece en el slug o en el nombre de imagen de un producto existente.
 - `categoryId` desconocido o ambiguo.
 - Un producto que no está en el lote, o cuyo hash o blob de imagen no coincide.

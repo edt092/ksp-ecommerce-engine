@@ -38,9 +38,9 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-export const TOOL_VERSION = '1.1.0';
+export const TOOL_VERSION = '1.2.0';
 export const SCHEMA_VERSION = 1;
-export const MAX_BATCH = 20;
+export const MAX_BATCH = 75;
 export const MIN_SIDE = 800;
 export const TX_DIR = '.catalog-additions-tx';
 export const PRODUCTS = 'data/products.json';
