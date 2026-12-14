@@ -1,6 +1,7 @@
 import HomePageClient from './HomePageClient';
 import productsData from '@/data/products.json';
 import categoriesData from '@/data/categories.json';
+import { isVisuallyListable } from '@/lib/product-visibility';
 
 export const dynamic = 'force-static';
 
@@ -23,7 +24,8 @@ export const metadata = {
 export default function HomePage() {
   // Filter server-side — only 24 products reach the client bundle (3 tabs × 8).
   // Solo productos publicados: el home no debe enlazar fichas noindex.
-  const published = productsData.filter(p => p.is_ai_optimized);
+  // Y solo con foto válida: sin imágenes confirmadas como rotas (tarea57).
+  const published = productsData.filter(p => isVisuallyListable(p));
   const latest = published.slice(0, 8);
   const featured = published.filter(p => p.featured).slice(0, 8);
   const bestsellers = published.filter(p => p.bestseller).slice(0, 8);

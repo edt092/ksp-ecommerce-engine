@@ -7,6 +7,7 @@ import { displayName, cleanProductText, toCardProduct } from '@/lib/product-disp
 import { selectRelatedProducts } from '@/lib/related-products';
 import { leadTimeAnswer, minimumOrderAnswer, quoteChecklist, responseTimeLabel } from '@/lib/business-facts';
 import { socialImageForProduct } from '@/lib/product-images';
+import { displayableImages } from '@/lib/product-visibility';
 
 import productsData from '../../../../data/products.json';
 import categoriesData from '../../../../data/categories.json';
@@ -157,7 +158,9 @@ export default function ProductPage({ params }) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-16 items-start">
             {/* Left: Image Gallery */}
             <div className="min-w-0 animate-fade-in">
-              <ProductImageGallery product={product} category={category} />
+              {/* Sin pedir fotos confirmadas como rotas: la galería muestra el
+                  estado neutro «Imagen no disponible» (tarea57). */}
+              <ProductImageGallery product={{ ...product, images: displayableImages(product) }} category={category} />
             </div>
 
             {/* Right: Product Info */}

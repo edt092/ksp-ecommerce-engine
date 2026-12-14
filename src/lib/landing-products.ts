@@ -9,12 +9,13 @@
 
 import productsData from '@/data/products.json';
 import { displayName } from './product-display';
+import { isVisuallyListable } from './product-visibility';
 
 export function selectLandingProducts(namePattern: RegExp, limit = 12) {
   const seen = new Set<string>();
   const result = [];
   for (const product of productsData) {
-    if (!product.is_ai_optimized) continue;
+    if (!isVisuallyListable(product)) continue;
     const name = displayName(product);
     if (!namePattern.test(name)) continue;
     const key = name.toLowerCase();

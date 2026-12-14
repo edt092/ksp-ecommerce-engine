@@ -21,7 +21,9 @@
     "images:cplus:test": "node --test scripts/cplus-image-migration.test.mjs",
     "images:loader:test": "node --test scripts/netlify-image-loader.test.mjs",
     "catalog:additions": "node scripts/catalog-additions-release.mjs",
-    "catalog:additions:test": "node --test scripts/catalog-additions-release.test.mjs"
+    "catalog:additions:test": "node --test scripts/catalog-additions-release.test.mjs",
+    "images:health": "node scripts/product-image-health.mjs",
+    "images:health:test": "node --test scripts/product-image-health.test.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.553.0",

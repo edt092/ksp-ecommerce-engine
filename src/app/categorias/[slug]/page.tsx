@@ -5,6 +5,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import CategoryProductsGrid from '@/components/CategoryProductsGrid';
 import StaticProductsGrid from '@/components/StaticProductsGrid';
+import PendingImageProductList from '@/components/PendingImageProductList';
+import { orderForListing, splitByImage } from '@/lib/product-visibility';
 import CategoryPagination from '@/components/CategoryPagination';
 import categoriesData from '@/data/categories.json';
 import { isPaginatedCategory, totalPagesFor, CATEGORY_PAGE_SIZE } from '@/lib/category-pagination';
@@ -61,7 +63,9 @@ export default function CategoryPage({ params }) {
   try {
     const raw = readFileSync(join(process.cwd(), 'data', 'category-products', `${category.id}.json`), 'utf-8');
     const parsed = JSON.parse(raw);
-    categoryProducts = parsed.products;
+    // Primero los que tienen foto válida; al final los de foto confirmada
+    // rota (tarea57). Mismo conjunto: conteo y paginación no cambian.
+    categoryProducts = orderForListing(parsed.products);
     totalProducts = parsed.total;
   } catch {
     /* no products yet */
@@ -273,11 +277,15 @@ export default function CategoryPage({ params }) {
           {categoryProducts.length > 0 ? (
             paginated ? (
               <>
-                <StaticProductsGrid products={pageOneProducts.map(toCardProduct)} category={category} />
+                <StaticProductsGrid products={splitByImage(pageOneProducts).withImage.map(toCardProduct)} category={category} />
+                <PendingImageProductList products={splitByImage(pageOneProducts).pending} heading={`Más productos de ${category.name}`} />
                 <CategoryPagination basePath={`/categorias/${category.slug}`} currentPage={1} totalPages={totalPages} />
               </>
             ) : (
-              <CategoryProductsGrid products={categoryProducts.map(toCardProduct)} category={category} />
+              <>
+                <CategoryProductsGrid products={splitByImage(categoryProducts).withImage.map(toCardProduct)} category={category} />
+                <PendingImageProductList products={splitByImage(categoryProducts).pending} heading={`Más productos de ${category.name}`} />
+              </>
             )
           ) : (
             <div className="text-center py-20 bg-[#F8F9FC] rounded-2xl border border-gray-100">

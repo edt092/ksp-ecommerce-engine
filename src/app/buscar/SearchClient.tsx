@@ -39,7 +39,8 @@ export default function SearchClient() {
     setStatus('loading');
     fetch('/search-index.json')
       .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-      .then((data) => { setIndex(data); setStatus('ready'); })
+      // Sin productos con foto confirmada rota (x=1, tarea57).
+      .then((data) => { setIndex({ ...data, products: data.products.filter((p: IndexProduct) => !p.x) }); setStatus('ready'); })
       .catch(() => setStatus('error'));
   }, []);
 
